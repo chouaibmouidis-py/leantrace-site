@@ -9,38 +9,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header><a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a><a href="mailto:contact@leantrace.org">Contact</a></header>
+  <header>
+    <a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Home</a>
+      <a href="verified-behavior.html">Verified behavior</a>
+      <a href="demo.html">Demo</a>
+    </nav>
+    <a href="mailto:contact@leantrace.org">Contact</a>
+  </header>
   <main>
     <section class="hero">
       <h1>Traceable data workflows,<br> from ingestion to SQL.</h1>
       <p>LeanTrace is a Python data engineering framework. Preserve the original input, apply the quality rules your team defines, and query published datasets in SQL.</p>
       <div class="actions">
         <a class="primary" href="https://github.com/chouaibmouidis-py/leantrace-sandbox#readme">Try the sandbox</a>
-        <a href="https://www.youtube.com/watch?v=Q2MRvYDylWw">Watch the walkthrough ↗</a>
+        <a href="demo.html">Watch the demo</a>
       </div>
-    </section>
-    <ul class="layers" aria-label="Data layers">
-      <li><h2>Raw</h2><p>Preserve the source data as received.</p></li>
-      <li><h2>Silver</h2><p>Standardize records and check configured keys and relationships.</p></li>
-      <li><h2>Gold</h2><p>Publish datasets for consumers to query in SQL.</p></li>
-    </ul>
-    <section class="evidence" aria-labelledby="verified-title">
-      <h2 id="verified-title">Verified behavior</h2>
-      <div class="evidence-grid">
-        <dl class="guarantees">
-          <div><dt>Raw integrity</dt><dd>LeanTrace preserves the original bytes and records their SHA-256 fingerprint.</dd></div>
-          <div><dt>Atomic file publication</dt><dd>LeanTrace replaces the destination only after the new file is complete. In tested failure scenarios, the previous file is preserved.</dd></div>
-          <div><dt>Kafka replay</dt><dd>Replaying a Kafka record at the same position with identical bytes reuses the existing Raw file. Conflicting bytes leave the delivery unconfirmed.</dd></div>
-          <div><dt>Explicit rejection</dt><dd>Missing primary keys block Silver by default. On an explicit retry, LeanTrace can retain rejected rows separately and process the valid ones.</dd></div>
-        </dl>
-        <figure>
-          <a href="prepare-silver.png">
-            <img src="prepare-silver.png" width="624" height="344" loading="lazy" alt="LeanTrace admin screen: Prepare Silver stops publication because order_id is missing and offers a retry that keeps excluded rows as rejections.">
-          </a>
-          <figcaption>In the demo, Silver returns HTTP 409 when an order ID is missing. The admin can retry explicitly and keep the rejected row for review.</figcaption>
-        </figure>
-      </div>
-      <a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">Read the framework guarantees ↗</a>
     </section>
   </main>
   <footer><span>LeanTrace</span><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a><a href="https://www.youtube.com/@LeanTrace">YouTube</a></footer>

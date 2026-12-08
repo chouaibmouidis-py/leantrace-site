@@ -29,3 +29,11 @@ figure a { display: block; }
 figure img { display: block; width: 100%; height: auto; border: 1px solid #395247; border-radius: .4rem; }
 figcaption { font-size: .925rem; }
 footer { border-block: 1px solid #395247 0; }
+header nav { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+header nav a { padding: .35rem .65rem; border-radius: .3rem; text-decoration: none; }
+header nav a[aria-current="page"] { background: #253e32; color: #f0f6ed; }
+.page { padding-block: clamp(2.5rem, 7vw, 5rem) 2.5rem; }
+.page h1 { font-size: clamp(2.2rem, 6vw, 4rem); }
+.page p { max-width: 62ch; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #080f0b; border: 1px solid #395247; border-radius: .4rem; }
+@media (max-width: 40rem) { header nav { order: 1; width: 100%; } }
