@@ -20,4 +20,12 @@ p { color: #c0d1c6; }
 .layers li { padding: 1.4rem; background: #192c23; border: 1px solid #395247; border-radius: .4rem; }
 .layers p { margin: .5rem 0 0; }
 .evidence { padding-block: 3rem; }
+.evidence-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); align-items: start; gap: 2rem; margin-block: 1.4rem; }
+.guarantees, figure { margin: 0; }
+.guarantees div + div { border-top: 1px solid #395247; padding-top: .8rem; margin-top: .8rem; }
+.guarantees dt { font-weight: 650; }
+.guarantees dd, figcaption { color: #c0d1c6; margin: .25rem 0 0; }
+figure a { display: block; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid #395247; border-radius: .4rem; }
+figcaption { font-size: .925rem; }
 footer { border-block: 1px solid #395247 0; }
