@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LeanTrace is a Python data engineering framework for traceable workflows, from ingestion to SQL.">
+  <title>FAQ — LeanTrace</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="menu.js?v=3" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+    </button>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="Close menu" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="solution.html">Solution</a>
+<a href="demo.html">Demo</a>
+<a href="verified-behavior.html">Verified behavior</a>
+<a href="about.html">About</a>
+<a href="faq.html" aria-current="page">FAQ</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </dialog>
+  <main><section class="page"><p class="eyebrow">Questions, answered.</p><h1>Understand the workflow.</h1><p>Practical answers about the framework and the hosted service being developed.</p></section><section class="evidence faq"><details><summary>What does LeanTrace do?</summary><p>It receives source data, preserves Raw inputs, applies configured quality checks in Silver and publishes Gold datasets for SQL analysis.</p></details><details><summary>Who manages the infrastructure?</summary><p>For the planned hosted service, LeanTrace operates the framework and cluster. Capacity profiles are internal operator settings.</p></details><details><summary>Can a customer manage their own rules?</summary><p>The planned customer workspace will let authorized administrators define SQL transformations and quality checks, preview results and schedule Gold updates. This workflow is under development.</p></details><details><summary>Can Gold updates run automatically?</summary><p>Scheduled updates with saved rules are part of the hosted service design. The current demonstration shows explicit publication; scheduling is not yet available.</p></details><details><summary>What happens when records fail validation?</summary><p>Missing primary keys block Silver by default. An explicit retry can separate rejected records while processing accepted rows. Duplicate primary keys remain blocking.</p></details><details><summary>Does the demo require source code access?</summary><p>You can watch the embedded walkthrough without accessing the source code. The separate GitHub sandbox is an example you can run yourself.</p></details><details><summary>What has been verified?</summary><p>Focused checks cover integrity, publication, rejection and Kafka replay scenarios. Endurance qualification is underway. The verified behavior page explains the current scope.</p></details></section></main>
+  <footer><span>LeanTrace</span><a href="policies.html#data">Data handling</a><a href="policies.html#privacy">Website privacy</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>
