@@ -6,22 +6,32 @@
   <meta name="description" content="LeanTrace is a Python data engineering framework for traceable workflows, from ingestion to SQL.">
   <title>LeanTrace — Traceable data workflows</title>
   <link rel="icon" href="logo.png">
-  <link rel="stylesheet" href="style.css">
-  <script src="menu.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="menu.js?v=2" defer></script>
 </head>
 <body>
   <header>
     <a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a>
-    <details class="site-menu">
-      <summary>Menu <span class="menu-icon" aria-hidden="true"></span></summary>
+    <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+    </button>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" autofocus>Close <span aria-hidden="true">×</span></button>
+        </form>
+      </div>
       <nav aria-label="Main navigation">
         <a href="./" aria-current="page">Home</a>
         <a href="verified-behavior.html">Verified behavior</a>
         <a href="demo.html">Demo</a>
         <a href="mailto:contact@leantrace.org">Contact</a>
       </nav>
-    </details>
-  </header>
+    </div>
+  </dialog>
   <main>
     <section class="hero">
       <h1>Traceable data workflows,<br> from ingestion to SQL.</h1>

@@ -7,7 +7,7 @@ header, footer { padding-block: 1.25rem; border-block-end: 1px solid #395247; }
 header { justify-content: space-between; gap: .75rem; }
 .brand { display: inline-flex; align-items: center; gap: .65rem; font: bold 1.5rem Georgia, serif; text-decoration: none; }
 a { color: #b8e5c7; text-underline-offset: .2em; }
-a:focus-visible, summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hero { padding-block: clamp(3rem, 9vw, 7rem) 3rem; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.12; margin: 0; }
 h1 { font-size: clamp(2.2rem, 7vw, 5.25rem); max-width: 18ch; }
@@ -29,23 +29,46 @@ figure a { display: block; }
 figure img { display: block; width: 100%; height: auto; border: 1px solid #395247; border-radius: .4rem; }
 figcaption { font-size: .925rem; }
 footer { border-block: 1px solid #395247 0; }
-.site-menu { position: relative; z-index: 2; margin-inline-start: auto; }
-.site-menu summary { display: flex; align-items: center; justify-content: center; gap: .65rem; min-height: 44px; padding: .45rem .8rem; border: 1px solid #395247; border-radius: .4rem; list-style: none; cursor: pointer; }
-.site-menu summary::-webkit-details-marker { display: none; }
-.site-menu summary:hover, .site-menu[open] summary { background: #192c23; }
-.menu-icon { width: .92rem; height: .65rem; border-block: 1px solid currentColor; transition: transform 160ms ease; }
-.site-menu[open] .menu-icon { transform: rotate(90deg); }
-.site-menu nav { position: absolute; inset-block-start: calc(100% + .6rem); inset-inline-end: 0; width: min(16rem, calc(100vw - 2.5rem)); padding: .45rem; border: 1px solid #395247; border-radius: .55rem; background: #192c23; box-shadow: 0 12px 30px #080f0b70; }
-.site-menu[open] nav { animation: menu-open 180ms ease-out; }
-.site-menu nav a { display: block; min-height: 44px; padding: .55rem .7rem; border-radius: .3rem; text-decoration: none; }
-.site-menu nav a:hover, .site-menu nav a[aria-current="page"] { background: #253e32; color: #f0f6ed; }
-@keyframes menu-open {
-  from { opacity: 0; transform: translateY(-.35rem); }
-  to { opacity: 1; transform: translateY(0); }
+.menu-trigger, .menu-heading button {
+  min-height: 44px;
+  padding: .5rem .8rem;
+  border: 1px solid #526e60;
+  border-radius: .4rem;
+  background: #192c23;
+  color: #f0f6ed;
+  font: inherit;
+  cursor: pointer;
 }
+.menu-trigger span, .menu-heading button span { margin-inline-start: .4rem; }
+button:focus-visible { outline: 2px solid #b8e5c7; outline-offset: 4px; }
+.site-menu {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(25rem, 88vw);
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  border-inline-start: 1px solid #526e60;
+  background: #192c23;
+  color: #f0f6ed;
+  box-shadow: -16px 0 48px #080f0b80;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.site-menu[open] { animation: menu-enter 300ms ease-out both; }
+.site-menu::backdrop { background: #080f0ba6; animation: backdrop-enter 300ms ease-out both; }
+html:has(.site-menu[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.menu-panel { min-height: 100%; padding: clamp(1rem, 5vw, 2rem); }
+.menu-heading { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-block-end: 1.2rem; }
+.site-menu nav a { display: block; min-height: 48px; padding: .65rem .85rem; border-radius: .4rem; text-decoration: none; }
+.site-menu nav a:hover, .site-menu nav a[aria-current="page"] { background: #2a4437; color: #f0f6ed; }
+@keyframes menu-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes backdrop-enter { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  .menu-icon { transition: none; }
-  .site-menu[open] nav { animation: none; }
+  .site-menu[open], .site-menu::backdrop { animation: none; }
 }
 .page { padding-block: clamp(2.5rem, 7vw, 5rem) 2.5rem; }
 .page h1 { font-size: clamp(2.2rem, 6vw, 4rem); }

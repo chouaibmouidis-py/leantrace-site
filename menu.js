@@ -1,15 +1,10 @@
-const menu = document.querySelector(".site-menu");
-const trigger = menu.querySelector("summary");
+const menu = document.querySelector("#site-menu");
+const trigger = document.querySelector(".menu-trigger");
 
-document.addEventListener("click", (event) => {
-  if (menu.open && !menu.contains(event.target)) {
-    menu.open = false;
-  }
-});
+trigger.addEventListener("click", () => menu.showModal());
 
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menu.open) {
-    menu.open = false;
-    trigger.focus();
+menu.addEventListener("click", (event) => {
+  if (event.target === menu) {
+    menu.close();
   }
 });
