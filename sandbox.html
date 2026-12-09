@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What the public LeanTrace sandbox reproduces, and what it does not.">
+  <title>Public sandbox — LeanTrace</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="menu.js?v=3" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+    </button>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="Close menu" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="solution.html">Solution</a>
+<a href="demo.html">Demo</a>
+<a href="verified-behavior.html">Verified behavior</a>
+<a href="engineering.html">Engineering paper</a>
+<a href="about.html">About</a>
+<a href="faq.html">FAQ</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </dialog>
+  <main class="sandbox">
+    <section class="page">
+      <p class="eyebrow">PUBLIC SANDBOX / LOCAL EXERCISE</p>
+      <h1>What the sandbox reproduces.</h1>
+      <p>The product walkthrough and the public sandbox are separate examples. The video follows six synthetic orders inside the admin workspace. The public repository runs a smaller machine-measurement exercise on your machine, without a cloud account, credentials or a database server.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/chouaibmouidis-py/leantrace-sandbox">Open the sandbox repository <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="demo.html">Watch the product walkthrough →</a>
+      </div>
+    </section>
+
+    <section class="evidence" aria-labelledby="reproduced-title">
+      <h2 id="reproduced-title">Reproduced locally.</h2>
+      <p>The sandbox uses four synthetic measurement rows and its own example code. It is intentionally narrower than the framework, but the checks it does run are explicit and testable.</p>
+      <div class="evidence-table-wrap" tabindex="0" role="region" aria-label="What the public sandbox reproduces">
+        <table class="evidence-table">
+          <caption>Sandbox scope</caption>
+          <thead><tr><th scope="col">Check</th><th scope="col">Public sandbox</th><th scope="col">Wider evidence</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Raw integrity</th><td>Preserves the source bytes and records their SHA-256 in <code>manifest.json</code>.</td><td><a href="verified-behavior.html">Verified behavior</a> and the <a href="engineering.html">engineering paper</a>.</td></tr>
+            <tr><th scope="row">Schema validation</th><td>Requires the exact header <code>machine_id,measured_at,temperature_c</code> and rejects unexpected or reordered columns.</td><td>Typed readers and configured contracts are described on the <a href="solution.html">solution page</a>.</td></tr>
+            <tr><th scope="row">Row rejection</th><td>Retains missing-key rows and null or non-finite temperatures with an explicit <code>rejection_reason</code>.</td><td>Primary-key and relationship checks are listed in verified behavior.</td></tr>
+            <tr><th scope="row">Duplicate keys</th><td>Stops the run before Gold when a complete key repeats.</td><td>Duplicate publication blocking is covered by framework tests.</td></tr>
+            <tr><th scope="row">Empty results</th><td>Refuses to publish an empty Gold result for an empty file, a header-only file or a run with no accepted rows.</td><td>Failure and publication behavior is summarized in verified behavior.</td></tr>
+            <tr><th scope="row">Gold output</th><td>Publishes per-machine count, average and maximum temperature for the accepted rows.</td><td>Gold SQL publication and consumer queries are described in the demo and solution pages.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Run the checks with the locked environment:</p>
+      <pre><code>git clone https://github.com/chouaibmouidis-py/leantrace-sandbox.git
+cd leantrace-sandbox
+uv run --locked python sandbox.py
+uv run --locked python -m unittest discover -s tests -v</code></pre>
+      <p>The expected result is 3 accepted measurements, 1 rejected measurement with a missing machine ID, and 2 machine summaries in <code>output/gold.csv</code>.</p>
+    </section>
+
+    <section class="evidence" aria-labelledby="not-reproduced-title">
+      <h2 id="not-reproduced-title">Not reproduced locally.</h2>
+      <p>The sandbox is a data-quality exercise, not a hosted deployment. It does not include:</p>
+      <dl class="guarantees">
+        <div><dt>Network source connectors</dt><dd>HTTP, PostgreSQL, S3, SFTP and Kafka ingestion are not exercised by this local example.</dd></div>
+        <div><dt>Workspace roles and contracts</dt><dd>Administrator and consumer roles, versioned business rules, quarantine screens and scheduled Gold publication are shown in the walkthrough, not in the sandbox.</dd></div>
+        <div><dt>Notifications and destinations</dt><dd>Email delivery and Power BI or Tableau connectivity are not demonstrated.</dd></div>
+        <div><dt>Endurance and performance</dt><dd>The measured campaign and benchmark results come from their own controlled runs; the sandbox does not reproduce those timings or volumes.</dd></div>
+        <div><dt>Hosted service</dt><dd>The hosted service remains under development. Deployment, isolation and external connections require qualification in their target environment.</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">Read the framework guarantees in the repository →</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>LeanTrace</span><a href="policies.html#data">Data handling</a><a href="policies.html#privacy">Website privacy</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>

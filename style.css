@@ -128,3 +128,8 @@ main{width:min(90rem,calc(100% - 5rem))}.launch-hero{display:grid;grid-template-
 
 /* Executive reading and plain-language home evidence. */
 .paper-subtitle{font-size:clamp(1.1rem,2.1vw,1.5rem);color:#d4edb4;font-weight:600;max-width:45ch!important}.executive-summary{padding:clamp(1.5rem,3vw,2.5rem);background:#192c23;border-left:3px solid #bdd8a4;margin-bottom:2rem}.executive-summary h2{font-size:1.8rem;margin-bottom:1rem}.executive-summary ol{padding-left:1.4rem;margin-block:1.5rem}.executive-summary li{color:#c0d1c6;margin-block:1rem;padding-left:.4rem;max-width:85ch}.executive-summary strong{color:#f0f6ed}.summary-scope{font-size:.9rem;margin-bottom:0}.home-results{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;padding-block:4rem;border-bottom:1px solid #395247}.home-results h2{font-size:clamp(2rem,4vw,3.5rem)}.home-results p{max-width:49ch}.home-result-facts{margin:0}.home-result-facts>div{padding:1.2rem 0;border-bottom:1px solid #395247}.home-result-facts>div:first-child{padding-top:0}.home-result-facts dt{font-size:1.4rem;font-weight:600;color:#d4edb4}.home-result-facts dd{margin:.35rem 0 0;color:#c0d1c6}@media(max-width:850px){.home-results{grid-template-columns:1fr;gap:2rem;padding-block:3rem}}
+
+/* Public sandbox page. */
+.sandbox pre{padding:1.5rem;background:#192c23;border:1px solid #395247;overflow-x:auto;max-width:100%}
+.sandbox pre code{white-space:pre}
+.sandbox code{overflow-wrap:anywhere;font-size:.9em}
