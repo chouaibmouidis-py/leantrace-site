@@ -28,6 +28,7 @@
 <a href="solution.html">Solution</a>
 <a href="demo.html">Demo</a>
 <a href="verified-behavior.html" aria-current="page">Verified behavior</a>
+<a href="engineering.html">Engineering paper</a>
 <a href="about.html">About</a>
 <a href="faq.html">FAQ</a>
 <a href="contact.html">Contact</a></nav>
@@ -60,7 +61,34 @@
         </figure>
       </div>
       <h2>Verification scope</h2>
-      <p>Kafka evidence covers bounded runs and replay. Continuous operation and power-loss recovery still require validation.</p>
+      <p>Kafka checks cover bounded runs, identical delivery replay and planned checkpoint handovers using simulated messages. Live-broker endurance and power-loss recovery require separate validation.</p>
+    </section>
+
+    <section class="evidence endurance" id="ingestion-endurance" aria-labelledby="endurance-title">
+      <p class="eyebrow">MEASURED / DECEMBER 8–9, 2026</p>
+      <h2 id="endurance-title">Independent sources.<br>Visible outcomes.</h2>
+      <p>Three live public APIs and a synthetic Kafka stream exercised reception, Raw integrity and checkpoint handovers. Each result below belongs to its own environment.</p>
+      <ul class="layers endurance-metrics" aria-label="GitHub Actions campaign totals">
+        <li><h3>22 active hours</h3><p>Four sequential GitHub Actions legs, each lasting 5 h 30.</p></li>
+        <li><h3>15,840 deliveries</h3><p>Verified synthetic Kafka events across two partitions, with contiguous positions across checkpoints.</p></li>
+        <li><h3>264 replay checks</h3><p>Repeated identical deliveries reused the existing Raw file within each runner.</p></li>
+      </ul>
+      <div class="evidence-table-wrap" tabindex="0" role="region" aria-label="Endurance results by environment">
+        <table class="evidence-table">
+          <caption>Separate runs, reported separately</caption>
+          <thead><tr><th scope="col">Environment</th><th scope="col">Duration</th><th scope="col">Observed result</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">GitHub Actions · Ubuntu</th><td>22 active hours across four legs</td><td>264 USGS responses, 264 NOAA responses and 263 NASA responses verified. One NASA read timeout. All ingestion legs reached their finish event.</td></tr>
+            <tr><th scope="row">AWS EC2 · Amazon Linux</th><td>5 h 30</td><td>66 responses verified per API and 3,960 synthetic Kafka deliveries. Normal finish with a saved checkpoint; no HTTP or transport errors found.</td></tr>
+            <tr><th scope="row">Local · macOS</th><td>About 5 h 47 between logged endpoints</td><td>58 responses verified per API and 3,527 synthetic deliveries. Three connection errors followed by successful polls. No final checkpoint: this run remains incomplete.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="evidence-grid">
+        <div><h3>An incident stays visible.</h3><p>A NASA read timeout was recorded while the other sources continued. The failed poll was not shown as a successful collection. This observation does not establish the cause of the communication failure.</p><p>The original report blocked the next jobs on that completeness failure. After an orchestration correction, the remaining legs resumed from the saved checkpoint. The approximately ten-minute handover gap remains in the evidence.</p></div>
+        <div><h3>A result has a defined scope.</h3><p>This campaign tested ingestion into Raw, not a full Silver/Gold workload or a live Kafka broker. The 22 hours are cumulative across runners, not 24 uninterrupted hours in one process.</p><p>Memory spot readings were collected, but no continuous RAM curve was recorded. These results do not establish a zero-leak guarantee or sector certification.</p></div>
+      </div>
+      <a class="text-link" href="engineering.html">Read the engineering paper and evidence scope →</a>
     </section>
   </main>
   <footer><span>LeanTrace</span><a href="policies.html#data">Data handling</a><a href="policies.html#privacy">Website privacy</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>

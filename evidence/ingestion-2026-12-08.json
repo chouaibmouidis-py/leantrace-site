@@ -1,0 +1,160 @@
+{
+  "campaign": "2026-12-08 ingestion endurance",
+  "scope": "HTTP Raw integrity and synthetic Kafka adapter delivery/replay; no Silver/Gold workload",
+  "github_active_hours": 22,
+  "github_run_ids": [
+    "48071707075",
+    "48198836112"
+  ],
+  "legs": [
+    {
+      "artifact_id": 16202299131,
+      "started_at": "2026-12-08T13:35:12.465876+00:00",
+      "finished_at": "2026-12-08T19:05:12.466956+00:00",
+      "active_seconds": 19800.001,
+      "gap_seconds": null,
+      "start_sequences": {
+        "kafka_simulated": 0,
+        "noaa_nws": 0,
+        "nasa_eonet": 0,
+        "usgs": 0
+      },
+      "checkpoint": {
+        "finished_at": "2026-12-08T19:05:12.467109+00:00",
+        "next_sequence": {
+          "usgs": 66,
+          "nasa_eonet": 66,
+          "noaa_nws": 66,
+          "kafka_simulated": 3960
+        }
+      },
+      "counts": {
+        "run/started": 1,
+        "kafka_simulated/replay_verified": 66,
+        "kafka_simulated/verified": 3960,
+        "usgs/verified": 66,
+        "noaa_nws/verified": 66,
+        "nasa_eonet/verified": 66,
+        "run/finished": 1
+      },
+      "reservations_at_finish": 0,
+      "kafka_contiguous": true,
+      "errors": [],
+      "leg": 1
+    },
+    {
+      "artifact_id": 16233523994,
+      "started_at": "2026-12-08T19:05:32.635305+00:00",
+      "finished_at": "2026-12-09T00:35:32.636248+00:00",
+      "active_seconds": 19800.001,
+      "gap_seconds": 20.168187,
+      "start_sequences": {
+        "usgs": 66,
+        "nasa_eonet": 66,
+        "noaa_nws": 66,
+        "kafka_simulated": 3960
+      },
+      "checkpoint": {
+        "finished_at": "2026-12-09T00:35:32.636398+00:00",
+        "next_sequence": {
+          "usgs": 132,
+          "nasa_eonet": 132,
+          "noaa_nws": 132,
+          "kafka_simulated": 7920
+        }
+      },
+      "counts": {
+        "run/started": 1,
+        "kafka_simulated/replay_verified": 66,
+        "kafka_simulated/verified": 3960,
+        "usgs/verified": 66,
+        "noaa_nws/verified": 66,
+        "nasa_eonet/verified": 65,
+        "nasa_eonet/transport_error": 1,
+        "run/finished": 1
+      },
+      "reservations_at_finish": 0,
+      "kafka_contiguous": true,
+      "errors": [
+        {
+          "at": "2026-12-08T20:00:52.824513+00:00",
+          "source": "nasa_eonet",
+          "outcome": "transport_error",
+          "sequence": 77,
+          "error": "ReadTimeout"
+        }
+      ],
+      "leg": 2
+    },
+    {
+      "artifact_id": 16254649410,
+      "started_at": "2026-12-09T00:45:31.349688+00:00",
+      "finished_at": "2026-12-09T06:15:31.350757+00:00",
+      "active_seconds": 19800.001,
+      "gap_seconds": 598.713283,
+      "start_sequences": {
+        "usgs": 132,
+        "nasa_eonet": 132,
+        "noaa_nws": 132,
+        "kafka_simulated": 7920
+      },
+      "checkpoint": {
+        "finished_at": "2026-12-09T06:15:31.350912+00:00",
+        "next_sequence": {
+          "usgs": 198,
+          "nasa_eonet": 198,
+          "noaa_nws": 198,
+          "kafka_simulated": 11880
+        }
+      },
+      "counts": {
+        "run/started": 1,
+        "kafka_simulated/replay_verified": 66,
+        "kafka_simulated/verified": 3960,
+        "usgs/verified": 66,
+        "noaa_nws/verified": 66,
+        "nasa_eonet/verified": 66,
+        "run/finished": 1
+      },
+      "reservations_at_finish": 0,
+      "kafka_contiguous": true,
+      "errors": [],
+      "leg": 3
+    },
+    {
+      "artifact_id": 16279980099,
+      "started_at": "2026-12-09T06:15:50.769188+00:00",
+      "finished_at": "2026-12-09T11:45:50.770089+00:00",
+      "active_seconds": 19800.001,
+      "gap_seconds": 19.418269,
+      "start_sequences": {
+        "usgs": 198,
+        "nasa_eonet": 198,
+        "noaa_nws": 198,
+        "kafka_simulated": 11880
+      },
+      "checkpoint": {
+        "finished_at": "2026-12-09T11:45:50.770212+00:00",
+        "next_sequence": {
+          "usgs": 264,
+          "nasa_eonet": 264,
+          "noaa_nws": 264,
+          "kafka_simulated": 15840
+        }
+      },
+      "counts": {
+        "run/started": 1,
+        "kafka_simulated/replay_verified": 66,
+        "kafka_simulated/verified": 3960,
+        "usgs/verified": 66,
+        "noaa_nws/verified": 66,
+        "nasa_eonet/verified": 66,
+        "run/finished": 1
+      },
+      "reservations_at_finish": 0,
+      "kafka_contiguous": true,
+      "errors": [],
+      "leg": 4
+    }
+  ]
+}
