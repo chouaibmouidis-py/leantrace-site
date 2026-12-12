@@ -121,8 +121,32 @@ Spot observations found approximately 20 MiB Python RSS locally and about
 full-run curves. No continuous RSS series was captured for this campaign.
 We make no zero-leak claim or whole-pipeline memory claim from these results.
 
-Next measurements should add continuous RSS sampling, a 24-hour run in one
-process, retained Raw fixtures for offline replay, and controlled network-failure
+## Update: 66 hours in one process on AWS (December 9–12, 2026)
+
+A second AWS EC2 run (Amazon Linux 2023, Python 3.12.15, harness commit
+`521810c`) ran the same four flows in one process from 2026-12-09 20:03:43 to
+2026-12-12 14:01:09 UTC (65 h 57 min). Structured summary:
+`ingestion-2026-12-09-aws.json`.
+
+| Metric | Recorded value |
+| --- | --- |
+| USGS / NOAA NWS / NASA EONET verified | 792 / 792 / 792 |
+| HTTP or transport errors | 0 |
+| Polling cadence | Median 300 s per source; longest interval 327 s (NASA) |
+| Synthetic Kafka deliveries verified | 47,489; contiguous offsets in both partitions |
+| Repeated-delivery checks | 792 |
+| RSS samples | 15,830, every 15 s |
+| Python RSS | 34.8 MiB at start; 43.8–45.3 MiB after the first hour |
+
+The run was requested for 72 hours (`--minutes 4320`). The operator stopped it
+with SIGINT after about 66 hours to start the next qualification. The harness
+writes its finish event and checkpoint only at the planned deadline, so neither
+exists for this run. The event log and Raw files are complete up to the stop.
+Kafka remains simulated.
+
+Next measurements should add a live Kafka broker, several real sources running
+together, a clean shutdown that writes the final checkpoint on an operator stop,
+retained Raw fixtures for offline replay, and controlled network-failure
 scenarios. The existing HTTP 429 branch ends that source's polling loop; the
 observed timeout behavior must not be generalized to every HTTP error.
 
