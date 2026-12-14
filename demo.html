@@ -44,8 +44,8 @@
 <p><a href="https://youtu.be/MURyA4HrJh8" target="_blank" rel="noopener noreferrer">Watch the real-data workflow on YouTube</a></p>
 <h3>Watch the local version</h3>
 <video controls preload="metadata" poster="workflow-holidays-cover.jpg" style="display:block;width:100%;aspect-ratio:16/9"><source src="workflow-holidays.mp4" type="video/mp4"><track kind="captions" src="workflow-holidays.en.vtt" srclang="en" label="English" default></video>
-<p>English narration and captions. Cloud deployment is not tied to MotherDuck: PostgreSQL destinations can be hosted locally or on cloud infrastructure. MotherDuck is the cloud example demonstrated here. Tableau displays the real <code>gold.noaa_alerts</code> table through a live MotherDuck connection: 13 fields and 668 rows in the captured snapshot. Docker shows the separate local PostgreSQL instance on port 5433. Counts describe the captured snapshots, not permanent totals.</p>
-<p>Application notifications are visible. SMTP is not configured in this recorded workspace. The synchronization journal records transfers; it is distinct from retained data history. Power BI is not demonstrated.</p>
+<p>English narration and captions. Connect Gold to a database hosted locally or in the cloud. This recording uses MotherDuck for the cloud example. Tableau displays the real <code>gold.noaa_alerts</code> table through a live MotherDuck connection: 13 fields and 668 rows in the captured snapshot. Docker shows the separate local PostgreSQL instance on port 5433. Counts describe the captured snapshots, not permanent totals.</p>
+<p>Follow application notifications and the synchronization journal, with the table, execution identifier, row count and result of each transfer. The <a href="engineering.html#current-workspace">technical record</a> describes the exact scope shown.</p>
 <p><a href="workflow-holidays.mp4">Download the workflow video</a> · <a href="workflow-holidays.en.vtt">English captions</a></p>
 <p class="eyebrow">SECURITY WALKTHROUGH</p>
       <h2>Every door around your data, closed.</h2>
@@ -53,11 +53,11 @@
       <iframe src="https://www.youtube-nocookie.com/embed/ou8KEH0dpXg" title="LeanTrace security: invitation, two-factor sign-in, lockout and IP allowlist" width="1280" height="720" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <p><a href="https://youtu.be/ou8KEH0dpXg" target="_blank" rel="noopener noreferrer">Watch the security video on YouTube</a></p>
       <p>Recorded locally with test accounts. Addresses and operator commands are blurred.</p>
-      <h2>The data workflow</h2>
+      <h2>Earlier walkthrough · synthetic orders</h2>
       <p>Explore the updated interface: format standardization, business rules, quarantine, scheduled Gold publication, notifications, PostgreSQL destination configuration, and consumer SQL queries. This walkthrough follows six synthetic orders, with two accepted into Gold, and includes English narration and captions.</p>
       <iframe src="https://www.youtube-nocookie.com/embed/TbRIWUgPMa0" title="LeanTrace updated interface walkthrough" width="1280" height="720" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <p><a href="https://youtu.be/TbRIWUgPMa0" target="_blank" rel="noopener noreferrer">Watch the walkthrough on YouTube</a></p>
-      <p>This earlier six-order video is an isolated local demonstration. Notification settings and PostgreSQL destination configuration are shown; external SMTP delivery and end-to-end Power BI or Tableau connectivity are not demonstrated. </p>
+      <p>Earlier walkthrough: six synthetic orders, notification settings and PostgreSQL destination configuration. The current public-data workflow appears above.</p>
       <p>The public sandbox is a separate example: it runs four synthetic machine measurements locally and checks their Raw, Silver and Gold results. See <a href="sandbox.html">what the sandbox reproduces</a>.</p>
       <div class="actions">
         <a href="verified-behavior.html">See the verified behavior</a>
