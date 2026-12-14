@@ -72,14 +72,14 @@ uv run --locked python -m unittest discover -s tests -v</code></pre>
     </section>
 
     <section class="evidence" aria-labelledby="not-reproduced-title">
-      <h2 id="not-reproduced-title">Not reproduced locally.</h2>
+      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">Read the current product workflow and its recorded evidence →</a></p><h2 id="not-reproduced-title">Not reproduced locally.</h2>
       <p>The sandbox is a data-quality exercise, not a hosted deployment. It does not include:</p>
       <dl class="guarantees">
         <div><dt>Network source connectors</dt><dd>HTTP, PostgreSQL, S3, SFTP and Kafka ingestion are not exercised by this local example.</dd></div>
         <div><dt>Workspace roles and contracts</dt><dd>Administrator and consumer roles, versioned business rules, quarantine screens and scheduled Gold publication are shown in the walkthrough, not in the sandbox.</dd></div>
-        <div><dt>Notifications and destinations</dt><dd>Email delivery and Power BI or Tableau connectivity are not demonstrated.</dd></div>
+        <div><dt>Notifications and destinations</dt><dd>The local sandbox does not reproduce external connections. The product recording separately shows Tableau reading real Gold data through a cloud connection.</dd></div>
         <div><dt>Endurance and performance</dt><dd>The measured campaign and benchmark results come from their own controlled runs; the sandbox does not reproduce those timings or volumes.</dd></div>
-        <div><dt>Hosted service</dt><dd>The hosted service remains under development. Deployment, isolation and external connections require qualification in their target environment.</dd></div>
+        <div><dt>Hosted service</dt><dd>The sandbox runs locally. Deployment, isolation and external connections depend on the target environment.</dd></div>
       </dl>
       <div class="actions">
         <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">Read the framework guarantees in the repository →</a>
