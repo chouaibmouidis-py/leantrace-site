@@ -30,17 +30,17 @@ Monitoring connects the result to its execution. Notifications show accepted and
 00:01:42.450 --> 00:01:57.108
 The administrator configures the sender, administrator recipients, and consumer recipients. SMTP uses the mail provider settings. This workspace has no SMTP connection configured, so no email delivery is claimed here.
 
-00:01:58.017 --> 00:02:08.522
-Gold snapshots can be synchronized to PostgreSQL or MotherDuck. This workspace selects twenty-two published tables and synchronizes them after successful Gold publication.
+00:01:58.017 --> 00:02:10.971
+Cloud deployment is not tied to MotherDuck. PostgreSQL can run locally or on cloud infrastructure. Here, MotherDuck is the cloud example, with twenty-two published tables selected for automatic synchronization.
 
-00:02:09.422 --> 00:02:22.585
+00:02:11.884 --> 00:02:25.047
 The synchronization journal records the table, Gold run identifier, row count, and outcome. These are actual cloud publications. This journal tracks transfers; it is separate from historical data retention.
 
-00:02:23.489 --> 00:02:34.436
+00:02:25.950 --> 00:02:36.898
 Now the data is visible in Tableau through MotherDuck, using a live connection. The NOAA alerts table displays thirteen fields and six hundred and sixty-eight rows in this captured snapshot.
 
-00:02:35.336 --> 00:02:46.802
+00:02:37.798 --> 00:02:49.264
 The local PostgreSQL instance runs in Docker, with port fifty-four thirty-three forwarded to PostgreSQL. This is a separate local destination from the MotherDuck connection shown in Tableau.
 
-00:02:48.202 --> 00:02:52.902
+00:02:50.664 --> 00:02:55.364
 Happy holidays. Learn more at leantrace.org.
