@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:04.300 --> 00:00:06.500
+Happy holidays from LeanTrace.
+
+00:00:08.300 --> 00:00:18.399
+Here is LeanTrace on real public data. Fifteen sources are configured in one workspace. Select a source to inspect its connection and its extraction and Silver schedules.
+
+00:00:19.300 --> 00:00:29.696
+Each source has its own timing. This Parquet source contains New York taxi trips. Extraction and Silver processing have separate intervals, configured by the administrator.
+
+00:00:30.600 --> 00:00:42.739
+Silver starts with explicit conversions. Map fields, choose types, and normalize timestamps. The original Raw files stay intact. Saved versions identify the plan applied to each run.
+
+00:00:43.638 --> 00:00:53.859
+Business rules are versioned separately. The administrator defines the conditions, previews them, and activates a version. Rows that fail validation go to quarantine with a reason.
+
+00:00:54.772 --> 00:01:05.722
+Published Silver data remains browsable by source and execution. This Velib run contains fifteen hundred and twenty-five accepted records. The screen previews fifty rows from that selected run.
+
+00:01:06.622 --> 00:01:16.403
+Gold exposes twenty-two published tables, including summaries and detailed records. Here, a read-only query finds the Velib stations with the most available bikes.
+
+00:01:17.303 --> 00:01:28.421
+The query returns station identifiers, available bikes, and available docks. The bike share is calculated from those two counts. The result is visible directly in the workspace.
+
+00:01:29.336 --> 00:01:41.550
+Monitoring connects the result to its execution. Notifications show accepted and quarantined counts with real run identifiers. Application notifications remain available independently of email delivery.
+
+00:01:42.450 --> 00:01:57.108
+The administrator configures the sender, administrator recipients, and consumer recipients. SMTP uses the mail provider settings. This workspace has no SMTP connection configured, so no email delivery is claimed here.
+
+00:01:58.017 --> 00:02:08.522
+Gold snapshots can be synchronized to PostgreSQL or MotherDuck. This workspace selects twenty-two published tables and synchronizes them after successful Gold publication.
+
+00:02:09.422 --> 00:02:22.585
+The synchronization journal records the table, Gold run identifier, row count, and outcome. These are actual cloud publications. This journal tracks transfers; it is separate from historical data retention.
+
+00:02:23.489 --> 00:02:34.436
+Now the data is visible in Tableau through MotherDuck, using a live connection. The NOAA alerts table displays thirteen fields and six hundred and sixty-eight rows in this captured snapshot.
+
+00:02:35.336 --> 00:02:46.802
+The local PostgreSQL instance runs in Docker, with port fifty-four thirty-three forwarded to PostgreSQL. This is a separate local destination from the MotherDuck connection shown in Tableau.
+
+00:02:48.202 --> 00:02:52.902
+Happy holidays. Learn more at leantrace.org.

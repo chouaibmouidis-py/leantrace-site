@@ -37,7 +37,14 @@
   <main>
     <section class="page">
       <h1>LeanTrace in action</h1>
-      <p class="eyebrow">NEW / DECEMBER 2026 / SECURITY</p>
+      <p class="eyebrow">REAL SOURCES / CURRENT WORKSPACE</p>
+<h2>From public sources to usable Gold tables.</h2>
+<p>Follow the tab-based workspace: source schedules, versioned Silver conversions and business rules, published runs, Gold SQL, notifications and database synchronization. The recording shows 15 configured sources and 22 published Gold tables, with real execution identifiers.</p>
+<video controls preload="metadata" poster="workflow-holidays-cover.jpg" style="display:block;width:100%;aspect-ratio:16/9"><source src="workflow-holidays.mp4" type="video/mp4"><track kind="captions" src="workflow-holidays.en.vtt" srclang="en" label="English" default></video>
+<p>English narration and captions. Tableau displays the real <code>gold.noaa_alerts</code> table through a live MotherDuck connection: 13 fields and 668 rows in the captured snapshot. Docker shows the separate local PostgreSQL instance on port 5433. Counts describe the captured snapshots, not permanent totals.</p>
+<p>Application notifications are visible. SMTP is not configured in this recorded workspace. The synchronization journal records transfers; it is distinct from retained data history. Power BI is not demonstrated.</p>
+<p><a href="workflow-holidays.mp4">Download the workflow video</a> · <a href="workflow-holidays.en.vtt">English captions</a></p>
+<p class="eyebrow">SECURITY WALKTHROUGH</p>
       <h2>Every door around your data, closed.</h2>
       <p>The full sign-in journey on the real product: first administrator invitation, strong passwords, two-factor sign-in, single-use recovery codes, account lockout and unlock, the IP allowlist at the front door, and the audit journal. 95 seconds, with English captions.</p>
       <iframe src="https://www.youtube-nocookie.com/embed/ou8KEH0dpXg" title="LeanTrace security: invitation, two-factor sign-in, lockout and IP allowlist" width="1280" height="720" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -47,7 +54,7 @@
       <p>Explore the updated interface: format standardization, business rules, quarantine, scheduled Gold publication, notifications, PostgreSQL destination configuration, and consumer SQL queries. This walkthrough follows six synthetic orders, with two accepted into Gold, and includes English narration and captions.</p>
       <iframe src="https://www.youtube-nocookie.com/embed/TbRIWUgPMa0" title="LeanTrace updated interface walkthrough" width="1280" height="720" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
       <p><a href="https://youtu.be/TbRIWUgPMa0" target="_blank" rel="noopener noreferrer">Watch the walkthrough on YouTube</a></p>
-      <p>This is an isolated local demonstration. Notification settings and PostgreSQL destination configuration are shown; external SMTP delivery and end-to-end Power BI or Tableau connectivity are not demonstrated. The hosted service remains under development.</p>
+      <p>This is an isolated local demonstration. Notification settings and PostgreSQL destination configuration are shown; external SMTP delivery and end-to-end Power BI or Tableau connectivity are not demonstrated. </p>
       <p>The public sandbox is a separate example: it runs four synthetic machine measurements locally and checks their Raw, Silver and Gold results. See <a href="sandbox.html">what the sandbox reproduces</a>.</p>
       <div class="actions">
         <a href="verified-behavior.html">See the verified behavior</a>
