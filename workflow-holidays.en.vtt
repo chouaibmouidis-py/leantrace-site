@@ -7,7 +7,7 @@ Happy holidays from LeanTrace.
 Here is LeanTrace on real public data. Fifteen sources are configured in one workspace. Select a source to inspect its connection and its extraction and Silver schedules.
 
 00:00:19.300 --> 00:00:29.696
-Each source has its own timing. This Parquet source contains New York taxi trips. Extraction and Silver processing have separate intervals, configured by the administrator.
+Each source has its own timing. This source contains New York taxi trips. Extraction and Silver processing have separate intervals, configured by the administrator.
 
 00:00:30.600 --> 00:00:42.739
 Silver starts with explicit conversions. Map fields, choose types, and normalize timestamps. The original Raw files stay intact. Saved versions identify the plan applied to each run.
@@ -31,16 +31,16 @@ Monitoring connects the result to its execution. Notifications show accepted and
 The administrator configures the sender, administrator recipients, and consumer recipients. SMTP uses the mail provider settings. This workspace has no SMTP connection configured, so no email delivery is claimed here.
 
 00:01:58.017 --> 00:02:10.971
-Cloud deployment is not tied to MotherDuck. PostgreSQL can run locally or on cloud infrastructure. Here, MotherDuck is the cloud example, with twenty-two published tables selected for automatic synchronization.
+Gold can be sent to a destination hosted locally or in the cloud. Here, twenty-two published tables are selected for automatic synchronization.
 
 00:02:11.884 --> 00:02:25.047
 The synchronization journal records the table, Gold run identifier, row count, and outcome. These are actual cloud publications. This journal tracks transfers; it is separate from historical data retention.
 
 00:02:25.950 --> 00:02:38.015
-Now the data is visible in Tableau through the configured cloud database, using a live connection. The NOAA alerts table displays thirteen fields and six hundred and sixty-eight rows in this captured snapshot.
+Now the data is visible in BI through the configured cloud database, using a live connection. The NOAA alerts table displays thirteen fields and six hundred and sixty-eight rows in this captured snapshot.
 
 00:02:38.917 --> 00:02:50.209
-The local PostgreSQL instance runs in Docker, with port fifty-four thirty-three forwarded to PostgreSQL. This is a separate local destination from the cloud connection shown in Tableau.
+The recording shows a separate local destination alongside the cloud connection used by the BI reader.
 
 00:02:51.617 --> 00:02:56.317
 Happy holidays. Learn more at leantrace.org.

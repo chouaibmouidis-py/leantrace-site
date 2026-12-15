@@ -2,27 +2,27 @@
 
 Campaign: December 8–9, 2026. All timestamps below are UTC.
 
-LeanTrace was exercised with three public HTTP sources and a synthetic Kafka
+LeanTrace was exercised with three public HTTP sources and a synthetic message stream
 message stream. The campaign checked reception into Raw, file integrity,
 independent source progress, repeated delivery and planned checkpoint handovers.
 It did not exercise the full Silver/Gold processing pipeline.
 
 ## Results by environment
 
-| Environment | Observed duration | HTTP results | Synthetic Kafka results | Completion |
+| Environment | Observed duration | HTTP results | Synthetic message stream results | Completion |
 | --- | --- | --- | --- | --- |
 | GitHub Actions, Ubuntu runners | 22 active hours across four 330-minute legs | USGS 264 verified; NOAA NWS 264 verified; NASA EONET 263 verified and one read timeout | 15,840 verified deliveries; 264 repeated-delivery checks | All four ingestion legs finished; checkpoints saved |
-| AWS EC2, Amazon Linux 2023, t3.small | 5 h 30 | 66 verified responses per source; no HTTP or transport errors found | 3,960 verified deliveries | Normal finish and checkpoint verified over SSH on December 8 |
+| Cloud instance, 2 vCPU and 2 GiB RAM | 5 h 30 | 66 verified responses per source; no HTTP or transport errors found | 3,960 verified deliveries | Normal finish and checkpoint verified over SSH on December 8 |
 | Local macOS | About 5 h 47 between first and last logged events | 58 verified responses per source; one connection error per source | 3,527 verified deliveries; 59 repeated-delivery checks | Incomplete: no finish event or final checkpoint; process no longer active at review |
 
 These durations are separate observations. They must not be added together to
 claim a single uninterrupted run. Four GitHub legs provide 22 active hours, not
-24 continuous hours in one process. AWS status here refers to the completed run
+24 continuous hours in one process. Cloud status here refers to the completed run
 already inspected; the later SSH timeout does not establish its current state.
 
 ## Four GitHub legs, one sequence of checkpoints
 
-| Leg | Start | Finish | NASA verified / errors | Kafka deliveries | Gap before leg |
+| Leg | Start | Finish | NASA verified / errors | Message stream deliveries | Gap before leg |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Dec 8, 13:35:12 | Dec 8, 19:05:12 | 66 / 0 | 3,960 | — |
 | 2 | Dec 8, 19:05:32 | Dec 9, 00:35:32 | 65 / 1 | 3,960 | 20.17 s |
@@ -33,10 +33,10 @@ USGS and NOAA each recorded 66 verified responses in every leg. All four legs
 ended with zero tracked ingestion reservations. Reservations are admission
 accounting, not a measurement of actual process RAM.
 
-The archived events contain contiguous synthetic Kafka positions within each
+The archived events contain contiguous synthetic message stream positions within each
 leg. Each following leg starts with exactly the counters saved by the preceding
 leg. The final synthetic sequence counter is 15,840. This check concerns the
-simulated stream, not a live Kafka broker or messages arriving during handover.
+simulated stream, not a live message stream broker or messages arriving during handover.
 
 The [machine-readable evidence summary](evidence/ingestion-2026-12-08.json)
 records counters, checkpoint boundaries, incident details and artifact IDs.
@@ -116,14 +116,14 @@ requires retaining the original Raw bytes separately.
 
 ## Memory evidence and next qualification work
 
-Spot observations found approximately 20 MiB Python RSS locally and about
-44 MiB during an earlier AWS observation. These are snapshots, not comparable
+Spot observations found approximately 20 MiB Process RSS locally and about
+44 MiB during an earlier cloud observation. These are snapshots, not comparable
 full-run curves. No continuous RSS series was captured for this campaign.
 We make no zero-leak claim or whole-pipeline memory claim from these results.
 
-## Update: 66 hours in one process on AWS (December 9–12, 2026)
+## Update: 66 hours in one process on cloud (December 9–12, 2026)
 
-A second AWS EC2 run (Amazon Linux 2023, Python 3.12.15, harness commit
+A second cloud instance run (server operating system, application 3.12.15, harness commit
 `521810c`) ran the same four flows in one process from 2026-12-09 20:03:43 to
 2026-12-12 14:01:09 UTC (65 h 57 min). Structured summary:
 `ingestion-2026-12-09-aws.json`.
@@ -133,18 +133,18 @@ A second AWS EC2 run (Amazon Linux 2023, Python 3.12.15, harness commit
 | USGS / NOAA NWS / NASA EONET verified | 792 / 792 / 792 |
 | HTTP or transport errors | 0 |
 | Polling cadence | Median 300 s per source; longest interval 327 s (NASA) |
-| Synthetic Kafka deliveries verified | 47,489; contiguous offsets in both partitions |
+| Synthetic message stream deliveries verified | 47,489; contiguous offsets in both partitions |
 | Repeated-delivery checks | 792 |
 | RSS samples | 15,830, every 15 s |
-| Python RSS | 34.8 MiB at start; 43.8–45.3 MiB after the first hour |
+| Process RSS | 34.8 MiB at start; 43.8–45.3 MiB after the first hour |
 
 The run was requested for 72 hours (`--minutes 4320`). The operator stopped it
 with SIGINT after about 66 hours to start the next qualification. The harness
 writes its finish event and checkpoint only at the planned deadline, so neither
 exists for this run. The event log and Raw files are complete up to the stop.
-Kafka remains simulated.
+message stream remains simulated.
 
-Next measurements should add a live Kafka broker, several real sources running
+Next measurements should add a live message stream broker, several real sources running
 together, a clean shutdown that writes the final checkpoint on an operator stop,
 retained Raw fixtures for offline replay, and controlled network-failure
 scenarios. The existing HTTP 429 branch ends that source's polling loop; the
