@@ -28,6 +28,8 @@ Recording review:
 
 Suggested title: LeanTrace — Build Facts and Dimensions, Publish Automatically
 
-## Recorded first version
+## Completed recording
 
-The first recording covers the real model designer, validation, previews, saving the enabled schedule and querying the automatically published Gold tables. It uses isolated demonstration data with the actual model, publication and query services. The waiting period between saving and publication is cut and identified by the caption. The corrected export includes English narration using Samantha at the system default rate, matching the December 13 workflow video, with English captions embedded. Pauses in the picture are extended to fit the narration; the voice is not accelerated. The narrated export lasts 74 seconds. External BI reading is a separate scene; this version does not present the LeanTrace query workspace as an external BI tool.
+The completed video covers the real model designer, validation, previews, saving the enabled schedule and querying the automatically published Gold tables. It then presents cloud or local Linux destinations and the actual Tableau result: FR 30, MA 40, total 70. The Tableau capture is cropped to the chart, preserving its values while excluding the desktop and connection details.
+
+Narration uses Samantha at the system default rate, matching the December 13 workflow video. The voice is not accelerated; picture pauses accommodate the narration. The waiting period after saving is removed and identified. English subtitles accompany the final export.
