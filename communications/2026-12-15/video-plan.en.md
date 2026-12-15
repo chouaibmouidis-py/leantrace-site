@@ -30,6 +30,6 @@ Suggested title: LeanTrace — Build Facts and Dimensions, Publish Automatically
 
 ## Completed recording
 
-The completed video covers the real model designer, validation, previews, saving the enabled schedule and querying the automatically published Gold tables. It then presents cloud or local Linux destinations and the actual Tableau result: FR 30, MA 40, total 70. The Tableau capture is cropped to the chart, preserving its values while excluding the desktop and connection details.
+The completed video covers the real model designer, validation, previews, saving the enabled schedule and querying the automatically published Gold tables. It then presents cloud or local Linux destinations and the actual Tableau result: FR 30, MA 40, total 70. The Tableau scene shows the full application window, including fields, shelves, chart and worksheet tabs. Desktop bars are excluded and technology-specific labels are masked; the result values are unchanged.
 
-Narration uses Samantha at the system default rate, matching the December 13 workflow video. The voice is not accelerated; picture pauses accommodate the narration. The waiting period after saving is removed and identified. English subtitles accompany the final export.
+Narration uses Samantha at the system default rate, matching the December 13 workflow video. The voice is not accelerated; picture pauses accommodate the narration. The waiting period after saving is removed and identified. The final card displays “Learn more at leantrace.org”, also spoken by Samantha. English subtitles accompany the 95-second final export.
