@@ -1,20 +1,14 @@
-LeanTrace update — build facts and dimensions, publish on schedule.
+LeanTrace update — build your business model, publish automatically, inspect the result.
 
-Administrators can now build a dimensional Gold model directly in the workspace:
+Build facts and dimensions from accepted Silver data. Choose attributes, define each fact's grain, connect keys, validate relationships and save the automatic publication schedule.
 
-- Create fact tables and dimensions from accepted Silver data.
-- Choose attributes, define the grain and add calculated measures.
-- Connect fact keys to dimension keys.
-- Validate the definition and preview the results, including key and relationship checks.
-- Save the model and its publication schedule.
+The latest sales and logistics walkthrough covers 4 fact tables, 9 dimensions and 23 relationships. Tableau displays 24,822 order lines, 28,009 shipment lines, 87,027 stock movements and 570,000 daily inventory records. Each displayed group matched an independent destination query.
 
-Gold publication runs automatically. Published tables become available for SQL queries and configured destination transfers. Publication stays independent of transfers and BI readers. Choose your destination: your cloud or a local Linux server. Your BI tool reads the published datasets from that destination.
+Inspect the Gold publication ID and complete file SHA-256 behind a displayed count. The illustrated guide also shows a joined sale with its customer, product and the distinct fingerprints of their three contributing Gold files, verified against the files and publication records.
 
-Our sales walkthrough joins a customer dimension to a sales fact table: FR totals 30 and MA totals 40. The same results were verified after transfer to two configured database destinations.
+Gold publication stays independent of destination transfers and BI readers. Choose your cloud destination or a local Linux server.
 
-The updated user guide follows the workflow from source creation and quality rules through Gold publication, destination setup and BI reading. It also covers email configuration, notifications and everyday administration.
-
-One workflow, from source records to published results your team can inspect.
+The guide covers source setup, quality rules, facts and dimensions, scheduled publication, destination access, BI, email and daily administration.
 
 Link in the comments.
 

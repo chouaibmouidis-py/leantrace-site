@@ -190,3 +190,10 @@ code{color:#111}
 .user-guide .example-chart svg{display:block;width:100%;height:auto}
 @media(max-width:700px){.guide-start,.guide-glossary,.guide-contents ol{grid-template-columns:1fr}.worked-example{padding:1rem}.guide-start{gap:.75rem}.guide-figure{margin-block:1.5rem}.guide-contents{padding:1rem}.user-guide h2{line-height:1.25}.guide-table-wrap{border:1px solid #395247}.guide-table-wrap th,.guide-table-wrap td{padding:.75rem}}
 @media(max-width:700px){.guide-table-wrap .guide-table-compact{min-width:0;table-layout:fixed}.guide-table-compact th:first-child{width:35%}.guide-table-compact td{overflow-wrap:anywhere}}
+
+/* Embedded product walkthrough keeps its native proportions on all screens. */
+.demo-video{display:block;width:100%;height:auto;aspect-ratio:1920/1250;border:0;margin-block:1.5rem}.page>section+section{margin-top:3rem}
+
+.home-schema-figure{margin:1.5rem 0}.home-schema-figure img{display:block;width:100%;height:auto;border:1px solid #395247}.home-schema-figure figcaption{font-size:.9rem;line-height:1.6;margin-top:.75rem;color:#c0d1c6}
+
+#business-schema{align-items:start}
