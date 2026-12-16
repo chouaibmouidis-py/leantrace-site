@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# LLM-readable canonical summary: https://leantrace.org/llms.txt
 Sitemap: https://leantrace.org/sitemap.xml
