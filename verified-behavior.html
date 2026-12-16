@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LeanTrace is a data workflow platform for traceable workflows, from ingestion to SQL.">
+  <meta name="description" content="LeanTrace evidence: separate 66-hour ingestion and approximately 36-hour end-to-end trials, stored-file integrity, automatic recovery and verified BI results.">
   <title>Verified behavior — LeanTrace</title>
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css?v=3">
-  <script src="menu.js?v=3" defer></script>
+  <script src="menu.js?v=4" defer></script>
   <link rel="canonical" href="https://leantrace.org/verified-behavior.html">
+  <link rel="stylesheet" href="assistant.css">
+  <script type="module" src="assistant.mjs"></script>
 </head>
 <body>
   <header>
@@ -27,20 +29,22 @@
       </div>
       <nav aria-label="Main navigation"><a href="./">Home</a>
 <a href="solution.html">Solution</a>
-<a href="demo.html">Demo</a>
-<a href="verified-behavior.html" aria-current="page">Verified behavior</a>
+<a href="verified-behavior.html" aria-current="page">Evidence</a>
 <a href="engineering.html">Engineering paper</a>
-<a href="about.html">About</a>
+<a href="demo.html">Demo</a>
+<a href="getting-started.html">Getting started</a>
 <a href="user-guide.html">User guide</a>
 <a href="pricing.html">Pricing</a>
 <a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">Build or buy</a>
+<a href="about.html">About</a>
 <a href="contact.html">Contact</a></nav>
     </div>
   </dialog>
   <main>
     <section class="page">
       <h1 id="verified-title">Verified behavior</h1>
-      <p>How LeanTrace preserves inputs, checks records, and publishes data.</p>
+      <p>Measured evidence for the hosted workflow: collection, quality checks, publication, recovery and BI provenance.</p><div class="actions"><a href="#ingestion-endurance">Compare the endurance campaigns ↓</a><a href="#business-model-verification">See the business model and BI results ↓</a></div>
     </section>
     <ul class="layers" aria-label="Data layers">
       <li><h2>Raw</h2><p>Preserve the source data as received.</p></li>
@@ -63,13 +67,13 @@
           <figcaption>In the demo, Silver returns HTTP 409 when an order ID is missing. The admin can retry explicitly and keep the rejected row for review.</figcaption>
         </figure>
       </div>
-<h2 id="business-model-verification">Business model and BI verification</h2><p>The separate synthetic enterprise walkthrough exercises 4 fact tables, 9 dimensions and 23 relationships, with automatic Gold publication. Tableau displays 24,822 order lines, 28,009 shipment lines, 87,027 stock movements and 570,000 inventory records. Each displayed group matches an independent destination query; relationship checks found no duplicate dimension keys or orphan references.</p><p>The Tableau trace view connects the observed order-line count to its Gold run ID and full SHA-256. The hash was recomputed from the published Gold file and matched the manifest and destination metadata. The joined-sale evidence view additionally displays sales, customers and products with the distinct fingerprints of their three Gold files. These are file fingerprints, alongside separately verified business rows and BI counts.</p><p><a href="demo.html#enterprise-workflow">Watch the verified business workflow →</a> · <a href="user-guide.html#inspect-a-gold-fingerprint-in-bi">Inspect the trace →</a></p><h2>Verification scope</h2>
+<h2 id="business-model-verification">Business model and BI verification</h2><p>The business workflow exercises facts, dimensions and their relationships, with automatic Gold publication. Tableau displays results across more than 700,000 business records. Each displayed group matches an independent destination query; relationship checks found no duplicate dimension keys or orphan references.</p><p>The Tableau trace view connects the observed order-line count to its Gold run ID and full SHA-256. The hash was recomputed from the published Gold file and matched the manifest and destination metadata. The joined-sale evidence view additionally displays sales, customers and products with the distinct fingerprints of their three Gold files. These are file fingerprints, alongside separately verified business rows and BI counts.</p><p><a href="demo.html#enterprise-workflow">Watch the verified business workflow →</a> · <a href="user-guide.html#inspect-a-gold-fingerprint-in-bi">Inspect the trace →</a></p><h2>Verification scope</h2>
       <p>message stream checks cover bounded runs, identical delivery replay and planned checkpoint handovers using simulated messages. The December 13–14 application trial also used message broker and stream producers.</p>
-      <p>The <a href="sandbox.html">public sandbox</a> reproduces selected header, rejection and empty-result checks on synthetic machine measurements. It does not exercise network connectors, message stream or the admin workspace.</p>
+      <p>The <a href="sandbox.html">public sandbox</a> reproduces selected header, rejection and empty-result checks on machine measurements. It does not exercise network connectors, message stream or the admin workspace.</p>
     </section>
 
-    <section class="evidence" id="ingestion-endurance"><p class="eyebrow">TWO CLOUD TRIALS</p><h2>Collection, processing and recovery.</h2><p>A 66-hour collection trial verified regular reception from three public APIs and simulated stream deliveries. A separate 35-hour source-event window followed real data through Raw, Silver and Gold, producing 22 Gold tables.</p><p>In the pipeline trial, the application restarted after both memory stops. Final checks verified 41,533 files and the Raw → Silver → Gold provenance links, with no integrity errors detected.</p><a class="text-link" href="engineering.html">Read the two trials and their results →</a></section>
-  <section class="page" id="recorded-workflow"><p class="eyebrow">RECORDED PRODUCT WORKFLOW</p><h2>Real sources, published Gold and BI access.</h2><p>The public-data recording shows source schedules, versioned Silver conversions and business rules, real run identifiers, quarantine notifications and database synchronization. The captured workspace has 15 configured sources and 22 published Gold tables; these counts describe different stages of the workflow.</p><p>BI displays the real <code>gold.noaa_alerts</code> table through a live cloud connection: 13 fields and 668 rows at capture time. The recording shows cloud access and a separate local destination. Select the connector matching your local or cloud database.</p><p>These product observations are separate from the ingestion endurance campaigns. The transfer journal records destination operations and is distinct from retained data history.</p><a class="text-link" href="demo.html">Watch the recorded workflows →</a></section><section class="evidence" id="resource-management"><p class="eyebrow">RESOURCE MANAGEMENT</p><h2>Give each operation its share.</h2><p>Gold reads use small batches without speculative reads. Local and cloud transfers reserve capacity from the selected profile, wait when it is occupied and release their reservation when they finish. This coordinates transfers with ingestion and calculation while keeping Gold publication separate from BI access.</p><a class="text-link" href="engineering.html#resource-management">Read the engineering update →</a></section></main>
+    <section class="evidence" id="ingestion-endurance"><p class="eyebrow">TWO CLOUD TRIALS</p><h2>Collection, processing and recovery.</h2><p>A 66-hour collection trial verified regular reception from three public APIs and simulated stream deliveries. The separate approximately 36-hour end-to-end qualification configured 15 public sources and published 22 Gold tables, with destination transfers. Its source-event window was 35 h 12 min 36 s; the engineering paper records the individual stage windows.</p><p>In the pipeline trial, the application restarted after both memory stops. Final checks verified 41,533 files and the Raw → Silver → Gold provenance links, with no integrity errors detected.</p><a class="text-link" href="engineering.html">Read the two trials and their results →</a></section>
+  <section class="page" id="recorded-workflow"><p class="eyebrow">RECORDED PRODUCT WORKFLOW</p><h2>Real sources, published Gold and BI access.</h2><p>The public-data recording shows source schedules, versioned Silver conversions and business rules, real run identifiers, quarantine notifications and database synchronization. The captured workspace has 15 configured sources and 22 published Gold tables; these counts describe different stages of the workflow.</p><p>BI displays the real <code>gold.noaa_alerts</code> table through a live cloud connection: 13 fields and 668 rows at capture time. The recording shows cloud access and a separate local destination. Select the connector matching your local or cloud database.</p><p>The recording shows the operating workflow. The transfer journal records destination operations and is distinct from retained data history.</p><a class="text-link" href="demo.html">Watch the recorded workflows →</a></section><section class="evidence" id="resource-management"><p class="eyebrow">RESOURCE MANAGEMENT</p><h2>Give each operation its share.</h2><p>Gold reads use small batches without speculative reads. Local and cloud transfers reserve capacity from the selected profile, wait when it is occupied and release their reservation when they finish. This coordinates transfers with ingestion and calculation while keeping Gold publication separate from BI access.</p><a class="text-link" href="engineering.html#resource-management">Read the engineering update →</a></section></main>
   <footer><span>LeanTrace</span><a href="policies.html#data">Data handling</a><a href="policies.html#privacy">Website privacy</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
 </body>
 </html>

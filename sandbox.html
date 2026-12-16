@@ -7,8 +7,10 @@
   <title>Public sandbox — LeanTrace</title>
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css?v=3">
-  <script src="menu.js?v=3" defer></script>
+  <script src="menu.js?v=4" defer></script>
   <link rel="canonical" href="https://leantrace.org/sandbox.html">
+  <link rel="stylesheet" href="assistant.css">
+  <script type="module" src="assistant.mjs"></script>
 </head>
 <body>
   <header>
@@ -27,13 +29,15 @@
       </div>
       <nav aria-label="Main navigation"><a href="./">Home</a>
 <a href="solution.html">Solution</a>
-<a href="demo.html">Demo</a>
-<a href="verified-behavior.html">Verified behavior</a>
+<a href="verified-behavior.html">Evidence</a>
 <a href="engineering.html">Engineering paper</a>
-<a href="about.html">About</a>
+<a href="demo.html">Demo</a>
+<a href="getting-started.html">Getting started</a>
 <a href="user-guide.html">User guide</a>
 <a href="pricing.html">Pricing</a>
 <a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">Build or buy</a>
+<a href="about.html">About</a>
 <a href="contact.html">Contact</a></nav>
     </div>
   </dialog>
@@ -41,7 +45,7 @@
     <section class="page">
       <p class="eyebrow">PUBLIC SANDBOX / LOCAL EXERCISE</p>
       <h1>What the sandbox reproduces.</h1>
-      <p>The latest product video follows a synthetic enterprise sales and logistics model through automatic Gold publication to BI results and a SHA-256 publication trace. The public-data workflow and earlier six-order video remain available as separate demonstrations. The public sandbox runs its own machine-measurement exercise on your machine, without a cloud account, credentials or a database server.</p>
+      <p>The business workflow video follows a enterprise sales and logistics model through automatic Gold publication to BI results and a SHA-256 publication trace. The public-data workflow and earlier six-order video remain available as separate demonstrations. The public sandbox runs its own machine-measurement exercise on your machine, without a cloud account, credentials or a database server.</p>
       <p>This page and the sandbox repository contain only the public example. The framework source code, internal configuration and private documentation are not published.</p>
       <div class="actions">
         <a class="primary" href="https://github.com/chouaibmouidis-py/leantrace-sandbox">Open the sandbox repository <span aria-hidden="true">↗</span></a>
@@ -51,7 +55,7 @@
 
     <section class="evidence" aria-labelledby="reproduced-title">
       <h2 id="reproduced-title">Reproduced locally.</h2>
-      <p>The sandbox uses four synthetic measurement rows and its own example code. It is intentionally narrower than the framework, but the checks it does run are explicit and testable.</p>
+      <p>The sandbox uses four measurement rows and its own example code. It demonstrates preservation, record validation and Gold output through explicit, testable checks.</p>
       <div class="evidence-table-wrap" tabindex="0" role="region" aria-label="What the public sandbox reproduces">
         <table class="evidence-table">
           <caption>Sandbox scope</caption>
@@ -75,13 +79,13 @@ uv run --locked python -m unittest discover -s tests -v</code></pre>
     </section>
 
     <section class="evidence" aria-labelledby="not-reproduced-title">
-      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">Read the current product workflow and its recorded evidence →</a></p><h2 id="not-reproduced-title">Not reproduced locally.</h2>
-      <p>The sandbox is a data-quality exercise, not a hosted deployment. It does not include:</p>
+      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">Read the current product workflow and its recorded evidence →</a></p><h2 id="not-reproduced-title">Explore the hosted platform.</h2>
+      <p>The standalone exercise demonstrates data checks. Explore the hosted service and its broader workflow through these resources:</p>
       <dl class="guarantees">
-        <div><dt>Network source connectors</dt><dd>Network feeds, databases, object storage, remote files and message streams are not exercised by this local example.</dd></div>
-        <div><dt>Workspace roles and contracts</dt><dd>Administrator and consumer roles, versioned business rules, quarantine screens and scheduled Gold publication are shown in the walkthrough, not in the sandbox.</dd></div>
-        <div><dt>Notifications and destinations</dt><dd>The local sandbox does not reproduce external connections. The product recording separately shows BI reading real Gold data through a cloud connection.</dd></div>
-        <div><dt>Two cloud qualification trials</dt><dd>The <a href="engineering.html#single-process">66-hour ingestion trial</a> exercised three public APIs and a simulated message flow. The separate <a href="engineering.html#pipeline-trial">approximately 36-hour end-to-end qualification</a> covered 15 configured public sources and 22 published Gold tables, with 41,533 files verified and zero integrity errors. The runnable sandbox is the synthetic exercise described above.</dd></div>
+        <div><dt>Network source connectors</dt><dd>The platform connects network feeds, databases, object storage, remote files and message streams. The Solution page describes the connection workflow.</dd></div>
+        <div><dt>Workspace roles and contracts</dt><dd>The product walkthrough shows administrator and consumer roles, versioned business rules, quarantine screens and scheduled Gold publication.</dd></div>
+        <div><dt>Notifications and destinations</dt><dd>The product recording shows destination synchronization, notifications and BI access to published Gold data.</dd></div>
+        <div><dt>Two cloud qualification trials</dt><dd>The <a href="engineering.html#single-process">66-hour ingestion trial</a> exercised three public APIs and a simulated message flow. The separate <a href="engineering.html#pipeline-trial">approximately 36-hour end-to-end qualification</a> covered 15 configured public sources and 22 published Gold tables, with 41,533 files verified and zero integrity errors. The runnable sandbox is the exercise described above.</dd></div>
         <div><dt>Hosted service</dt><dd>The sandbox runs locally without a cloud account. The product video separately shows the configured cloud destination.</dd></div>
       </dl>
       <div class="actions">

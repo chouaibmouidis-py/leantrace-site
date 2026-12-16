@@ -1,0 +1,22 @@
+.getting-started { max-width: 78rem; }
+.start-intro { padding-block: clamp(3rem,8vw,6rem) 3rem; }
+.start-intro h1 { font-size: clamp(2.8rem,7vw,6rem); max-width: 20ch; }
+.start-lead { max-width: 58ch; font-size: clamp(1.1rem,2vw,1.35rem); }
+.start-watch, .start-prepare, .start-next { padding-block: 2.5rem; border-top: 1px solid #395247; }
+.start-watch h2, .start-prepare h2, .start-next h2 { font-size: clamp(1.8rem,4vw,3rem); }
+.start-watch iframe { display:block; width:100%; aspect-ratio:1920/1250; height:auto; border:1px solid #395247; border-radius:4px; margin-block:1.5rem; background:#101a17; }
+.start-caption { max-width: 80ch; font-size: .95rem; }
+.start-chapters { border:1px solid #395247; padding:1rem 1.25rem; }
+.start-chapters summary { cursor:pointer; min-height:32px; }
+.start-chapters nav { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.3rem 1.5rem; margin-top:1rem; }
+.start-chapters a { padding:.6rem 0; min-height:44px; text-decoration:none; }
+.start-chapters a span { font-variant-numeric:tabular-nums; color:#c0d1c6; margin-right:.5rem; }
+.start-prepare ul { padding-left:1.4rem; color:#c0d1c6; }
+.start-prepare li { margin-block:.65rem; }
+.start-steps { list-style:none; padding:0; margin-block:2rem 3rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; }
+.start-steps li { display:flex; gap:1.25rem; border:1px solid #395247; padding:clamp(1.25rem,3vw,2rem); background:#192720; scroll-margin-top:2rem; }
+.start-number { color:#b8e5c7; font-size:1.1rem; }
+.start-steps h3 { margin:0; font-size:1.35rem; font-weight:500; line-height:1.3; }
+.start-steps p { margin-block:1rem; }
+.start-steps a { display:inline-block; padding-block:.4rem; }
+@media(max-width:640px) { .start-steps,.start-chapters nav { grid-template-columns:1fr; } .start-intro h1 { font-size:clamp(2.4rem,11vw,3.8rem); } .start-watch iframe { aspect-ratio:16/10; } }

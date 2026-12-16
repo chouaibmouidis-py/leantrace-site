@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LeanTrace is a data workflow platform for traceable workflows, from ingestion to SQL.">
+  <meta name="description" content="LeanTrace’s hosted service model, operating responsibilities, documented user workflows and engineering evidence.">
   <title>About — LeanTrace</title>
   <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css?v=3">
-  <script src="menu.js?v=3" defer></script>
+  <script src="menu.js?v=4" defer></script>
   <link rel="canonical" href="https://leantrace.org/about.html">
+  <link rel="stylesheet" href="assistant.css">
+  <script type="module" src="assistant.mjs"></script>
 </head>
 <body>
   <header>
@@ -27,17 +29,23 @@
       </div>
       <nav aria-label="Main navigation"><a href="./">Home</a>
 <a href="solution.html">Solution</a>
-<a href="demo.html">Demo</a>
-<a href="verified-behavior.html">Verified behavior</a>
+<a href="verified-behavior.html">Evidence</a>
 <a href="engineering.html">Engineering paper</a>
-<a href="about.html" aria-current="page">About</a>
+<a href="demo.html">Demo</a>
+<a href="getting-started.html">Getting started</a>
 <a href="user-guide.html">User guide</a>
 <a href="pricing.html">Pricing</a>
 <a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">Build or buy</a>
+<a href="about.html" aria-current="page">About</a>
 <a href="contact.html">Contact</a></nav>
     </div>
   </dialog>
-  <main><section class="page"><p class="eyebrow">About LeanTrace</p><h1>Built around observable results.</h1><p>LeanTrace is an independent data engineering project founded and developed by Chouaib Mouid. Its goal is to make data workflows easier to understand, verify and operate.</p><p>The framework brings ingestion, quality controls, provenance and SQL publication into a shared Raw → Silver → Gold workflow.</p></section><section class="evidence"><h2>How we build.</h2><p>We define expected behavior, test concrete scenarios, and document the scope of each result. The engineering paper presents two cloud trials: 66-hour collection and real-source processing through Raw, Silver and Gold, including recovery and integrity checks.</p><p>The current workspace implements administrator and consumer roles, source schedules, versioned Silver conversions and business contracts, scheduled Gold publication, notification settings and database synchronization and profile-based resource sharing. The recorded workflow also shows real Gold data accessible in BI through a cloud connection.</p></section><section class="evidence"><h2>Our policies</h2><p>Data handling and website privacy address different responsibilities. Each has its own section.</p><div class="actions"><a href="policies.html#data">Data handling →</a><a href="policies.html#privacy">Website privacy →</a></div></section></main>
+  <main><section class="page"><p class="eyebrow">ABOUT LEANTRACE</p><h1>One platform.<br>Clear responsibility.</h1><p>LeanTrace was founded and developed by Chouaib Mouid to bring data collection, quality checks, business modeling and publication into one operated platform. Its purpose is practical: make the result, its processing history and its source evidence inspectable.</p></section>
+<section class="evidence" id="operating-model"><h2>LeanTrace operates the platform.</h2><p>Customers subscribe to a hosted service. LeanTrace manages platform hosting, maintenance, updates and processing resources. Customer administrators configure their sources, rules, models and schedules; consumers use authorized Gold datasets.</p><p>The service agreement defines support coverage, response commitments, hosting, retention, backups, restoration and availability arrangements. Published plans distinguish onboarding, ongoing accompaniment and support response times.</p><a href="pricing.html#support">Read the service commitments →</a></section>
+<section class="evidence" id="documented-operation"><h2>Documented workflows and separate responsibilities.</h2><p>Account access, scheduled processing, publication status, destination transfers and notification delivery are observable through their respective workspace tools. The illustrated user guide documents the administrator and consumer journeys, including operational checks and common situations.</p><p>Connections use documented interfaces and data formats. BI reads the configured destination independently of the processing platform. The implementation remains private; customer data, connection arrangements and operating responsibilities are defined explicitly.</p><a href="user-guide.html#daily-operating-checklist">Read the daily operating checklist →</a></section>
+<section class="evidence" id="engineering"><h2>Judge the engineering by its results.</h2><p>The engineering paper separates the 66-hour ingestion trial from the approximately 36-hour end-to-end qualification. The latter configured 15 public sources, published 22 Gold tables and verified 41,533 files with zero integrity errors.</p><p>A separate enterprise workflow demonstrates sales and logistics modeling, automatic Gold publication and actual BI results with file provenance. The published reports document the observed results.</p><a href="verified-behavior.html">Explore the evidence →</a></section>
+<section class="evidence" id="policies"><h2>Service and data handling.</h2><p>Hosting, access, retention, backup, data return and deletion arrangements are specified before activation. Website privacy and customer data handling are documented separately.</p><div class="actions"><a href="policies.html#data">Data handling →</a><a href="contact.html">Talk to LeanTrace ↗</a></div></section></main>
   <footer><span>LeanTrace</span><a href="policies.html#data">Data handling</a><a href="policies.html#privacy">Website privacy</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
 </body>
 </html>

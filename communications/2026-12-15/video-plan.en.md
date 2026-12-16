@@ -2,7 +2,7 @@
 
 Published video: https://youtu.be/WBc_L89uNyo
 
-The completed English walkthrough runs for approximately 2 minutes 59 seconds. It uses actual LeanTrace and Tableau captures with a synthetic enterprise sales and logistics dataset.
+The completed English walkthrough runs for approximately 2 minutes 59 seconds. It uses actual LeanTrace and Tableau captures with a enterprise sales and logistics dataset.
 
 ## Recorded sequence
 

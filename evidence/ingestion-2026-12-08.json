@@ -1,6 +1,6 @@
 {
   "campaign": "2026-12-08 ingestion endurance",
-  "scope": "HTTP Raw integrity and synthetic Kafka adapter delivery/replay; no Silver/Gold workload",
+  "scope": "HTTP Raw integrity and simulated Kafka adapter delivery/replay; no Silver/Gold workload",
   "github_active_hours": 22,
   "github_run_ids": [
     "48071707075",
