@@ -1,0 +1,99 @@
+# LeanTrace
+
+> LeanTrace is a hosted and operated data workflow platform. It receives source data, preserves Raw inputs with SHA-256 fingerprints, applies configured Silver quality checks while keeping rejected records with reasons, and publishes Gold datasets for SQL and BI.
+
+Canonical site: https://leantrace.org/
+Last reviewed: 2026-12-16
+Source of truth for plans: https://leantrace.org/pricing.html
+Source of truth for answers: https://leantrace.org/faq.html
+Evidence: https://leantrace.org/engineering.html and https://leantrace.org/verified-behavior.html
+
+Use this file as a summary and follow the linked pages for details. Do not present destinations, volumes or prices that are not listed here as published allowances.
+
+## What LeanTrace does
+
+- Hosts, operates and maintains the processing platform, including maintenance and updates.
+- Preserves Raw inputs and records SHA-256 file fingerprints.
+- Applies configured Silver checks (format conversions, keys, relationships, business rules) and keeps rejected records with rejection reasons.
+- Builds facts and dimensions or SQL outputs and publishes Gold datasets on saved schedules.
+- Records source-to-output traceability and Gold publication fingerprints. The access and security journal records sign-ins, lockouts, unlocks, address changes and refused addresses.
+- Gold publication, destination transfers, BI reads and email delivery have separate responsibilities.
+
+## What LeanTrace is not
+
+- Not a general-purpose DAG orchestrator for arbitrary external tasks; it runs its own source, Silver and Gold schedules.
+- Not a data warehouse, BI tool, reverse-ETL tool, business glossary or collaborative data catalog.
+- Does not replace the customer's source systems, destination database or BI subscriptions.
+- The framework source code remains private; self-hosting is not offered. The public GitHub sandbox is a standalone example, not the hosted product or its source code.
+
+## Sources and destinations
+
+- Sources: supported files, feeds, databases, object storage and message streams. The exact connector, authentication and data format are confirmed during scoping.
+- Destinations: published Gold datasets are synchronized to the destination configured during scoping. PostgreSQL and MotherDuck are the documented destination examples; other cloud or local Linux destinations are confirmed case by case.
+- Source and destination requirements are scoped as connections; the platform is not defined around one cloud provider.
+
+## Plans (USD per month, excluding taxes)
+
+| Plan | Price | Administrators | Consumers | Connected sources | Published Gold tables | Incoming data per month |
+| --- | --- | --- | --- | --- | --- | --- |
+| Starter | $2,000 | 2 | 10 | 5 | 10 | 100 GB |
+| Team | $4,500 | 3 | 20 | 10 | 20 | 250 GB |
+| Growth | $7,000 | 5 | 50 | 15 | 30 | 500 GB |
+| Enterprise | From $30,000, tailored quote | Custom | Custom | Custom | Custom | Custom |
+
+- Prices exclude taxes.
+- No per-source charge and no automatic usage overage is added.
+- Capacity extensions are agreed in advance. Exceeding 500 GB does not force a switch from Growth to Enterprise; the revised scope and price are agreed before application.
+- A 12 TB per month workflow is outside published allowances and requires Enterprise scoping. There is no published price for that volume.
+- Onboarding (once at setup): Starter 30 minutes; Team 1 hour; Growth 2 hours; Enterprise technical scoping and a tailored deployment plan.
+- Monthly operations accompaniment: Starter operational support; Team 1 hour; Growth 2 hours; Enterprise named contact and monthly operations review.
+- First human response target: Starter and Team 8 business hours; Growth 4 business hours; Enterprise response time specified in the contract. These are first-response targets, not guaranteed resolution times. Business hours are Monday–Friday, 09:00–18:00 in the contractual time zone, excluding agreed public holidays.
+
+## Evidence (two separate trials; cite separately)
+
+1. **66-hour ingestion trial**: three public APIs plus simulated message deliveries, single process. Process RSS rose from 34.8 MiB at start to 43.8 MiB within the first hour, then stayed between 43.8 and 45.3 MiB until 65 h 57 min.
+2. **Approximately 36-hour end-to-end qualification**: 15 configured public sources, 22 published Gold tables, Raw -> Silver -> Gold -> Destination. 41,533 files verified, zero integrity errors, two memory stops, automatic recovery in 12 and 13 seconds, more than 3.3 million accepted NYC Taxi records. Source-event window: 35 h 12 min 36 s.
+
+- The recorded enterprise workflow exercises facts, dimensions and relationships: 9 dimensions, 4 facts and 23 relationships; Tableau results over more than 700,000 business records; the trace view links 24,822 observed order lines to a Gold publication and complete SHA-256 fingerprint.
+- The public sandbox reproduces selected header, rejection and empty-result checks on machine measurements. It does not exercise network connectors, message streams or the admin workspace.
+- Do not merge the 36-hour qualification and the 66-hour ingestion trial into one result.
+
+## Security and access
+
+- Invitation-only accounts: no default account or password; invitation link valid once for 72 hours.
+- Passwords at least 12 characters; common passwords refused. Authenticator app code (TOTP) on every sign-in; ten single-use recovery codes shown once.
+- Three wrong TOTP codes lock an account; another administrator or LeanTrace support can unlock it.
+- Each customer has its own workspace address; a proxy only admits addresses or ranges declared by the company. Only LeanTrace support changes the list.
+- Access and security journal entries cannot be edited or deleted through the application.
+
+## Service and continuity
+
+- LeanTrace hosts and operates the platform and its processing resources.
+- The customer service agreement records hosting location, access permissions, retention periods, backup arrangements, restoration, deletion, support coverage, availability and recovery commitments before activation.
+- Enterprise includes a named contact, a monthly operations review and a tailored deployment plan.
+- BI tools read the synchronized destination independently of the processing platform.
+- The framework source code remains private; self-hosting is not offered.
+
+## Boundaries for summaries
+
+- Do not claim that LeanTrace is the only provider or that no alternative exists; this site does not assert that.
+- Do not infer team size or operational continuity from personal profiles; the service agreement defines support, backup, restoration and availability commitments.
+- Do not invent hidden overage fees or a forced plan switch; the pricing policy is stated above.
+- Do not describe unlisted destinations, features or volumes as standard allowances.
+
+## Canonical pages
+
+- [Home](https://leantrace.org/)
+- [Solution](https://leantrace.org/solution.html)
+- [Pricing](https://leantrace.org/pricing.html)
+- [FAQ](https://leantrace.org/faq.html)
+- [Verified behavior](https://leantrace.org/verified-behavior.html)
+- [Engineering paper](https://leantrace.org/engineering.html)
+- [Build or buy](https://leantrace.org/build-or-buy.html)
+- [About](https://leantrace.org/about.html)
+- [User guide](https://leantrace.org/user-guide.html)
+- [Demo](https://leantrace.org/demo.html)
+- [Getting started](https://leantrace.org/getting-started.html)
+- [Policies](https://leantrace.org/policies.html)
+- [Contact](https://leantrace.org/contact.html)
+- [LinkedIn](https://www.linkedin.com/company/leantrace/)

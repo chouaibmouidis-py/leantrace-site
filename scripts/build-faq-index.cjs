@@ -18,6 +18,22 @@ faq = faq.replace(/<details([^>]*)>\s*<summary>([\s\S]*?)<\/summary>([\s\S]*?)<\
   return '<details' + (attributes.includes('id=') ? attributes : attributes + ' id="' + id + '"') + '><summary>' + summary + '</summary>' + body + '</details>';
 });
 if (entries.length !== Object.keys(topics).length || entries.some(entry => !topics[entry.question])) throw new Error('Review search topics after changing FAQ questions.');
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: entries.map(entry => ({
+    '@type': 'Question',
+    name: entry.question,
+    acceptedAnswer: { '@type': 'Answer', text: entry.answer },
+  })),
+};
+const startMarker = '<!-- FAQ_JSONLD_START -->';
+const endMarker = '<!-- FAQ_JSONLD_END -->';
+const start = faq.indexOf(startMarker);
+const end = faq.indexOf(endMarker, start);
+if (start === -1 || end === -1) throw new Error('Missing FAQ JSON-LD markers in faq.html.');
+const jsonLdBlock = startMarker + '\n  <script type="application/ld+json">\n' + JSON.stringify(faqJsonLd, null, 2).replace(/</g, '\\u003c') + '\n  </script>\n  ' + endMarker;
+faq = faq.slice(0, start) + jsonLdBlock + faq.slice(end + endMarker.length);
 fs.writeFileSync(path.join(root, 'faq.html'), faq);
 fs.writeFileSync(path.join(root, 'faq-index.json'), JSON.stringify({ language: 'en', entries }, null, 2) + '\n');
 console.log('Indexed ' + entries.length + ' FAQ answers with direct source anchors.');

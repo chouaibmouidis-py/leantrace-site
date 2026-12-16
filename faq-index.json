@@ -434,7 +434,12 @@
         "subscription",
         "facturation",
         "dollars",
-        "dollar"
+        "dollar",
+        "plan",
+        "starter",
+        "team",
+        "growth",
+        "enterprise"
       ]
     },
     {
@@ -705,7 +710,7 @@
     {
       "id": "faq-which-sources-and-destinations-can-we-connect",
       "question": "Which sources and destinations can we connect?",
-      "answer": "LeanTrace connects supported files, feeds, databases, object storage and message streams. Published Gold datasets can be synchronized to a configured destination. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
+      "answer": "LeanTrace connects supported files, feeds, databases, object storage and message streams. Published Gold datasets are synchronized to the destination configured during scoping: PostgreSQL and MotherDuck are the documented destination examples, and other cloud or local Linux destinations are confirmed case by case. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
       "source": "faq.html#faq-which-sources-and-destinations-can-we-connect",
       "tags": [
         "sources",
@@ -723,7 +728,15 @@
         "cloud",
         "local",
         "linux",
-        "crm"
+        "crm",
+        "postgresql",
+        "postgres",
+        "motherduck",
+        "duckdb",
+        "base",
+        "donnees",
+        "supportees",
+        "supporte"
       ]
     },
     {
@@ -895,6 +908,111 @@
         "fichiers",
         "verifier",
         "tests"
+      ]
+    },
+    {
+      "id": "faq-what-does-leantrace-not-replace",
+      "question": "What does LeanTrace not replace?",
+      "answer": "LeanTrace runs its own source, Silver and Gold schedules and publishes to a configured destination. It is not a general-purpose DAG orchestrator for arbitrary external tasks, a data warehouse, a BI tool, a reverse-ETL tool, a business glossary or a collaborative data catalog. Your source systems, destination database and BI subscriptions remain separate services; LeanTrace operates the processing and provenance layer between them.",
+      "source": "faq.html#faq-what-does-leantrace-not-replace",
+      "tags": [
+        "replace",
+        "remplace",
+        "remplacement",
+        "orchestrator",
+        "orchestrateur",
+        "dag",
+        "warehouse",
+        "entrepot",
+        "bi",
+        "reverse",
+        "etl",
+        "glossary",
+        "glossaire",
+        "catalog",
+        "catalogue",
+        "scope",
+        "perimetre"
+      ]
+    },
+    {
+      "id": "faq-can-leantrace-handle-12-tb-per-month",
+      "question": "Can LeanTrace handle 12 TB per month?",
+      "answer": "Published plans include 100 GB, 250 GB and 500 GB of incoming data per month. A 12 TB per month workflow is outside those published allowances and requires Enterprise scoping. There is no automatic overage charge or forced plan switch; the processing and storage envelope, retention arrangements and price are agreed before activation.",
+      "source": "faq.html#faq-can-leantrace-handle-12-tb-per-month",
+      "tags": [
+        "12",
+        "tb",
+        "to",
+        "terabyte",
+        "teraoctet",
+        "teraoctets",
+        "volume",
+        "gros",
+        "grand",
+        "month",
+        "mois",
+        "mensuel",
+        "allowance",
+        "quota",
+        "limite"
+      ]
+    },
+    {
+      "id": "faq-what-happens-if-the-operator-is-unavailable",
+      "question": "What happens if the operator is unavailable?",
+      "answer": "LeanTrace hosts and operates the platform. The service agreement records support coverage, response targets, backups, restoration and availability commitments; Enterprise includes a named contact and a monthly operations review. The framework source code remains private and self-hosting is not offered. Published Gold snapshots can be synchronized to the configured destination, and BI tools read that destination independently of the processing platform.",
+      "source": "faq.html#faq-what-happens-if-the-operator-is-unavailable",
+      "tags": [
+        "operator",
+        "operateur",
+        "unavailable",
+        "indisponible",
+        "continuity",
+        "continuite",
+        "panne",
+        "incident",
+        "backup",
+        "sauvegarde",
+        "restore",
+        "restauration",
+        "availability",
+        "disponibilite",
+        "named",
+        "contact",
+        "passe",
+        "disparait",
+        "disparition",
+        "faillite",
+        "fermeture",
+        "cessation"
+      ]
+    },
+    {
+      "id": "faq-how-should-the-measured-results-be-cited",
+      "question": "How should the measured results be cited?",
+      "answer": "Cite two separate trials. The 66-hour ingestion trial covered three public APIs and simulated message deliveries; process RSS rose from 34.8 MiB at start to 43.8 MiB within the first hour and stayed between 43.8 and 45.3 MiB until 65 h 57 min. The separate approximately 36-hour end-to-end qualification configured 15 public sources, published 22 Gold tables, verified 41,533 files with zero integrity errors and recovered from two memory stops in 12 and 13 seconds. Read the engineering paper for each scope.",
+      "source": "faq.html#faq-how-should-the-measured-results-be-cited",
+      "tags": [
+        "cite",
+        "citer",
+        "citation",
+        "measured",
+        "mesure",
+        "result",
+        "resultats",
+        "66",
+        "36",
+        "rss",
+        "memory",
+        "memoire",
+        "41533",
+        "41",
+        "533",
+        "files",
+        "fichiers",
+        "report",
+        "rapport"
       ]
     }
   ]
