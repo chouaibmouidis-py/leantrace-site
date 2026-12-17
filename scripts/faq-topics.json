@@ -482,10 +482,6 @@
     "local",
     "linux",
     "crm",
-    "postgresql",
-    "postgres",
-    "motherduck",
-    "duckdb",
     "base",
     "donnees",
     "supportees",
@@ -688,5 +684,21 @@
     "fichiers",
     "report",
     "rapport"
+  ],
+  "Has CRM ingestion been tested?": [
+    "crm",
+    "salesforce",
+    "client",
+    "clients",
+    "contact",
+    "contacts",
+    "opportunites",
+    "opportunities",
+    "tested",
+    "teste",
+    "qualification",
+    "pagination",
+    "13",
+    "2500"
   ]
 }

@@ -552,7 +552,7 @@
     {
       "id": "faq-is-there-a-sharp-price-jump-after-500-gb",
       "question": "Is there a sharp price jump after 500 GB?",
-      "answer": "No. No automatic overage charge applies. Volume extensions beyond the Growth plan are agreed in advance within a controlled budget, without a forced switch to another plan.",
+      "answer": "Usage above 500 GB per month requires Enterprise. Published plans cover their stated monthly data allowances: 100 GB for Starter, 250 GB for Team and 500 GB for Growth. Enterprise starts at $30,000 per month, excluding taxes. Capacity and price are agreed before activation; no automatic overage charge applies.",
       "source": "faq.html#faq-is-there-a-sharp-price-jump-after-500-gb",
       "tags": [
         "500",
@@ -573,7 +573,7 @@
     {
       "id": "faq-what-happens-if-our-needs-exceed-the-plan",
       "question": "What happens if our needs exceed the plan?",
-      "answer": "Contact LeanTrace to agree an appropriate capacity extension or plan change. The service agreement records the applicable limits and how reaching them is handled. The revised capacity and price are agreed before application, without automatic overage charges or a forced plan switch.",
+      "answer": "Contact LeanTrace to move to the plan covering your required capacity. Usage above 500 GB per month requires Enterprise. The service agreement records the applicable limits and how reaching them is handled. Capacity and price are agreed before activation; no automatic overage charge applies.",
       "source": "faq.html#faq-what-happens-if-our-needs-exceed-the-plan",
       "tags": [
         "exceed",
@@ -710,7 +710,7 @@
     {
       "id": "faq-which-sources-and-destinations-can-we-connect",
       "question": "Which sources and destinations can we connect?",
-      "answer": "LeanTrace connects supported files, feeds, databases, object storage and message streams. Published Gold datasets are synchronized to the destination configured during scoping: PostgreSQL and MotherDuck are the documented destination examples, and other cloud or local Linux destinations are confirmed case by case. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
+      "answer": "LeanTrace connects supported files, feeds, databases, object storage and message streams. Published Gold datasets are synchronized to the destination configured during scoping: the cloud destination or local Linux server is configured for your workflow. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
       "source": "faq.html#faq-which-sources-and-destinations-can-we-connect",
       "tags": [
         "sources",
@@ -729,10 +729,6 @@
         "local",
         "linux",
         "crm",
-        "postgresql",
-        "postgres",
-        "motherduck",
-        "duckdb",
         "base",
         "donnees",
         "supportees",
@@ -911,6 +907,28 @@
       ]
     },
     {
+      "id": "faq-has-crm-ingestion-been-tested",
+      "question": "Has CRM ingestion been tested?",
+      "answer": "Yes. A live Salesforce API qualification processed 500 companies, 1,000 contacts and 1,000 opportunities across 13 API pages. Source schedules performed Raw reception and Silver processing; the Gold schedule published three business tables. Both relationships to the company dimension had zero orphan records. A Gold SQL query returned all 1,000 opportunities. Read the CRM qualification summary →",
+      "source": "faq.html#faq-has-crm-ingestion-been-tested",
+      "tags": [
+        "crm",
+        "salesforce",
+        "client",
+        "clients",
+        "contact",
+        "contacts",
+        "opportunites",
+        "opportunities",
+        "tested",
+        "teste",
+        "qualification",
+        "pagination",
+        "13",
+        "2500"
+      ]
+    },
+    {
       "id": "faq-what-does-leantrace-not-replace",
       "question": "What does LeanTrace not replace?",
       "answer": "LeanTrace runs its own source, Silver and Gold schedules and publishes to a configured destination. It is not a general-purpose DAG orchestrator for arbitrary external tasks, a data warehouse, a BI tool, a reverse-ETL tool, a business glossary or a collaborative data catalog. Your source systems, destination database and BI subscriptions remain separate services; LeanTrace operates the processing and provenance layer between them.",
@@ -938,7 +956,7 @@
     {
       "id": "faq-can-leantrace-handle-12-tb-per-month",
       "question": "Can LeanTrace handle 12 TB per month?",
-      "answer": "Published plans include 100 GB, 250 GB and 500 GB of incoming data per month. A 12 TB per month workflow is outside those published allowances and requires Enterprise scoping. There is no automatic overage charge or forced plan switch; the processing and storage envelope, retention arrangements and price are agreed before activation.",
+      "answer": "Published plans include 100 GB, 250 GB and 500 GB of incoming data per month. A 12 TB per month workflow is outside those published allowances and requires Enterprise scoping. Enterprise is required above 500 GB per month. The processing and storage envelope, retention arrangements and price are agreed before activation; no automatic overage charge applies.",
       "source": "faq.html#faq-can-leantrace-handle-12-tb-per-month",
       "tags": [
         "12",
