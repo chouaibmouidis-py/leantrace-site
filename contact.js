@@ -25,6 +25,7 @@ contactForm.addEventListener('submit', async (event) => {
     });
     if (!response.ok) throw new Error('Message not accepted');
 
+    document.dispatchEvent(new Event('leantrace:contact-success'));
     contactForm.reset();
     contactStatus.dataset.state = 'success';
     contactStatus.textContent = 'Thank you — your message has been sent. We will reply by email.';
