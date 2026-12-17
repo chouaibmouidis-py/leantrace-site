@@ -398,9 +398,31 @@
       ]
     },
     {
+      "id": "faq-who-can-use-leantrace",
+      "question": "Who can use LeanTrace?",
+      "answer": "LeanTrace serves organizations of any size, including large enterprises. Each deployment is defined by its sources, processing capacity, access requirements and contractual service commitments. LeanTrace delivers the agreed processing and operating service. Customers define their source access, business rules and expected outputs. Read the service scope →",
+      "source": "faq.html#faq-who-can-use-leantrace",
+      "tags": [
+        "organizations",
+        "entreprises",
+        "enterprise",
+        "large",
+        "grand",
+        "grands",
+        "compte",
+        "comptes",
+        "pme",
+        "sme",
+        "eligibility",
+        "scope",
+        "perimetre",
+        "taille"
+      ]
+    },
+    {
       "id": "faq-which-plan-should-we-choose",
       "question": "Which plan should we choose?",
-      "answer": "Choose Starter for a first team (2 administrators and 10 consumers), Team for a growing team (3 and 20), or Growth for several teams (5 and 50). Enterprise covers a wider deployment with tailored capacity and contractual service requirements. Review the source, Gold table and monthly data allowances alongside your account needs.",
+      "answer": "Choose the plan whose account allowances, connected sources, Gold tables, monthly data allowance and service commitments match your deployment. Starter includes 2 administrators and 10 consumers; Team 3 and 20; Growth 5 and 50. Enterprise provides tailored capacity and contractual commitments. Plan selection follows the agreed service scope.",
       "source": "faq.html#faq-which-plan-should-we-choose",
       "tags": [
         "choose",
