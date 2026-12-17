@@ -710,7 +710,7 @@
     {
       "id": "faq-which-sources-and-destinations-can-we-connect",
       "question": "Which sources and destinations can we connect?",
-      "answer": "LeanTrace connects supported files, feeds, databases, object storage and message streams. Published Gold datasets are synchronized to the destination configured during scoping: the cloud destination or local Linux server is configured for your workflow. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
+      "answer": "LeanTrace connects CRM APIs, files, feeds, databases, object storage and message streams. For CRM authentication, pagination and scheduled processing, follow the CRM connection guide . Published Gold datasets are synchronized to the destination configured during scoping: the cloud destination or local Linux server is configured for your workflow. We confirm the connector, authentication and data format for your source during scoping. See the solution overview and workflow demonstration .",
       "source": "faq.html#faq-which-sources-and-destinations-can-we-connect",
       "tags": [
         "sources",
@@ -728,7 +728,6 @@
         "cloud",
         "local",
         "linux",
-        "crm",
         "base",
         "donnees",
         "supportees",
@@ -904,6 +903,29 @@
         "fichiers",
         "verifier",
         "tests"
+      ]
+    },
+    {
+      "id": "faq-how-do-we-connect-our-crm",
+      "question": "How do we connect our CRM?",
+      "answer": "Select CRM under Create a source. Enter its HTTPS query URL and the supplied bearer-token or OAuth credential references. Match the pagination fields and JSON records path to the API, fetch a sample, review the columns and record key, then create the source. Enable extraction and Silver schedules, and configure the Gold model's publication schedule. CRM records follow the same validation, quarantine and provenance workflow as other sources. Follow the CRM connection steps →",
+      "source": "faq.html#faq-how-do-we-connect-our-crm",
+      "tags": [
+        "crm",
+        "connect",
+        "connecter",
+        "branchement",
+        "connexion",
+        "oauth",
+        "token",
+        "jeton",
+        "pagination",
+        "salesforce",
+        "api",
+        "authentication",
+        "authentification",
+        "brancher",
+        "raccorder"
       ]
     },
     {

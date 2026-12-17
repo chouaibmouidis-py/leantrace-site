@@ -481,7 +481,6 @@
     "cloud",
     "local",
     "linux",
-    "crm",
     "base",
     "donnees",
     "supportees",
@@ -700,5 +699,22 @@
     "pagination",
     "13",
     "2500"
+  ],
+  "How do we connect our CRM?": [
+    "crm",
+    "connect",
+    "connecter",
+    "branchement",
+    "connexion",
+    "oauth",
+    "token",
+    "jeton",
+    "pagination",
+    "salesforce",
+    "api",
+    "authentication",
+    "authentification",
+    "brancher",
+    "raccorder"
   ]
 }
