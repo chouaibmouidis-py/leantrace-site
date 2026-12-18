@@ -46,6 +46,7 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 | Enterprise | From $30,000/month | From $360,000/year, tailored quote | Custom | Custom | Custom | Custom | Custom |
 
 - Prices exclude taxes. The annual subscription is paid once a year in one payment.
+- The annual subscription is fixed for the initial term; it may be revised at renewal under the conditions stated in the service agreement.
 - No per-source charge and no automatic usage overage is added.
 - Usage above 500 GB per month requires Enterprise. Capacity and price are agreed before activation; no automatic overage charge applies.
 - A 12 TB per month workflow is outside published allowances and requires Enterprise scoping. There is no published price for that volume.
