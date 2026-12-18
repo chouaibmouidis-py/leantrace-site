@@ -441,7 +441,7 @@
     {
       "id": "faq-what-are-the-subscription-prices",
       "question": "What are the subscription prices?",
-      "answer": "Starter is $2,000/month, Team $4,500/month and Growth $7,000/month. Enterprise starts at $30,000/month with a tailored quote. Prices are in USD excluding taxes. Compare all plans and included services .",
+      "answer": "Starter is $2,000/month ($24,000/year), Team $4,500/month ($54,000/year) and Growth $7,000/month ($84,000/year). Enterprise starts at $30,000/month ($360,000/year) with a tailored quote. Subscriptions are billed annually in one payment. Prices are in USD excluding taxes. Compare all plans and included services .",
       "source": "faq.html#faq-what-are-the-subscription-prices",
       "tags": [
         "pricing",
@@ -462,6 +462,29 @@
         "team",
         "growth",
         "enterprise"
+      ]
+    },
+    {
+      "id": "faq-does-leantrace-have-a-referral-program",
+      "question": "Does LeanTrace have a referral program?",
+      "answer": "Yes. The referral program is open to everyone. When a company you introduce becomes a customer, you receive a commission on its first annual subscription: 10% for Starter, 10% for Team, 7% for Growth and 5% for Enterprise, excluding taxes, paid once the first annual subscription has been received in full. See the referral program and terms .",
+      "source": "faq.html#faq-does-leantrace-have-a-referral-program",
+      "tags": [
+        "referral",
+        "referral program",
+        "partner",
+        "partners",
+        "partenaire",
+        "partenaires",
+        "partenariat",
+        "commission",
+        "commissions",
+        "apporteur",
+        "affiliation",
+        "recommendation",
+        "recommandation",
+        "introduce",
+        "introduction"
       ]
     },
     {
