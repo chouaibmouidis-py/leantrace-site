@@ -1,0 +1,80 @@
+/* Referral presentation: keep the same table and content at every screen size. */
+.partners-page .evidence-table-wrap:focus-visible {
+  outline: 2px solid #b8e5c7;
+  outline-offset: 4px;
+}
+.partners-page .evidence-table th,
+.partners-page .evidence-table td {
+  overflow-wrap: normal;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .partners-page .evidence-table { table-layout: fixed; }
+  .partners-page .evidence-table th,
+  .partners-page .evidence-table td {
+    min-width: 0;
+    padding: .85rem .6rem;
+  }
+  .partners-page .evidence-table thead th:nth-child(1) { width: 20%; }
+  .partners-page .evidence-table thead th:nth-child(2) { width: 30%; }
+  .partners-page .evidence-table thead th:nth-child(3) { width: 20%; }
+  .partners-page .evidence-table thead th:nth-child(4) { width: 30%; }
+}
+
+@media screen and (max-width: 640px) {
+  .partners-page .evidence { padding-block: 2rem; }
+  .partners-page .evidence-table,
+  .partners-page .evidence-table caption { display: block; }
+  .partners-page .evidence-table { font-size: 1rem; }
+  .partners-page .evidence-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .partners-page .evidence-table tbody { display: grid; gap: 1rem; }
+  .partners-page .evidence-table tbody tr {
+    display: grid;
+    padding: 1rem;
+    border: 1px solid #395247;
+    border-radius: .4rem;
+    background: #192c23;
+  }
+  .partners-page .evidence-table tbody th {
+    min-width: 0;
+    padding: 0 0 .65rem;
+    font-size: 1.15rem;
+    color: #d4edb4;
+  }
+  .partners-page .evidence-table tbody td {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 1rem;
+    min-width: 0;
+    padding: .65rem 0;
+    text-align: right;
+  }
+  .partners-page .evidence-table tbody td::before {
+    content: attr(data-label);
+    text-align: left;
+    color: #c0d1c6;
+  }
+  .partners-page .evidence-table tbody td:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+    font-weight: 650;
+  }
+  .partners-page .actions { align-items: stretch; gap: .75rem; }
+  .partners-page .actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    width: 100%;
+    text-align: center;
+  }
+}
