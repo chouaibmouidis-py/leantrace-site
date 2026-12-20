@@ -69,3 +69,36 @@ test('compact commission labels retain the exact table column meaning',()=>{
   assert.deepEqual(labels,headings.slice(1));
  }
 });
+
+test('FAQ page, search index and structured answers describe the same published knowledge',()=>{
+ const faq=read('faq.html'),index=JSON.parse(read('faq-index.json')).entries;
+ const structured=[...faq.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .map(m=>JSON.parse(m[1])).find(document=>document['@type']==='FAQPage').mainEntity;
+ assert.equal(index.length,structured.length);
+ for(const entry of index){
+  assert.ok(faq.includes('<details id="'+entry.id+'"'),entry.question+' anchor');
+  const question=structured.find(item=>item.name===entry.question);
+  assert.ok(question,entry.question+' structured answer');
+  assert.equal(question.acceptedAnswer.text,entry.answer,entry.question+' exact answer');
+ }
+ const topics=JSON.parse(read('scripts/faq-topics.json'));
+ assert.deepEqual(Object.keys(topics).sort(),index.map(entry=>entry.question).sort());
+});
+
+test('every public page loads the same FAQ assistant and keeps one main heading',()=>{
+ for(const file of pages){
+  const html=read(file);
+  assert.match(html,/<script type="module" src="assistant\.mjs"><\/script>/,file+' FAQ assistant');
+  assert.match(html,/<link rel="stylesheet" href="assistant\.css">/,file+' FAQ styles');
+  assert.equal([...html.matchAll(/<h1\b/g)].length,1,file+' main heading');
+ }
+});
+
+test('security links reach the security recording and old walkthroughs identify their layout',()=>{
+ assert.ok(read('index.html').includes('href="demo.html#security-walkthrough">Watch the security video'));
+ const demo=read('demo.html');
+ assert.match(demo, /id="security-walkthrough"[\s\S]*?youtube-nocookie\.com\/embed\/ou8KEH0dpXg/);
+ assert.equal((demo.match(/For CRM collection/g)||[]).length,1);
+ assert.match(demo,/This recording shows an earlier interface/);
+ assert.match(read('getting-started.html'),/earlier workspace layout/);
+});

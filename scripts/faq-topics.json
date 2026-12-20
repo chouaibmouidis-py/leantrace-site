@@ -28,7 +28,10 @@
     "mot",
     "passe",
     "2fa",
-    "totp"
+    "totp",
+    "compte",
+    "authenticator",
+    "authentificateur"
   ],
   "What happens after wrong codes?": [
     "locked",
@@ -127,7 +130,12 @@
     "reporting",
     "dashboard",
     "rapports",
-    "graphiques"
+    "graphiques",
+    "outil",
+    "connecter",
+    "connect",
+    "outil bi",
+    "report"
   ],
   "Does the demo require source code access?": [
     "demo",
@@ -288,7 +296,10 @@
     "starter",
     "team",
     "growth",
-    "enterprise"
+    "enterprise",
+    "cost",
+    "much",
+    "combien"
   ],
   "Does LeanTrace have a referral program?": [
     "referral",
@@ -501,7 +512,12 @@
     "base",
     "donnees",
     "supportees",
-    "supporte"
+    "supporte",
+    "formats",
+    "format",
+    "supported",
+    "pris",
+    "charge"
   ],
   "Does our BI tool control whether processing completes?": [
     "bi",
@@ -589,7 +605,10 @@
     "donnees",
     "fin",
     "contrat",
-    "export"
+    "export",
+    "effacer",
+    "effacement",
+    "delete"
   ],
   "Can we build this internally instead?": [
     "internal",
@@ -749,5 +768,51 @@
     "scope",
     "perimetre",
     "taille"
+  ],
+  "Can I connect my own sources without server access?": [
+    "connect",
+    "source",
+    "connection",
+    "credentials",
+    "oauth",
+    "without",
+    "server",
+    "autonomy",
+    "brancher",
+    "connecter",
+    "identifiants",
+    "sans",
+    "script",
+    "serveur",
+    "connexion",
+    "connexions",
+    "reutilisable",
+    "reutilisables",
+    "reusable",
+    "ga4",
+    "analytics"
+  ],
+  "Can I change Silver column types from the interface?": [
+    "type",
+    "types",
+    "colonne",
+    "colonnes",
+    "column",
+    "columns",
+    "modifier",
+    "conversion",
+    "silver",
+    "schema"
+  ],
+  "Can I correct a JSON records path without recreating the source?": [
+    "json",
+    "path",
+    "chemin",
+    "lecture",
+    "reading",
+    "corriger",
+    "correction",
+    "collection",
+    "records"
   ]
 }

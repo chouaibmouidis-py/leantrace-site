@@ -55,3 +55,46 @@ test('published capacity answers require Enterprise above 500 GB without automat
   assert.match(capacity.answer, /no automatic overage charge/i);
   assert.doesNotMatch(published.map(e=>e.answer).join('\n'), /without a forced switch|or a forced plan switch/i);
 });
+
+test('source onboarding shortcut answers from the published FAQ about server-free setup', async () => {
+  const {readFileSync} = await import('node:fs');
+  const {entries} = JSON.parse(readFileSync(new URL('../faq-index.json', import.meta.url), 'utf8'));
+  const result = searchFaq('Can I connect my own sources without server access?', entries)[0];
+  assert.equal(result.entry.question, 'Can I connect my own sources without server access?');
+  assert.match(result.entry.answer, /Sources.*Connections/);
+  assert.match(result.entry.answer, /saved connection/i);
+});
+
+test('real FAQ routes source, BI, Silver and data-return questions to their own responsibility', async () => {
+  const {readFileSync} = await import('node:fs');
+  const {entries} = JSON.parse(readFileSync(new URL('../faq-index.json', import.meta.url), 'utf8'));
+  const cases = [
+    ['Où sont les connexions réutilisables ?', 'Can I connect my own sources without server access?'],
+    ['Comment connecter GA4 ?', 'Can I connect my own sources without server access?'],
+    ['Comment connecter mon outil BI ?', 'Can I connect my BI tool?'],
+    ['Puis-je modifier les types des colonnes ?', 'Can I change Silver column types from the interface?'],
+    ['Comment corriger le chemin JSON ?', 'Can I correct a JSON records path without recreating the source?'],
+    ['Comment effacer mes données ?', 'How are data return and deletion handled when the service ends?'],
+  ];
+  for (const [question, expected] of cases) assert.equal(searchFaq(question, entries)[0]?.entry.question, expected, question);
+});
+
+test('every assistant shortcut has an exact FAQ answer and CRM uses reusable access', async () => {
+  const {readFileSync} = await import('node:fs');
+  const read = name => readFileSync(new URL('../' + name, import.meta.url), 'utf8');
+  const {entries} = JSON.parse(read('faq-index.json'));
+  for (const [,question] of read('assistant.mjs').matchAll(/data-question="([^"]+)"/g)) {
+    assert.equal(searchFaq(question, entries)[0]?.entry.question, question);
+  }
+  const crm = entries.find(entry => entry.question === 'How do we connect our CRM?');
+  assert.match(crm.answer, /saved connection/i);
+  assert.doesNotMatch(crm.answer, /credential references|environment variable/i);
+});
+
+test('common English price and French format questions stay on the requested topic', async () => {
+  const {readFileSync} = await import('node:fs');
+  const {entries} = JSON.parse(readFileSync(new URL('../faq-index.json', import.meta.url), 'utf8'));
+  assert.equal(searchFaq('How much does it cost?', entries)[0]?.entry.question, 'What are the subscription prices?');
+  assert.equal(searchFaq('Quels formats sont pris en charge ?', entries)[0]?.entry.question, 'Which sources and destinations can we connect?');
+  assert.equal(searchFaq('Comment me connecter à mon compte ?', entries)[0]?.entry.question, 'How do people sign in?');
+});

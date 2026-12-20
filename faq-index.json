@@ -47,7 +47,10 @@
         "mot",
         "passe",
         "2fa",
-        "totp"
+        "totp",
+        "compte",
+        "authenticator",
+        "authentificateur"
       ]
     },
     {
@@ -200,7 +203,76 @@
         "reporting",
         "dashboard",
         "rapports",
-        "graphiques"
+        "graphiques",
+        "outil",
+        "connecter",
+        "connect",
+        "outil bi",
+        "report"
+      ]
+    },
+    {
+      "id": "faq-can-i-connect-my-own-sources-without-server-access",
+      "question": "Can I connect my own sources without server access?",
+      "answer": "Yes. In Sources → Connections, save the credentials for your supported connection method, then choose that saved connection in Sources → New source. Configure the location, request, pagination and records path for your source, read a sample and review its columns before creating it. Credentials are encrypted and stored values are not displayed. Browser OAuth opens the provider authorization window after you save the connection.\n\nYou need access granted by the source owner and a source reachable from your workspace. You do not need to install files, inject server variables or run scripts on the LeanTrace server. Reuse the same connection for compatible sources. Follow the connection steps in the user guide .",
+      "source": "faq.html#faq-can-i-connect-my-own-sources-without-server-access",
+      "tags": [
+        "connect",
+        "source",
+        "connection",
+        "credentials",
+        "oauth",
+        "without",
+        "server",
+        "autonomy",
+        "brancher",
+        "connecter",
+        "identifiants",
+        "sans",
+        "script",
+        "serveur",
+        "connexion",
+        "connexions",
+        "reutilisable",
+        "reutilisables",
+        "reusable",
+        "ga4",
+        "analytics"
+      ]
+    },
+    {
+      "id": "faq-can-i-change-silver-column-types-from-the-interface",
+      "question": "Can I change Silver column types from the interface?",
+      "answer": "Yes. Open Silver → Column types, select the dataset, choose its required output types and select Save column types. Configure normalization in the separate Silver → Conversions tab when needed. Saving conversions also sets their matching output types. Run Silver again or use the saved schedule, then review the new run. Raw and historical runs remain unchanged. Follow the column type steps →",
+      "source": "faq.html#faq-can-i-change-silver-column-types-from-the-interface",
+      "tags": [
+        "type",
+        "types",
+        "colonne",
+        "colonnes",
+        "column",
+        "columns",
+        "modifier",
+        "conversion",
+        "silver",
+        "schema"
+      ]
+    },
+    {
+      "id": "faq-can-i-correct-a-json-records-path-without-recreating-the-source",
+      "question": "Can I correct a JSON records path without recreating the source?",
+      "answer": "Yes. In Sources → Configured sources, select the source and choose Load reading settings. Set Records path to the actual response structure, using .item for an array element, then select Save reading settings. In Silver → Run Silver, process the existing Raw snapshot and inspect the new result. The source, credentials and historical runs are preserved. Follow the JSON reading steps →",
+      "source": "faq.html#faq-can-i-correct-a-json-records-path-without-recreating-the-source",
+      "tags": [
+        "json",
+        "path",
+        "chemin",
+        "lecture",
+        "reading",
+        "corriger",
+        "correction",
+        "collection",
+        "records"
       ]
     },
     {
@@ -385,7 +457,7 @@
     {
       "id": "faq-does-the-new-video-replace-the-endurance-results",
       "question": "Does the new video replace the endurance results?",
-      "answer": "No. It demonstrates business modeling, scheduled publication, BI results and a cryptographic publication trace using enterprise data. The 66-hour ingestion campaign and approximately 36-hour public-data workflow campaign remain separate measured trials. Watch the latest walkthrough →",
+      "answer": "No. The internal-use video demonstrates the principle that we use the solution before offering it to clients. The separate enterprise walkthrough demonstrates business modeling, scheduled publication, BI results and Gold file provenance. The 66-hour ingestion trial and approximately 36-hour public-data workflow qualification remain separate measured trials. Choose a recorded walkthrough →",
       "source": "faq.html#faq-does-the-new-video-replace-the-endurance-results",
       "tags": [
         "video",
@@ -461,7 +533,10 @@
         "starter",
         "team",
         "growth",
-        "enterprise"
+        "enterprise",
+        "cost",
+        "much",
+        "combien"
       ]
     },
     {
@@ -776,7 +851,12 @@
         "base",
         "donnees",
         "supportees",
-        "supporte"
+        "supporte",
+        "formats",
+        "format",
+        "supported",
+        "pris",
+        "charge"
       ]
     },
     {
@@ -906,7 +986,10 @@
         "donnees",
         "fin",
         "contrat",
-        "export"
+        "export",
+        "effacer",
+        "effacement",
+        "delete"
       ]
     },
     {
@@ -953,7 +1036,7 @@
     {
       "id": "faq-how-do-we-connect-our-crm",
       "question": "How do we connect our CRM?",
-      "answer": "Select CRM under Create a source. Enter its HTTPS query URL and the supplied bearer-token or OAuth credential references. Match the pagination fields and JSON records path to the API, fetch a sample, review the columns and record key, then create the source. Enable extraction and Silver schedules, and configure the Gold model's publication schedule. CRM records follow the same validation, quarantine and provenance workflow as other sources. Follow the CRM connection steps →",
+      "answer": "First save the required access in Sources → Connections. Then open Sources → New source, select CRM, enter the HTTPS query URL and choose that saved connection. Configure the request, pagination and JSON records path for the API, fetch a sample and review its columns and record key before creating the source. In Sources → Scheduled runs, enable extraction and Silver processing. Configure business rules in Silver and save the Gold model with its publication schedule. Follow the CRM connection steps →",
       "source": "faq.html#faq-how-do-we-connect-our-crm",
       "tags": [
         "crm",

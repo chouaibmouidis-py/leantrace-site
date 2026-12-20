@@ -61,7 +61,7 @@
           <div><dt>Raw integrity</dt><dd>LeanTrace preserves the original bytes and records their SHA-256 fingerprint.</dd></div>
           <div><dt>Atomic file publication</dt><dd>LeanTrace replaces the destination only after the new file is complete. In tested failure scenarios, the previous file is preserved.</dd></div>
           <div><dt>message stream replay</dt><dd>Replaying a message stream record at the same position with identical bytes reuses the existing Raw file. Conflicting bytes leave the delivery unconfirmed.</dd></div>
-          <div><dt>Explicit rejection</dt><dd>Missing primary keys block Silver by default. On an explicit retry, LeanTrace can retain rejected rows separately and process the valid ones.</dd></div>
+          <div><dt>Explicit rejection</dt><dd>Without an active business contract, missing primary keys block Silver until an explicit retry preserves them as rejections. With an active contract, missing-key rows go to quarantine while accepted records continue.</dd></div>
         </dl>
         <figure>
           <a href="prepare-silver.png">
