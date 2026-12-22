@@ -112,3 +112,18 @@ test('machine-readable service scope follows the current public FAQ',()=>{
  assert.ok(read('llms.txt').includes(scope.acceptedAnswer.text),'same published scope in llms.txt');
  assert.doesNotMatch(read('llms.txt'),/## What LeanTrace is not|Not a general-purpose DAG orchestrator|Not a data warehouse/);
 });
+
+test('layer access guide and product video document administrator-controlled durations',()=>{
+ const guide=read('user-guide.html');
+ for(const id of ['access-raw-and-silver','choose-layer-access','change-layer-access']) assert.ok(guide.includes('id="'+id+'"'),id);
+ for(const label of ['No access','24 hours','48 hours','72 hours','Without expiration','Load current access','Restart duration']) assert.ok(guide.includes(label),label);
+ assert.doesNotMatch(guide,/Consumers see the Gold workspace\.|Consumers arrive in this workspace\.|Consumers work with published Gold data\./);
+ assert.ok(read('demo.html').includes('youtube-nocookie.com/embed/bJxgkiisVYA'));
+ assert.ok(read('llms.txt').includes('24, 48 or 72 hours'));
+});
+
+test('new access video preserves its widescreen aspect ratio',()=>{
+ const frame=read('demo.html').match(/<iframe[^>]+bJxgkiisVYA[^>]*>/)?.[0];
+ assert.ok(frame);
+ assert.match(frame,/aspect-ratio:16\/9/);
+});

@@ -705,6 +705,85 @@
       ]
     },
     {
+      "id": "faq-can-consumers-access-raw-and-silver",
+      "question": "Can consumers access Raw and Silver?",
+      "answer": "Yes. The administrator decides who can access Raw, Silver and Gold, individually or in combination, according to the organization’s needs. Access is not assigned automatically by job title. Raw preserves original inputs, Silver contains accepted prepared records and Gold provides published business datasets. Choose layer permissions →",
+      "source": "faq.html#faq-can-consumers-access-raw-and-silver",
+      "tags": [
+        "permissions",
+        "acces",
+        "droits",
+        "autorisation",
+        "raw",
+        "silver",
+        "gold",
+        "admin",
+        "administrateur",
+        "choisit",
+        "who"
+      ]
+    },
+    {
+      "id": "faq-how-long-can-data-access-last",
+      "question": "How long can data access last?",
+      "answer": "For each layer, the administrator chooses No access, 24 hours, 48 hours, 72 hours or Without expiration. Temporary access granted in an invitation starts when the person accepts it and creates their account. The invitation link’s own 72-hour lifetime is separate from layer access. Read the access steps →",
+      "source": "faq.html#faq-how-long-can-data-access-last",
+      "tags": [
+        "duration",
+        "duree",
+        "temporaire",
+        "temporary",
+        "expiration",
+        "expire",
+        "24",
+        "48",
+        "72",
+        "hours",
+        "heures",
+        "permanent",
+        "illimite"
+      ]
+    },
+    {
+      "id": "faq-can-an-administrator-change-or-revoke-data-access",
+      "question": "Can an administrator change or revoke data access?",
+      "answer": "Yes. In Administration → Accounts, choose the consumer and select Load current access. Change the layers or durations, then Save access. No access revokes a layer. Unchanged durations retain their current expiration; Restart duration grants a fresh 24, 48 or 72 hours. Revocations and expirations apply to existing sessions. Manage existing access →",
+      "source": "faq.html#faq-can-an-administrator-change-or-revoke-data-access",
+      "tags": [
+        "revoke",
+        "revocation",
+        "revoquer",
+        "retirer",
+        "renouveler",
+        "renew",
+        "permissions",
+        "changer",
+        "modifier",
+        "droit",
+        "session"
+      ]
+    },
+    {
+      "id": "faq-can-i-download-data-for-analysis-or-model-training",
+      "question": "Can I download data for analysis or model training?",
+      "answer": "Yes, when the administrator has granted the relevant Raw or Silver access. Choose the dataset and published run, preview it, then select Download data file. Raw provides the preserved original input; Silver downloads contain accepted records. Downloads exclude connection credentials and configuration files. The administrator decides which data state each person can use. Follow the download steps →",
+      "source": "faq.html#faq-can-i-download-data-for-analysis-or-model-training",
+      "tags": [
+        "download",
+        "telecharger",
+        "training",
+        "entrainer",
+        "entrainement",
+        "modele",
+        "model",
+        "science",
+        "scientist",
+        "machine",
+        "learning",
+        "analysis"
+      ]
+    },
+    {
       "id": "faq-can-we-add-accounts-or-change-plans",
       "question": "Can we add accounts or change plans?",
       "answer": "Yes. Discuss the additional administrator or consumer accounts, source connections or processing capacity you need with LeanTrace. The price and effective date of the revised scope are agreed before the change.",

@@ -321,6 +321,38 @@
     },
     {
       "@type": "Question",
+      "name": "Can consumers access Raw and Silver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The administrator decides who can access Raw, Silver and Gold, individually or in combination, according to the organization’s needs. Access is not assigned automatically by job title. Raw preserves original inputs, Silver contains accepted prepared records and Gold provides published business datasets. Choose layer permissions →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long can data access last?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For each layer, the administrator chooses No access, 24 hours, 48 hours, 72 hours or Without expiration. Temporary access granted in an invitation starts when the person accepts it and creates their account. The invitation link’s own 72-hour lifetime is separate from layer access. Read the access steps →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can an administrator change or revoke data access?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In Administration → Accounts, choose the consumer and select Load current access. Change the layers or durations, then Save access. No access revokes a layer. Unchanged durations retain their current expiration; Restart duration grants a fresh 24, 48 or 72 hours. Revocations and expirations apply to existing sessions. Manage existing access →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I download data for analysis or model training?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, when the administrator has granted the relevant Raw or Silver access. Choose the dataset and published run, preview it, then select Download data file. Raw provides the preserved original input; Silver downloads contain accepted records. Downloads exclude connection credentials and configuration files. The administrator decides which data state each person can use. Follow the download steps →"
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Can we add accounts or change plans?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -564,6 +596,10 @@
 <details id="faq-are-we-charged-for-each-source-or-each-additional-gigabyte"><summary>Are we charged for each source or each additional gigabyte?</summary><p>The subscription is a fixed plan with included technical allowances. There is no separate per-source charge or automatic usage overage bill. An extension or plan change is agreed before it is applied.</p></details>
 <details id="faq-is-there-a-sharp-price-jump-after-500-gb"><summary><strong>Is there a sharp price jump after 500 GB?</strong></summary><p>Usage above 500 GB per month requires Enterprise. Published plans cover their stated monthly data allowances: 100 GB for Starter, 250 GB for Team and 500 GB for Growth. Enterprise starts at $30,000 per month, excluding taxes. Capacity and price are agreed before activation; no automatic overage charge applies.</p></details>
 <details id="faq-what-happens-if-our-needs-exceed-the-plan"><summary>What happens if our needs exceed the plan?</summary><p>Contact LeanTrace to move to the plan covering your required capacity. Usage above 500 GB per month requires Enterprise. The service agreement records the applicable limits and how reaching them is handled. Capacity and price are agreed before activation; no automatic overage charge applies.</p></details>
+<details id="faq-can-consumers-access-raw-and-silver"><summary>Can consumers access Raw and Silver?</summary><p>Yes. The administrator decides who can access Raw, Silver and Gold, individually or in combination, according to the organization’s needs. Access is not assigned automatically by job title. Raw preserves original inputs, Silver contains accepted prepared records and Gold provides published business datasets. <a href="user-guide.html#choose-layer-access">Choose layer permissions →</a></p></details>
+<details id="faq-how-long-can-data-access-last"><summary>How long can data access last?</summary><p>For each layer, the administrator chooses No access, 24 hours, 48 hours, 72 hours or Without expiration. Temporary access granted in an invitation starts when the person accepts it and creates their account. The invitation link’s own 72-hour lifetime is separate from layer access. <a href="user-guide.html#choose-layer-access">Read the access steps →</a></p></details>
+<details id="faq-can-an-administrator-change-or-revoke-data-access"><summary>Can an administrator change or revoke data access?</summary><p>Yes. In Administration → Accounts, choose the consumer and select Load current access. Change the layers or durations, then Save access. No access revokes a layer. Unchanged durations retain their current expiration; Restart duration grants a fresh 24, 48 or 72 hours. Revocations and expirations apply to existing sessions. <a href="user-guide.html#change-layer-access">Manage existing access →</a></p></details>
+<details id="faq-can-i-download-data-for-analysis-or-model-training"><summary>Can I download data for analysis or model training?</summary><p>Yes, when the administrator has granted the relevant Raw or Silver access. Choose the dataset and published run, preview it, then select Download data file. Raw provides the preserved original input; Silver downloads contain accepted records. Downloads exclude connection credentials and configuration files. The administrator decides which data state each person can use. <a href="user-guide.html#access-raw-and-silver">Follow the download steps →</a></p></details>
 <details id="faq-can-we-add-accounts-or-change-plans"><summary>Can we add accounts or change plans?</summary><p>Yes. Discuss the additional administrator or consumer accounts, source connections or processing capacity you need with LeanTrace. The price and effective date of the revised scope are agreed before the change.</p></details>
 <details id="faq-does-incoming-volume-alone-determine-performance"><summary>Does incoming volume alone determine performance?</summary><p>No. Processing frequency, concurrent workflows, data formats and transformation queries also affect the required resources. LeanTrace scopes the processing and storage envelope with you before activation, including retention needs.</p></details>
 <details id="faq-what-does-onboarding-include"><summary>What does onboarding include?</summary><p>Documentation and guided configuration of workspace access, supported-source connections, business rules and the first publication workflow. Starter includes 30 minutes of guided setup; Team 1 hour; Growth 2 hours. These are initial sessions, once at setup. Enterprise includes technical scoping and a tailored deployment plan.</p></details>

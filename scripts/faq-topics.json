@@ -807,5 +807,60 @@
     "correction",
     "collection",
     "records"
+  ],
+  "Can consumers access Raw and Silver?": [
+    "permissions",
+    "acces",
+    "droits",
+    "autorisation",
+    "raw",
+    "silver",
+    "gold",
+    "admin",
+    "administrateur",
+    "choisit",
+    "who"
+  ],
+  "How long can data access last?": [
+    "duration",
+    "duree",
+    "temporaire",
+    "temporary",
+    "expiration",
+    "expire",
+    "24",
+    "48",
+    "72",
+    "hours",
+    "heures",
+    "permanent",
+    "illimite"
+  ],
+  "Can an administrator change or revoke data access?": [
+    "revoke",
+    "revocation",
+    "revoquer",
+    "retirer",
+    "renouveler",
+    "renew",
+    "permissions",
+    "changer",
+    "modifier",
+    "droit",
+    "session"
+  ],
+  "Can I download data for analysis or model training?": [
+    "download",
+    "telecharger",
+    "training",
+    "entrainer",
+    "entrainement",
+    "modele",
+    "model",
+    "science",
+    "scientist",
+    "machine",
+    "learning",
+    "analysis"
   ]
 }

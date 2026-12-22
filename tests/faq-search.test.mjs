@@ -108,3 +108,14 @@ test('scope questions return the current public answer in English and French',as
   assert.doesNotMatch(result.answer,/not a general-purpose|not replace/i);
  }
 });
+
+test('access questions reach layer permissions, duration and download answers',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {entries}=JSON.parse(readFileSync(new URL('../faq-index.json',import.meta.url),'utf8'));
+ for(const [query,expected] of [
+  ['Can consumers access Raw and Silver?', 'Can consumers access Raw and Silver?'],
+  ['Accès temporaire 48 heures', 'How long can data access last?'],
+  ['Qui choisit les accès Raw Silver Gold ?', 'Can consumers access Raw and Silver?'],
+  ['Télécharger pour entrainer un modele', 'Can I download data for analysis or model training?'],
+ ]) assert.equal(searchFaq(query,entries)[0]?.entry.question,expected,query);
+});

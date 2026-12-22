@@ -3,7 +3,7 @@
 > LeanTrace is a hosted and operated data workflow platform. It receives source data, preserves Raw inputs with SHA-256 fingerprints, applies configured Silver quality checks while keeping rejected records with reasons, and publishes Gold datasets for SQL and BI.
 
 Canonical site: https://leantrace.org/
-Last reviewed: 2026-12-20
+Last reviewed: 2026-12-22
 Source of truth for plans: https://leantrace.org/pricing.html
 Source of truth for referral terms: https://leantrace.org/partners.html
 Source of truth for answers: https://leantrace.org/faq.html
@@ -77,6 +77,17 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 
 - A live Salesforce API qualification processed 2,500 records across 13 pages: 500 companies, 1,000 contacts and 1,000 opportunities. Source schedules ran Raw and Silver processing; the Gold schedule published three tables. Both relationships to the company dimension had zero orphans. A Gold SQL query returned all 1,000 opportunities. This is a CRM workflow qualification, separate from the two endurance trials.
 - Details: https://leantrace.org/verified-behavior.html#crm-qualification
+
+## Data layers and administrator-controlled access
+
+- Consumers have read-only access to the Raw, Silver and Gold layers granted by their administrator, independently of job title.
+- For each layer, the administrator chooses No access, 24, 48 or 72 hours, or Without expiration.
+- Temporary access in an invitation starts at account creation; the invitation link has its own separate 72-hour validity.
+- Administrators can modify or revoke access. Unchanged temporary durations keep their existing expiration; Restart duration grants a fresh selected duration. Revocations and expirations apply to existing sessions.
+- Authorized Raw and Silver users can preview and download data files. Raw retains original input; Silver downloads contain accepted records. Connection credentials and configuration files are excluded. Preparation and publication remain administrator actions.
+- Workspace layer grants do not change separate database credentials used by external BI tools.
+- Guide: https://leantrace.org/user-guide.html#choose-layer-access
+- Video: https://youtu.be/bJxgkiisVYA
 
 ## Security and access
 
