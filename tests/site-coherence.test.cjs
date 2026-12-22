@@ -102,3 +102,13 @@ test('security links reach the security recording and old walkthroughs identify 
  assert.match(demo,/This recording shows an earlier interface/);
  assert.match(read('getting-started.html'),/earlier workspace layout/);
 });
+
+test('machine-readable service scope follows the current public FAQ',()=>{
+ const faq=read('faq.html');
+ const structured=[...faq.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+  .map(m=>JSON.parse(m[1])).find(document=>document['@type']==='FAQPage').mainEntity;
+ const scope=structured.find(item=>item.name==='What does LeanTrace cover?');
+ assert.ok(scope,'current scope question');
+ assert.ok(read('llms.txt').includes(scope.acceptedAnswer.text),'same published scope in llms.txt');
+ assert.doesNotMatch(read('llms.txt'),/## What LeanTrace is not|Not a general-purpose DAG orchestrator|Not a data warehouse/);
+});

@@ -639,24 +639,19 @@
     "verifier",
     "tests"
   ],
-  "What does LeanTrace not replace?": [
-    "replace",
-    "remplace",
-    "remplacement",
-    "orchestrator",
-    "orchestrateur",
-    "dag",
-    "warehouse",
-    "entrepot",
-    "bi",
-    "reverse",
-    "etl",
-    "glossary",
-    "glossaire",
-    "catalog",
-    "catalogue",
+  "What does LeanTrace cover?": [
+    "cover",
+    "covers",
+    "coverage",
     "scope",
-    "perimetre"
+    "perimetre",
+    "couvre",
+    "couverture",
+    "fonctionnalites",
+    "responsabilites",
+    "workflow",
+    "processing",
+    "traitement"
   ],
   "Can LeanTrace handle 12 TB per month?": [
     "12",
@@ -765,8 +760,6 @@
     "pme",
     "sme",
     "eligibility",
-    "scope",
-    "perimetre",
     "taille"
   ],
   "Can I connect my own sources without server access?": [

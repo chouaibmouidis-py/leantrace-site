@@ -98,3 +98,13 @@ test('common English price and French format questions stay on the requested top
   assert.equal(searchFaq('Quels formats sont pris en charge ?', entries)[0]?.entry.question, 'Which sources and destinations can we connect?');
   assert.equal(searchFaq('Comment me connecter à mon compte ?', entries)[0]?.entry.question, 'How do people sign in?');
 });
+
+test('scope questions return the current public answer in English and French',async()=>{
+ const {readFileSync}=await import('node:fs');
+ const {entries}=JSON.parse(readFileSync(new URL('../faq-index.json',import.meta.url),'utf8'));
+ for(const query of ['What does LeanTrace cover?', 'Quel est le périmètre de LeanTrace ?']) {
+  const result=searchFaq(query,entries)[0]?.entry;
+  assert.equal(result?.question,'What does LeanTrace cover?',query);
+  assert.doesNotMatch(result.answer,/not a general-purpose|not replace/i);
+ }
+});

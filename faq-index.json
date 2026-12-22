@@ -486,8 +486,6 @@
         "pme",
         "sme",
         "eligibility",
-        "scope",
-        "perimetre",
         "taille"
       ]
     },
@@ -1080,27 +1078,22 @@
     },
     {
       "id": "faq-what-does-leantrace-not-replace",
-      "question": "What does LeanTrace not replace?",
-      "answer": "LeanTrace runs its own source, Silver and Gold schedules and publishes to a configured destination. It is not a general-purpose DAG orchestrator for arbitrary external tasks, a data warehouse, a BI tool, a reverse-ETL tool, a business glossary or a collaborative data catalog. Your source systems, destination database and BI subscriptions remain separate services; LeanTrace operates the processing and provenance layer between them.",
+      "question": "What does LeanTrace cover?",
+      "answer": "LeanTrace runs its own source, Silver and Gold schedules and publishes to a configured destination. Your source systems, destination database and BI subscriptions remain separate services; LeanTrace operates the processing and provenance layer between them.",
       "source": "faq.html#faq-what-does-leantrace-not-replace",
       "tags": [
-        "replace",
-        "remplace",
-        "remplacement",
-        "orchestrator",
-        "orchestrateur",
-        "dag",
-        "warehouse",
-        "entrepot",
-        "bi",
-        "reverse",
-        "etl",
-        "glossary",
-        "glossaire",
-        "catalog",
-        "catalogue",
+        "cover",
+        "covers",
+        "coverage",
         "scope",
-        "perimetre"
+        "perimetre",
+        "couvre",
+        "couverture",
+        "fonctionnalites",
+        "responsabilites",
+        "workflow",
+        "processing",
+        "traitement"
       ]
     },
     {

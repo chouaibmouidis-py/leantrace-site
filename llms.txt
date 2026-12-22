@@ -20,11 +20,10 @@ Use this file as a summary and follow the linked pages for details. Do not prese
 - Records source-to-output traceability and Gold publication fingerprints. The access and security journal records sign-ins, lockouts, unlocks, address changes and refused addresses.
 - Gold publication, destination transfers, BI reads and email delivery have separate responsibilities.
 
-## What LeanTrace is not
+## Service scope and delivery
 
-- Not a general-purpose DAG orchestrator for arbitrary external tasks; it runs its own source, Silver and Gold schedules.
-- Not a data warehouse, BI tool, reverse-ETL tool, business glossary or collaborative data catalog.
-- Does not replace the customer's source systems, destination database or BI subscriptions.
+LeanTrace runs its own source, Silver and Gold schedules and publishes to a configured destination. Your source systems, destination database and BI subscriptions remain separate services; LeanTrace operates the processing and provenance layer between them.
+
 - Not an open-source or self-hosted product; only the public sandbox repository is published for local exercises.
 - The framework source code remains private; self-hosting is not offered. The public GitHub sandbox is a standalone example, not the hosted product or its source code.
 
