@@ -50,7 +50,13 @@
         "totp",
         "compte",
         "authenticator",
-        "authentificateur"
+        "authentificateur",
+        "امان",
+        "أمان",
+        "دخول",
+        "كلمة",
+        "مرور",
+        "مصادقة"
       ]
     },
     {
@@ -85,7 +91,11 @@
         "acces",
         "access",
         "entreprise",
-        "autorise"
+        "autorise",
+        "امان",
+        "أمان",
+        "حماية",
+        "وصول"
       ]
     },
     {
@@ -101,7 +111,11 @@
         "journalisation",
         "immuable",
         "historique",
-        "securite"
+        "securite",
+        "امان",
+        "أمان",
+        "تدقيق",
+        "سجل"
       ]
     },
     {
@@ -117,7 +131,12 @@
         "stockees",
         "donnees",
         "localisation",
-        "hebergement"
+        "hebergement",
+        "تخزن",
+        "تخزين",
+        "مكان",
+        "استضافة",
+        "بيانات"
       ]
     },
     {
@@ -154,7 +173,11 @@
         "automatise",
         "actualisation",
         "publication",
-        "gold"
+        "gold",
+        "تلقائي",
+        "تلقائيا",
+        "جدولة",
+        "نشر"
       ]
     },
     {
@@ -237,7 +260,14 @@
         "reutilisables",
         "reusable",
         "ga4",
-        "analytics"
+        "analytics",
+        "ربط",
+        "اربط",
+        "أربط",
+        "توصيل",
+        "اتصال",
+        "مصدر",
+        "مصادر"
       ]
     },
     {
@@ -331,7 +361,7 @@
     },
     {
       "id": "faq-can-we-build-facts-and-dimensions-without-writing-the-publication-sql",
-      "question": "هل يمكننا بناء الحقائق والأبعاد دون كتابة منشور SQL؟",
+      "question": "هل يمكننا بناء الحقائق والأبعاد دون كتابة SQL النشر؟",
       "answer": "نعم. يحدد المسؤولون المصادر والأعمدة Silver، ويحددون طبيعة كل حقيقة، ويختارون مفاتيح الأبعاد، ويربطون العلاقات في محرر النموذج Gold. يقوم LeanTrace بإنشاء التعريف للفحص. قم بمعاينة الصفوف الفعلية، ثم احفظ النموذج بجدولته التلقائية. اتبع الخطوات الموضحة ←",
       "source": "ar/faq.html#faq-can-we-build-facts-and-dimensions-without-writing-the-publication-sql",
       "tags": [
@@ -368,7 +398,7 @@
     },
     {
       "id": "faq-how-are-model-relationships-checked",
-      "question": "كيف يتم التحقق من العلاقات النموذجية؟",
+      "question": "كيف يتم التحقق من علاقات النموذج؟",
       "answer": "يتم التحقق من مفاتيح البعد للتأكد من تفردها، ويجب أن تتطابق المفاتيح الخارجية ذات الحقيقة غير الخالية مع مفتاح البعد. يحتوي نموذج Enterprise المسجل على 23 علاقة عبر 4 حقائق و9 أبعاد؛ لم تعثر عمليات التحقق من الوجهة على أي مفاتيح أبعاد مكررة أو مراجع يتيمة.",
       "source": "ar/faq.html#faq-how-are-model-relationships-checked",
       "tags": [
@@ -434,7 +464,10 @@
         "fichier",
         "file",
         "identifier",
-        "identifie"
+        "identifie",
+        "بصمة",
+        "بصمات",
+        "تشفير"
       ]
     },
     {
@@ -534,7 +567,14 @@
         "enterprise",
         "cost",
         "much",
-        "combien"
+        "combien",
+        "سعر",
+        "اسعار",
+        "أسعار",
+        "تكلفة",
+        "ثمن",
+        "خطة",
+        "خطط"
       ]
     },
     {
@@ -933,7 +973,14 @@
         "format",
         "supported",
         "pris",
-        "charge"
+        "charge",
+        "ربط",
+        "اربط",
+        "أربط",
+        "توصيل",
+        "مصدر",
+        "مصادر",
+        "وجهة"
       ]
     },
     {
@@ -994,7 +1041,7 @@
     },
     {
       "id": "faq-what-remains-our-responsibility",
-      "question": "ماذا تبقى من مسؤوليتنا؟",
+      "question": "ما الذي يبقى من مسؤوليتنا؟",
       "answer": "تدير مؤسستك الوصول إلى أنظمة المصدر الخاصة بها، وتحدد قواعد التحقق من صحة الأعمال ومجموعات البيانات التي تريد نشرها، وتدير أدوات BI النهائية. تقوم LeanTrace بتشغيل وصيانة منصة المعالجة المستضافة. تسجل اتفاقية الخدمة مسؤوليات النشر.",
       "source": "ar/faq.html#faq-what-remains-our-responsibility",
       "tags": [
@@ -1022,7 +1069,13 @@
         "sandbox",
         "demo",
         "demonstrations",
-        "decouvrir"
+        "decouvrir",
+        "تجربة",
+        "تجريبي",
+        "تجريبية",
+        "تقييم",
+        "مجاني",
+        "عرض"
       ]
     },
     {

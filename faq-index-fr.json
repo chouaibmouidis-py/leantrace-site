@@ -18,7 +18,7 @@
     },
     {
       "id": "faq-who-manages-the-infrastructure",
-      "question": "Qui gère les infrastructures ?",
+      "question": "Qui gère l'infrastructure ?",
       "answer": "LeanTrace héberge et exploite la plateforme et ses ressources de traitement. Les clients connectent les sources prises en charge et configurent leurs règles. La maintenance et les mises à jour de la plateforme sont incluses dans l'abonnement.",
       "source": "fr/faq.html#faq-who-manages-the-infrastructure",
       "tags": [
@@ -50,7 +50,8 @@
         "totp",
         "compte",
         "authenticator",
-        "authentificateur"
+        "authentificateur",
+        "sécurité"
       ]
     },
     {
@@ -85,7 +86,8 @@
         "acces",
         "access",
         "entreprise",
-        "autorise"
+        "autorise",
+        "sécurité"
       ]
     },
     {
@@ -352,7 +354,7 @@
     },
     {
       "id": "faq-does-every-fact-need-to-be-aggregated",
-      "question": "Est-ce que chaque fait doit être regroupé ?",
+      "question": "Chaque fait doit-il être agrégé ?",
       "answer": "Non. Sans mesures calculées, les lignes Silver acceptées sélectionnées conservent leurs détails. Lorsque des mesures sont ajoutées, les colonnes de faits sélectionnées définissent le regroupement. Les lignes de commande, les pièces de livraison, les mouvements de stock et l'inventaire quotidien peuvent conserver des granularités distinctes.",
       "source": "fr/faq.html#faq-does-every-fact-need-to-be-aggregated",
       "tags": [
@@ -765,7 +767,7 @@
     },
     {
       "id": "faq-can-i-download-data-for-analysis-or-model-training",
-      "question": "Puis-je télécharger des données à des fins d’analyse ou de formation de modèles ?",
+      "question": "Puis-je télécharger des données à des fins d’analyse ou d’entraînement de modèles ?",
       "answer": "Oui, lorsque l'administrateur a accordé l'accès Raw ou Silver correspondant. Choisissez l'ensemble de données et l'exécution publiée, prévisualisez-les, puis sélectionnez Télécharger le fichier de données. Raw fournit l'entrée originale préservée ; les téléchargements Silver contiennent des enregistrements acceptés. Les téléchargements excluent les informations d'identification de connexion et les fichiers de configuration. L'administrateur décide quel état de données chaque personne peut utiliser. Suivez les étapes de téléchargement →",
       "source": "fr/faq.html#faq-can-i-download-data-for-analysis-or-model-training",
       "tags": [
@@ -994,7 +996,7 @@
     },
     {
       "id": "faq-what-remains-our-responsibility",
-      "question": "Quelle reste notre responsabilité ?",
+      "question": "Qu'est-ce qui reste sous notre responsabilité ?",
       "answer": "Votre organisation gère l'accès à ses systèmes sources, définit ses règles de validation métier et les ensembles de données qu'elle souhaite publier, et gère les outils BI en aval. LeanTrace exploite et maintient la plateforme de traitement hébergée. Le contrat de service enregistre les responsabilités liées au déploiement.",
       "source": "fr/faq.html#faq-what-remains-our-responsibility",
       "tags": [
@@ -1022,7 +1024,8 @@
         "sandbox",
         "demo",
         "demonstrations",
-        "decouvrir"
+        "decouvrir",
+        "gratuit"
       ]
     },
     {
