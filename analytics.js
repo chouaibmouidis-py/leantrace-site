@@ -25,7 +25,7 @@
     body: 'May we use Google Analytics to measure page visits and successful contact requests? Optional analytics stays off until you accept.',
     learn: 'Learn more', accept: 'Accept', refuse: 'Refuse', settings: 'Analytics preferences'
   };
-  const policyHref = language === 'en' ? 'policies.html#analytics' : language + '/policies.html#analytics';
+  const policyHref = language === 'en' ? '/policies.html#analytics' : '/' + language + '/policies.html#analytics';
   let accepted = false;
   let loaded = false;
   let previousFocus;

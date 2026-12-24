@@ -34,6 +34,6 @@ test('remembered choices and local previews respect consent',()=>{
 });
 test('every public page includes local consent assets, and contact success follows HTTP acceptance',()=>{
  const root=require('node:path').join(__dirname,'..');
- for(const f of fs.readdirSync(root).filter(f=>f.endsWith('.html'))){const text=fs.readFileSync(root+'/'+f,'utf8');if(text.includes('<footer>')){assert.ok(text.includes('analytics.js?v=1'),f);assert.ok(text.includes('analytics.css?v=1'),f)}}
+ for(const f of fs.readdirSync(root).filter(f=>f.endsWith('.html'))){const text=fs.readFileSync(root+'/'+f,'utf8');if(text.includes('<footer>')){assert.ok(text.includes('analytics.js?v=2'),f);assert.ok(text.includes('analytics.css?v=1'),f)}}
  const contact=fs.readFileSync(root+'/contact.js','utf8');assert.ok(contact.indexOf('if (!response.ok) throw')<contact.indexOf("dispatchEvent(new Event('leantrace:contact-success'))"));
 });
