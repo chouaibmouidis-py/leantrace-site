@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Réponses sur la plateforme hébergée de LeanTrace, le traitement automatique, la provenance des fichiers, les quotas de forfait et de support et la capacité d&#x27;Enterprise.">
+  <title>FAQ — LeanTrace</title>
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../menu.js?v=4" defer></script>
+  <link rel="canonical" href="https://leantrace.org/fr/faq.html">
+  <!-- FAQ_JSONLD_START -->
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que fait LeanTrace ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il reçoit les données sources, conserve les entrées Raw, applique les contrôles de qualité configurés dans Silver et publie des ensembles de données Gold pour SQL et BI. Les administrateurs peuvent créer des faits et des dimensions, planifier des publications et inspecter les empreintes numériques des publications."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui gère les infrastructures ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace héberge et exploite la plateforme et ses ressources de traitement. Les clients connectent les sources prises en charge et configurent leurs règles. La maintenance et les mises à jour de la plateforme sont incluses dans l'abonnement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment les gens se connectent-ils ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il n'y a pas de compte ou de mot de passe par défaut. L'opérateur LeanTrace invite le premier administrateur par email. Le lien d'invitation fonctionne une fois, pendant 72 heures. Les mots de passe doivent comporter au moins 12 caractères et les mots de passe courants sont refusés. Chaque connexion demande également un code à une application d'authentification (TOTP). Dix codes de récupération à usage unique sont affichés une fois, en cas de perte du téléphone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il après des codes erronés ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trois mauvais codes verrouillent le compte. Un autre administrateur le déverrouille depuis la page Comptes. Si aucun administrateur n'est disponible, le support LeanTrace peut le déverrouiller."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui peut accéder à mon espace de travail ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chaque client obtient sa propre adresse, par exemple yourcompany.leantrace.org. Un proxy devant l'application ne laisse entrer que les adresses déclarées par votre entreprise : adresses uniques ou plages. Toute autre personne reçoit le message « Accès refusé ». avant d'accéder à l'application. Seul le support LeanTrace peut modifier cette liste. Votre réseau et vos appareils restent sous votre responsabilité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe-t-il une piste d'audit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les connexions, les verrouillages, les déverrouillages, les changements d'adresse et les adresses refusées sont consignés dans un journal. Il enregistre qui, quoi et quand. Les entrées ne peuvent pas être modifiées ou supprimées de l'application."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où sont stockées mes données ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace héberge et exploite la plateforme de traitement. Les instantanés Gold publiés peuvent également être synchronisés avec votre base de données de destination configurée, hébergés localement ou dans le cloud. Vos outils BI lisent cette destination de manière indépendante. Les modalités d'hébergement et de rétention sont consignées dans le contrat de service."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un client peut-il gérer ses propres règles ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. L'espace de travail d'administrateur actuel prend en charge les aperçus de conversion de format, les règles métier au niveau des colonnes et les conditions de validation SQL. Les administrateurs enregistrent et activent les versions de contrat, inspectent les motifs de rejet et configurent les requêtes et les planifications de publication Gold. Les consommateurs disposent d’un espace de travail Gold SQL distinct."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les mises à jour Gold peuvent-elles s'exécuter automatiquement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les administrateurs peuvent enregistrer une requête et une fréquence de publication Gold, puis activer la planification. Pendant que l'application est en cours d'exécution, le planificateur vérifie les entrées Silver terminées et publie lorsque l'entrée ou la requête change. L'espace de travail expose la planification de publication et son statut d'exécution."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il lorsque la validation des enregistrements échoue ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avec un contrat métier actif, les enregistrements qui ne respectent pas ses règles sont mis en quarantaine avec les motifs de rejet tandis que les enregistrements acceptés continuent. Les échecs de conversion de format conservent également leurs enregistrements et raisons d'origine. Les clés primaires manquantes sans contrat actif nécessitent une nouvelle tentative explicite ; la première occurrence acceptée d'une clé primaire est conservée et les copies ultérieures sont mises en quarantaine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment fonctionnent les notifications et les e-mails ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les administrateurs peuvent configurer un expéditeur et séparer les destinataires administrateur et consommateur. SMTP doit être connecté avant d'envoyer un email de test. Les notifications d'application restent disponibles indépendamment de l'envoi des e-mails."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je connecter mon outil BI ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'espace de travail synchronise les instantanés Gold vérifiés avec une destination configurée. Les utilisateurs BI se connectent avec un accès en lecture séparé. La présentation métier montre un modèle des ventes et de la logistique dans Tableau, avec des résultats commerciaux vérifiés et le SHA-256 complet d'une publication Gold. La vidéo de données publiques distincte montre le flux de travail antérieur de la NOAA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je connecter mes propres sources sans accès au serveur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Dans Sources → Connexions, enregistrez les informations d'identification de votre méthode de connexion prise en charge, puis choisissez cette connexion enregistrée dans Sources → Nouvelle source. Configurez l'emplacement, la demande, la pagination et le chemin des enregistrements de votre source, lisez un échantillon et examinez ses colonnes avant de le créer. Les informations d'identification sont cryptées et les valeurs stockées ne sont pas affichées. Le navigateur OAuth ouvre la fenêtre d'autorisation du fournisseur après avoir enregistré la connexion."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je modifier les types de colonnes Silver depuis l’interface ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Ouvrez Silver → Types de colonnes, sélectionnez l'ensemble de données, choisissez les types de sortie requis et sélectionnez Enregistrer les types de colonnes. Configurez la normalisation dans l'onglet séparé Silver → Conversions si nécessaire. L'enregistrement des conversions définit également leurs types de sortie correspondants. Exécutez à nouveau Silver ou utilisez le programme enregistré, puis examinez la nouvelle exécution. Les analyses Raw et historiques restent inchangées. Suivez les étapes de type de colonne →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je corriger un chemin d’enregistrement JSON sans recréer la source ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Dans Sources → Sources configurées, sélectionnez la source et choisissez Charger les paramètres de lecture. Définissez le chemin des enregistrements sur la structure de réponse réelle, en utilisant .item pour un élément du tableau, puis sélectionnez Enregistrer les paramètres de lecture. Dans Silver → Run Silver, traitez l'instantané Raw existant et inspectez le nouveau résultat. La source, les informations d'identification et les exécutions historiques sont préservées. Suivez les étapes de lecture JSON →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La démo nécessite-t-elle un accès au code source ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous pouvez regarder la procédure pas à pas intégrée sans accéder au code source. Le bac à sable GitHub séparé est un exemple que vous pouvez exécuter vous-même."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qui a été vérifié ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un essai d'ingestion cloud de 66 heures a vérifié la collecte à partir de trois API publiques ainsi qu'un flux de messages simulé. Le rapport du 14 décembre documente une validation distincte de bout en bout d'environ 36 heures couvrant 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et aucune erreur d'intégrité. L'application s'est rétablie automatiquement après deux arrêts de mémoire. Lisez le document d'ingénierie pour en savoir plus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment la mémoire de coordonnées LeanTrace est-elle utilisée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le profil de capacité sélectionné coordonne l’ingestion, le calcul et les transferts de destination. Les analyses de Gold lisent de petits lots sans lecture préalable. Les transferts réservent une allocation dérivée du profil, attendent la capacité et la libèrent après un succès ou un échec. La publication Gold et l'accès BI restent séparés. Lisez la mise à jour technique pour les mécanismes et la vérification."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvons-nous créer des faits et des dimensions sans écrire le SQL de publication ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les administrateurs sélectionnent les sources et les colonnes Silver, définissent la granularité de chaque fait, choisissent les clés de dimension et connectent les relations dans l'éditeur de modèles Gold. LeanTrace génère la définition pour l'inspection. Prévisualisez les lignes réelles, puis enregistrez le modèle avec sa planification automatique. Suivez les étapes illustrées →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Est-ce que chaque fait doit être regroupé ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Sans mesures calculées, les lignes Silver acceptées sélectionnées conservent leurs détails. Lorsque des mesures sont ajoutées, les colonnes de faits sélectionnées définissent le regroupement. Les lignes de commande, les pièces de livraison, les mouvements de stock et l'inventaire quotidien peuvent conserver des granularités distincts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment les relations de modèle sont-elles vérifiées ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'unicité des clés de dimension est vérifiée et les clés étrangères de fait non nulles doivent correspondre à une clé de dimension. Le modèle métier enregistré comporte 23 relations sur 4 faits et 9 dimensions ; ses vérifications de destination n'ont trouvé aucune clé de dimension en double ni aucune référence orpheline."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La publication est-elle automatique pour l’ensemble d’un modèle métier ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Enregistrez le modèle, son intervalle en secondes et le paramètre de publication automatique activé. Le modèle enregistré utilise 60 secondes. Les planifications de publication SQL individuelles utilisent des minutes. Les rapports BI ne déclenchent ni ne bloquent la publication Gold interne."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvons-nous inspecter une empreinte cryptographique à partir de notre outil BI ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les métadonnées de la publication de destination exposent la table, l'identifiant d'exécution Gold, le nombre de lignes et les données SHA-256. La vidéo montre une vue Tableau reliant 24 822 lignes de commande observées à leur publication et à leur empreinte numérique complète. Voir les requêtes et les captures d'écran réelles →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce que le Gold SHA-256 identifie exactement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il identifie les octets du fichier de données Gold publié. L’empreinte numérique de la procédure pas à pas a été recalculée à partir de ce fichier et correspondait au manifeste Gold et à l’enregistrement de publication de destination. Les décomptes BI ont également été comparés indépendamment aux requêtes de destination."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment tracer un résultat BI filtré ou calculé ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Conservez la requête et les filtres du rapport, identifiez les tables Gold utilisées et inspectez l'identifiant d'exécution et l'empreinte numérique pour chaque publication pertinente. Pour une vente liée à son client et à son produit, le guide montre chaque table Gold contributive avec sa propre empreinte de fichier. Les enregistrements du même fichier partagent cette empreinte numérique. Cela connecte le calcul à ses entrées publiées. Continuer à travers le traitement des preuves →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La nouvelle vidéo remplace-t-elle les résultats d'endurance ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La vidéo à usage interne démontre le principe selon lequel nous utilisons la solution avant de la proposer aux clients. La présentation d'entreprise distincte montre la modélisation métier, la publication planifiée, les résultats BI et la provenance des fichiers Gold. L'essai d'ingestion de 66 heures et la validation du flux de travail de données publiques d'environ 36 heures restent des essais mesurés distincts. Choisissez une visite guidée enregistrée →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui peut utiliser LeanTrace ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace s'adresse aux organisations de toutes tailles, y compris les grandes entreprises. Chaque déploiement est défini par ses sources, sa capacité de traitement, ses exigences d'accès et ses engagements de service contractuels. LeanTrace fournit le service de traitement et d'exploitation convenu. Les clients définissent leur accès aux sources, leurs règles métier et les résultats attendus. Lire l'étendue du service →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quel forfait choisir ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choisissez le forfait dont les quotas de comptes, les sources connectées, les tables Gold, le quota mensuel de données et les engagements de service correspondent à votre déploiement. Starter comprend 2 administrateurs et 10 consommateurs ; Team 3 et 20 ; Growth 5 et 50. Enterprise offre une capacité et des engagements contractuels sur mesure. La sélection du plan suit la portée du service convenu."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels sont les tarifs d'abonnement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le Starter coûte 2 000 $/mois (24 000 $/an), Team 4 500 $/mois (54 000 $/an) et Growth 7 000 $/mois (84 000 $/an). Enterprise commence à 30 000 $/mois (360 000 $/an) avec un devis sur mesure. Les abonnements sont facturés annuellement en un seul versement. L'abonnement annuel est fixe pour la durée initiale ; il pourra être révisé lors du renouvellement dans les conditions précisées dans le contrat de prestation. Les prix sont en USD hors taxes. Comparez tous les forfaits et services inclus."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "LeanTrace a-t-il un programme de parrainage ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le programme de parrainage est ouvert à tous. Lorsqu'une entreprise que vous présentez devient client, vous percevez une commission sur son premier abonnement annuel : 10% pour Starter, 10% pour Team, 7% pour Growth et 5% hors taxes, versée une fois le premier abonnement annuel intégralement reçu. Voir le programme de parrainage et les conditions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qui est inclus dans l'abonnement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace héberge et exploite la plateforme. Chaque plan comprend la maintenance et les mises à jour de la plateforme, la préservation Raw avec les empreintes numériques SHA-256, les contrôles de qualité Silver configurés, les enregistrements rejetés conservés avec les raisons, la publication Gold planifiée, les faits et les dimensions, et la traçabilité de la source à la sortie avec les empreintes numériques de publication. L'intégration, les comptes et l'assistance sont inclus selon votre forfait."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Devons-nous héberger LeanTrace ou obtenir son code source ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. LeanTrace héberge et exploite la plateforme de traitement et ses ressources. Votre équipe connecte les sources prises en charge et configure ses flux de travail. Le code source du framework reste privé. Le bac à sable gratuit GitHub est un exemple local distinct."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle est la différence entre un administrateur et un consommateur ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les administrateurs configurent les sources, les règles, les requêtes de publication et les planifications, et gèrent les comptes d'espace de travail dans le cadre de leurs autorisations. Les consommateurs utilisent l'espace de travail Gold SQL et les ensembles de données auxquels ils sont autorisés à accéder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "La traçabilité et les contrôles qualité sont-ils réservés à Enterprise ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Les empreintes numériques d’intégrité Raw, les contrôles Silver configurés, la quarantaine de rejet et la publication Gold font partie de chaque plan. Les forfaits diffèrent par les comptes inclus, les limites techniques, l'accompagnement et le support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles sont les limites techniques ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Starter comprend jusqu'à 5 sources connectées, 10 tables Gold publiées et 100 Go de données entrantes par mois. Team comprend 10 sources, 20 tables Gold et 250 Go/mois. Growth comprend 15 sources, 30 tables Gold et 500 Go/mois. Les quotas d'Enterprise sont précisés dans l'accord."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sommes-nous facturés pour chaque source ou chaque gigaoctet supplémentaire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'abonnement est un forfait fixe avec forfaits techniques inclus. Il n’y a pas de frais distincts par source ni de facture automatique de dépassement d’utilisation. Une prolongation ou un changement de forfait est convenu avant son application."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Y a-t-il une forte hausse des prix après 500 Go ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Les forfaits publiés couvrent leurs quotas mensuels de données indiqués : 100 Go pour Starter, 250 Go pour Team et 500 Go pour Growth. Enterprise commence à 30 000 $ par mois, hors taxes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il si nos besoins dépassent le plan ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contactez LeanTrace pour passer au plan couvrant la capacité requise. Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Le contrat de service enregistre les limites applicables et la manière dont elles sont atteintes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les consommateurs peuvent-ils accéder à Raw et Silver ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. L’administrateur décide qui peut accéder à Raw, Silver et Gold, individuellement ou en combinaison, selon les besoins de l’organisation. L'accès n'est pas attribué automatiquement par titre de poste. Raw préserve les entrées originales, Silver contient les enregistrements préparés acceptés et Gold fournit les ensembles de données métier publiées. Choisissez les autorisations de couche →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps l’accès aux données peut-il durer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour chaque couche, l'administrateur choisit Pas d'accès, 24 heures, 48 heures, 72 heures ou Sans expiration. L'accès temporaire accordé dans une invitation démarre lorsque la personne l'accepte et crée son compte. La durée de vie de 72 heures du lien d’invitation est distincte de l’accès aux couches. Lire les étapes d'accès →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un administrateur peut-il modifier ou révoquer l'accès aux données ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Dans Administration → Comptes, choisissez le consommateur et sélectionnez Charger l'accès actuel. Modifiez les couches ou les durées, puis enregistrez l'accès. Aucun accès ne révoque une couche. Les durées inchangées conservent leur expiration actuelle ; la durée du redémarrage accorde 24, 48 ou 72 heures supplémentaires. Les révocations et expirations s'appliquent aux sessions existantes. Gérer les accès existants →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je télécharger des données à des fins d’analyse ou de formation de modèles ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui, lorsque l'administrateur a accordé l'accès Raw ou Silver correspondant. Choisissez l'ensemble de données et l'exécution publiée, prévisualisez-les, puis sélectionnez Télécharger le fichier de données. Raw fournit l'entrée originale préservée ; les téléchargements Silver contiennent des enregistrements acceptés. Les téléchargements excluent les informations d'identification de connexion et les fichiers de configuration. L'administrateur décide quel état de données chaque personne peut utiliser. Suivez les étapes de téléchargement →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvons-nous ajouter des comptes ou modifier des forfaits ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Discutez des comptes d'administrateur ou de consommateur supplémentaires, des connexions sources ou de la capacité de traitement dont vous avez besoin avec LeanTrace. Le prix et la date d'entrée en vigueur du périmètre révisé sont convenus avant le changement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le volume entrant détermine-t-il à lui seul les performances ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La fréquence de traitement, les flux de travail concurrents, les formats de données et les requêtes de transformation affectent également les ressources requises. LeanTrace définit avec vous l'enveloppe de traitement et de stockage avant l'activation, y compris les besoins de rétention."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que comprend l’intégration ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Documentation et configuration guidée de l'accès à l'espace de travail, des connexions aux sources prises en charge, des règles métier et du premier workflow de publication. Starter comprend 30 minutes de configuration guidée ; Team 1 heure ; Growth 2 heures. Il s'agit de sessions initiales, une fois lors de l'installation. Enterprise comprend une portée technique et un plan de déploiement sur mesure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de sessions d’exploitation sont incluses chaque mois ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Starter inclut un support opérationnel sans session mensuelle planifiée. Team comprend 1 heure par mois. Growth comprend 2 heures par mois. Enterprise comprend un contact nommé et un revue mensuelle des opérations. Ces sessions sont distinctes de l'intégration initiale."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À quelle vitesse un humain répondra-t-il à une demande d’assistance ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Starter et Team ont un objectif de première réponse de 8 heures ouvrables ; Growth 4 heures ouvrables. Les délais de réponse et la couverture d'Enterprise sont spécifiés dans le contrat. Les heures d'ouverture sont du lundi au vendredi, de 9h00 à 18h00 dans le fuseau horaire contractuel, à l'exclusion des jours fériés convenus. Il s’agit de premiers objectifs de réponse humaine, et non de délais de résolution garantis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qui change avec Enterprise ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enterprise comprend une définition technique, un plan de déploiement sur mesure, une capacité de traitement réservée, un contact nommé et un revue mensuelle des opérations. L'accord précise les quotas de comptes et de données, la fréquence et la concurrence de traitement, la conservation, les sauvegardes, la restauration, la couverture de support et les engagements de disponibilité et de récupération."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les abonnements BI et les coûts de la base de données de destination sont-ils inclus ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les abonnements répertoriés couvrent le service LeanTrace. Vos outils BI et vos bases de données de destination externes sont des services distincts. La proposition identifie les modalités d'hébergement et de destination ainsi que tous les coûts extérieurs à l'abonnement LeanTrace."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles sources et destinations pouvons-nous connecter ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace connecte les API CRM, les fichiers, les flux, les bases de données, le stockage d'objets et les flux de messages. Pour l'authentification CRM, la pagination et le traitement planifié, suivez le guide de connexion CRM. Les ensembles de données Gold publiés sont synchronisés avec la destination configurée lors du cadrage : la destination cloud ou le serveur Linux local est configuré pour votre flux de travail. Nous confirmons le connecteur, l'authentification et le format des données de votre source lors du cadrage. Consultez la présentation de la solution et la démonstration du flux de travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Notre outil BI contrôle-t-il la fin du traitement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. La publication Gold et le transfert de destination sont distincts de l'accès BI. Votre outil BI lit la destination publiée de manière indépendante ; un utilisateur n'a pas besoin d'ouvrir un tableau de bord pour que le flux de travail interne s'exécute."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu’enregistre la piste d’audit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le journal d'accès et de sécurité enregistre les connexions, les verrouillages, les déverrouillages, les changements d'adresse et les adresses refusées, avec qui, quoi et quand. Les entrées ne peuvent pas être modifiées ou supprimées via l'application. Les empreintes numériques d'intégrité des données et la provenance du flux de travail fournissent des preuves distinctes sur les fichiers reçus et les résultats publiés."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Où sont décrites les modalités d'hébergement, de conservation et de sauvegarde ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le contrat de service client enregistre l'emplacement d'hébergement, les autorisations d'accès, les périodes de conservation, les modalités de sauvegarde, les procédures de restauration et de suppression avant l'activation. L'accord définit les données conservées et la portée de la sauvegarde. Voir traitement des données ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle reste notre responsabilité ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Votre organisation gère l'accès à ses systèmes sources, définit ses règles de validation métier et les ensembles de données qu'elle souhaite publier, et gère les outils BI en aval. LeanTrace exploite et maintient la plateforme de traitement hébergée. Le contrat de service enregistre les responsabilités liées au déploiement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvons-nous évaluer LeanTrace avant de souscrire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vous pouvez regarder les démonstrations de produits, consulter les rapports d'ingénierie et exécuter le bac à sable GitHub autonome et gratuit. Contactez LeanTrace pour discuter d'une évaluation utilisant un flux de travail défini ; son étendue et ses conditions commerciales sont convenues séparément."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment s'abonner et comment se déroule la facturation ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contactez LeanTrace avec vos sources, les flux de travail prévus, les besoins du compte et la planification de publication. La proposition indique le plan sélectionné, la portée du service, les taxes applicables, la planification de paiement, l'activation et tout travail distinct. La durée de l'abonnement, les modalités de renouvellement et de résiliation sont précisées dans le contrat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment le retour et la suppression des données sont-ils gérés à la fin du service ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le contrat de service précise la restitution des données, l'étendue et le format de l'exportation, la période de récupération et la procédure de suppression, y compris le traitement des sauvegardes. Ces dispositions sont convenues avant l'activation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pouvons-nous plutôt construire cela en interne ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une mise en œuvre interne nécessite une conception, une intégration, des contrôles de qualité et de provenance, des contrôles d'accès, des tests, un déploiement et un fonctionnement continu. Les frais de logiciel et d'hébergement ne couvrent qu'une partie de ce travail. Notre exemple de construction et d'achat sépare le travail initial, la maintenance récurrente et les coûts externes avec des hypothèses explicites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles preuves notre équipe technique peut-elle examiner ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le document d'ingénierie documente l'essai d'ingestion de 66 heures et la validation de flux de travail distincte d'environ 36 heures sur 15 sources configurées et 22 tables Gold. Ce dernier a vérifié 41 533 fichiers avec zéro erreur d’intégrité et enregistre la récupération après les deux arrêts de mémoire. Lisez le champ d'application et les résultats de la validation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment connecter notre CRM ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enregistrez d’abord l’accès requis dans Sources → Connexions. Ensuite, ouvrez Sources → Nouvelle source, sélectionnez CRM, saisissez l'URL de la requête HTTPS et choisissez cette connexion enregistrée. Configurez le chemin de la requête, de la pagination et des enregistrements JSON pour l'API, récupérez un échantillon et examinez ses colonnes et sa clé d'enregistrement avant de créer la source. Dans Sources → Exécutions planifiées, activez l’extraction et le traitement Silver. Configurez les règles métier dans Silver et enregistrez le modèle Gold avec sa planification de publication. Suivez les étapes de connexion CRM →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'ingestion CRM a-t-elle été testée ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Une validation API Salesforce en direct a traité 500 entreprises, 1 000 contacts et 1 000 opportunités sur 13 pages API. Les planifications des sources ont effectué la réception Raw et le traitement Silver ; la planification Gold a publié trois tables métier. Les deux relations avec la dimension entreprise n’avaient aucun enregistrement orphelin. Une requête Gold SQL a renvoyé les 1 000 opportunités. Lire le résumé de la validation CRM →"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que couvre LeanTrace ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace gère ses propres planifications sources, Silver et Gold et publie vers une destination configurée. Vos systèmes sources, votre base de données de destination et vos abonnements BI restent des services distincts ; LeanTrace gère la couche de traitement et de provenance entre eux."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "LeanTrace peut-il gérer 12 To par mois ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les forfaits publiés incluent 100 Go, 250 Go et 500 Go de données entrantes par mois. Un flux de travail de 12 To par mois dépasse les limites publiées et nécessite une portée Enterprise. Enterprise est requis au-dessus de 500 Go par mois. L'enveloppe de traitement et de stockage, les modalités de conservation et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il si l'opérateur n'est pas disponible ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "LeanTrace héberge et exploite la plateforme. Le contrat de service enregistre la couverture de support, les objectifs de réponse, les sauvegardes, les engagements de restauration et de disponibilité ; Enterprise comprend un contact nommé et un revue mensuelle des opérations. Le code source du framework reste privé et l'auto-hébergement n'est pas proposé. Les instantanés Gold publiés peuvent être synchronisés avec la destination configurée, et les outils BI lisent cette destination indépendamment de la plateforme de traitement."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment citer les résultats mesurés ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Citez deux essais distincts. L'essai d'ingestion de 66 heures a couvert trois API publiques et des livraisons de messages simulées ; le processus RSS est passé de 34,8 Mio au démarrage à 43,8 Mio au cours de la première heure et est resté entre 43,8 et 45,3 Mio jusqu'à 65 h 57 min. La validation distincte de bout en bout d'environ 36 heures a configuré 15 sources publiques, publié 22 tables Gold, vérifié 41 533 fichiers sans erreur d'intégrité et récupéré deux arrêts de mémoire en 12 et 13 secondes. Lisez le document d'ingénierie pour chaque portée."
+      }
+    }
+  ]
+}</script>
+  <!-- FAQ_JSONLD_END -->
+  <link rel="stylesheet" href="../assistant.css">
+  <script type="module" src="../assistant.mjs"></script>
+  <link rel="stylesheet" href="../analytics.css?v=1">
+  <script src="../analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lang-switcher.css">
+  <script src="../lang-switcher.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://leantrace.org/faq.html">
+  <link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/faq.html">
+  <link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/faq.html">
+  <link rel="alternate" hreflang="x-default" href="https://leantrace.org/faq.html">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="../logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <div class="header-end">
+      <div class="lang-switcher" data-page="faq">
+        <button class="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <span>Français</span>
+        </button>
+        <div class="lang-dropdown" role="listbox"></div>
+      </div>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="Fermer le menu" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
+<a href="solution.html">Solution</a>
+<a href="verified-behavior.html">Preuves</a>
+<a href="engineering.html">Dossier technique</a>
+<a href="demo.html">Démo</a>
+<a href="getting-started.html">Démarrer</a>
+<a href="user-guide.html">Guide utilisateur</a>
+<a href="pricing.html">Tarifs</a>
+<a href="faq.html" aria-current="page">FAQ</a>
+<a href="build-or-buy.html">Faire ou acheter</a>
+<a href="partners.html">Partenaires</a>
+<a href="about.html">À propos</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </dialog>
+  <main><section class="page"><p class="eyebrow">Questions, réponses.</p><h1>Comprendre le flux de travail.</h1><p>Réponses directes sur la plateforme, son fonctionnement, ses connexions et les conditions de service.</p></section><section class="evidence" id="product-facts"><h2>La plateforme, en un coup d'œil.</h2><ul><li>LeanTrace héberge, exploite et maintient la plateforme.</li><li>La collecte, le traitement Silver et la publication Gold s'exécutent selon des planifications enregistrés.</li><li>La publication Gold est indépendante des lectures BI, des transferts de destination et de la livraison des e-mails.</li><li>Chaque forfait couvre son quota mensuel de données indiquée ; une utilisation supérieure à 500 Go par mois nécessite Enterprise.</li><li>Le bac à sable public est un exemple autonome. Il ne s'agit pas du produit hébergé ou de son code source privé.</li></ul><div class="actions"><a href="#commercial">Forfaits et services ↓</a><a href="verified-behavior.html">Preuve mesurée →</a></div></section><section class="evidence faq"><details id="faq-what-does-leantrace-do"><summary>Que fait LeanTrace ?</summary><p>Il reçoit les données sources, conserve les entrées Raw, applique les contrôles de qualité configurés dans Silver et publie des ensembles de données Gold pour SQL et BI. Les administrateurs peuvent créer des faits et des dimensions, planifier des publications et inspecter les empreintes numériques des publications.</p></details><details id="faq-who-manages-the-infrastructure"><summary>Qui gère les infrastructures ?</summary><p>LeanTrace héberge et exploite la plateforme et ses ressources de traitement. Les clients connectent les sources prises en charge et configurent leurs règles. La maintenance et les mises à jour de la plateforme sont incluses dans l'abonnement.</p></details><details id="faq-how-do-people-sign-in"><summary>Comment les gens se connectent-ils ?</summary><p>Il n'y a pas de compte ou de mot de passe par défaut. L'opérateur LeanTrace invite le premier administrateur par email. Le lien d'invitation fonctionne une fois, pendant 72 heures. Les mots de passe doivent comporter au moins 12 caractères et les mots de passe courants sont refusés. Chaque connexion demande également un code à une application d'authentification (TOTP). Dix codes de récupération à usage unique sont affichés une fois, en cas de perte du téléphone.</p></details><details id="faq-what-happens-after-wrong-codes"><summary>Que se passe-t-il après des codes erronés ?</summary><p>Trois mauvais codes verrouillent le compte. Un autre administrateur le déverrouille depuis la page Comptes. Si aucun administrateur n'est disponible, le support LeanTrace peut le déverrouiller.</p></details><details id="faq-who-can-reach-my-workspace"><summary>Qui peut accéder à mon espace de travail ?</summary><p>Chaque client obtient sa propre adresse, par exemple yourcompany.leantrace.org. Un proxy devant l'application ne laisse entrer que les adresses déclarées par votre entreprise : adresses uniques ou plages. Toute autre personne reçoit le message « Accès refusé ». avant d'accéder à l'application. Seul le support LeanTrace peut modifier cette liste. Votre réseau et vos appareils restent sous votre responsabilité.</p></details><details id="faq-is-there-an-audit-trail"><summary>Existe-t-il une piste d'audit ?</summary><p>Oui. Les connexions, les verrouillages, les déverrouillages, les changements d'adresse et les adresses refusées sont consignés dans un journal. Il enregistre qui, quoi et quand. Les entrées ne peuvent pas être modifiées ou supprimées de l'application.</p></details><details id="faq-where-is-my-data-stored"><summary>Où sont stockées mes données ?</summary><p>LeanTrace héberge et exploite la plateforme de traitement. Les instantanés Gold publiés peuvent également être synchronisés avec votre base de données de destination configurée, hébergés localement ou dans le cloud. Vos outils BI lisent cette destination de manière indépendante. Les modalités d'hébergement et de rétention sont consignées dans le contrat de service.</p></details><details id="faq-can-a-customer-manage-their-own-rules"><summary>Un client peut-il gérer ses propres règles ?</summary><p>Oui. L'espace de travail d'administrateur actuel prend en charge les aperçus de conversion de format, les règles métier au niveau des colonnes et les conditions de validation SQL. Les administrateurs enregistrent et activent les versions de contrat, inspectent les motifs de rejet et configurent les requêtes et les planifications de publication Gold. Les consommateurs disposent d’un espace de travail Gold SQL distinct.</p></details><details id="faq-can-gold-updates-run-automatically"><summary>Les mises à jour Gold peuvent-elles s'exécuter automatiquement ?</summary><p>Oui. Les administrateurs peuvent enregistrer une requête et une fréquence de publication Gold, puis activer la planification. Pendant que l'application est en cours d'exécution, le planificateur vérifie les entrées Silver terminées et publie lorsque l'entrée ou la requête change. L'espace de travail expose la planification de publication et son statut d'exécution.</p></details><details id="faq-what-happens-when-records-fail-validation"><summary>Que se passe-t-il lorsque la validation des enregistrements échoue ?</summary><p>Avec un contrat métier actif, les enregistrements qui ne respectent pas ses règles sont mis en quarantaine avec les motifs de rejet tandis que les enregistrements acceptés continuent. Les échecs de conversion de format conservent également leurs enregistrements et raisons d'origine. Les clés primaires manquantes sans contrat actif nécessitent une nouvelle tentative explicite ; la première occurrence acceptée d'une clé primaire est conservée et les copies ultérieures sont mises en quarantaine.</p></details><details id="faq-how-do-notifications-and-email-work"><summary>Comment fonctionnent les notifications et les e-mails ?</summary><p>Les administrateurs peuvent configurer un expéditeur et séparer les destinataires administrateur et consommateur. SMTP doit être connecté avant d'envoyer un email de test. Les notifications d'application restent disponibles indépendamment de l'envoi des e-mails.</p></details><details id="faq-can-i-connect-my-bi-tool"><summary>Puis-je connecter mon outil BI ?</summary><p>L'espace de travail synchronise les instantanés Gold vérifiés avec une destination configurée. Les utilisateurs BI se connectent avec un accès en lecture séparé. La présentation métier montre un modèle des ventes et de la logistique dans Tableau, avec des résultats commerciaux vérifiés et le SHA-256 complet d'une publication Gold. La vidéo de données publiques distincte montre le flux de travail antérieur de la NOAA.</p></details><details id="faq-can-i-connect-my-own-sources-without-server-access"><summary>Puis-je connecter mes propres sources sans accès au serveur ?</summary><p>Oui. Dans Sources → Connexions, enregistrez les informations d'identification de votre méthode de connexion prise en charge, puis choisissez cette connexion enregistrée dans Sources → Nouvelle source. Configurez l'emplacement, la demande, la pagination et le chemin des enregistrements de votre source, lisez un échantillon et examinez ses colonnes avant de le créer. Les informations d'identification sont cryptées et les valeurs stockées ne sont pas affichées. Le navigateur OAuth ouvre la fenêtre d'autorisation du fournisseur après avoir enregistré la connexion.</p><p>Vous avez besoin d'un accès accordé par le propriétaire de la source et d'une source accessible depuis votre espace de travail. Vous n'avez pas besoin d'installer de fichiers, d'injecter des variables serveur ou d'exécuter des scripts sur le serveur LeanTrace. Réutilisez la même connexion pour les sources compatibles. Suivez le <a href="user-guide.html#save-a-connection">étapes de connexion dans le guide de l'utilisateur</a>.</p></details>
+<details id="faq-can-i-change-silver-column-types-from-the-interface"><summary>Puis-je modifier les types de colonnes Silver depuis l’interface ?</summary><p>Oui. Ouvrez Silver → Types de colonnes, sélectionnez l'ensemble de données, choisissez les types de sortie requis et sélectionnez Enregistrer les types de colonnes. Configurez la normalisation dans l'onglet séparé Silver → Conversions si nécessaire. L'enregistrement des conversions définit également leurs types de sortie correspondants. Exécutez à nouveau Silver ou utilisez le programme enregistré, puis examinez la nouvelle exécution. Les analyses Raw et historiques restent inchangées. <a href="user-guide.html#set-silver-column-types">Suivez les étapes de type de colonne →</a></p></details>
+<details id="faq-can-i-correct-a-json-records-path-without-recreating-the-source"><summary>Puis-je corriger un chemin d’enregistrement JSON sans recréer la source ?</summary><p>Oui. Dans Sources → Sources configurées, sélectionnez la source et choisissez Charger les paramètres de lecture. Définissez le chemin des enregistrements sur la structure de réponse réelle, en utilisant .item pour un élément du tableau, puis sélectionnez Enregistrer les paramètres de lecture. Dans Silver → Run Silver, traitez l'instantané Raw existant et inspectez le nouveau résultat. La source, les informations d'identification et les exécutions historiques sont préservées. <a href="user-guide.html#edit-source-reading">Suivez les étapes de lecture JSON →</a></p></details>
+<details id="faq-does-the-demo-require-source-code-access"><summary>La démo nécessite-t-elle un accès au code source ?</summary><p>Vous pouvez regarder la procédure pas à pas intégrée sans accéder au code source. Le bac à sable GitHub séparé est un exemple que vous pouvez exécuter vous-même.</p></details><details id="faq-what-has-been-verified"><summary>Qu'est-ce qui a été vérifié ?</summary><p>Un essai d'ingestion cloud de 66 heures a vérifié la collecte à partir de trois API publiques ainsi qu'un flux de messages simulé. Le rapport du 14 décembre documente une validation distincte de bout en bout d'environ 36 heures couvrant 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et aucune erreur d'intégrité. L'application s'est rétablie automatiquement après deux arrêts de mémoire. Lire le <a href="engineering.html">document d'ingénierie pour toute la portée</a>.</p></details><details id="faq-how-does-leantrace-coordinate-memory-use"><summary>Comment la mémoire de coordonnées LeanTrace est-elle utilisée ?</summary><p>Le profil de capacité sélectionné coordonne l’ingestion, le calcul et les transferts de destination. Les analyses de Gold lisent de petits lots sans lecture préalable. Les transferts réservent une allocation dérivée du profil, attendent la capacité et la libèrent après un succès ou un échec. La publication Gold et l'accès BI restent séparés. Lire le <a href="engineering.html#resource-management">mise à jour technique</a> pour les mécanismes et la vérification.</p></details><details id="faq-can-we-build-facts-and-dimensions-without-writing-the-publication-sql"><summary>Pouvons-nous créer des faits et des dimensions sans écrire le SQL de publication ?</summary><p>Oui. Les administrateurs sélectionnent les sources et les colonnes Silver, définissent la granularité de chaque fait, choisissent les clés de dimension et connectent les relations dans l'éditeur de modèles Gold. LeanTrace génère la définition pour l'inspection. Prévisualisez les lignes réelles, puis enregistrez le modèle avec sa planification automatique. <a href="user-guide.html#build-a-business-model">Suivez les étapes illustrées →</a></p></details>
+<details id="faq-does-every-fact-need-to-be-aggregated"><summary>Est-ce que chaque fait doit être regroupé ?</summary><p>Non. Sans mesures calculées, les lignes Silver acceptées sélectionnées conservent leurs détails. Lorsque des mesures sont ajoutées, les colonnes de faits sélectionnées définissent le regroupement. Les lignes de commande, les pièces de livraison, les mouvements de stock et l'inventaire quotidien peuvent conserver des granularités distincts.</p></details>
+<details id="faq-how-are-model-relationships-checked"><summary>Comment les relations de modèle sont-elles vérifiées ?</summary><p>L'unicité des clés de dimension est vérifiée et les clés étrangères de fait non nulles doivent correspondre à une clé de dimension. Le modèle métier enregistré comporte 23 relations sur 4 faits et 9 dimensions ; ses vérifications de destination n'ont trouvé aucune clé de dimension en double ni aucune référence orpheline.</p></details>
+<details id="faq-is-publication-automatic-for-a-whole-business-model"><summary>La publication est-elle automatique pour l’ensemble d’un modèle métier ?</summary><p>Oui. Enregistrez le modèle, son intervalle en secondes et le paramètre de publication automatique activé. Le modèle enregistré utilise 60 secondes. Les planifications de publication SQL individuelles utilisent des minutes. Les rapports BI ne déclenchent ni ne bloquent la publication Gold interne.</p></details>
+<details id="faq-can-we-inspect-a-cryptographic-fingerprint-from-our-bi-tool"><summary>Pouvons-nous inspecter une empreinte cryptographique à partir de notre outil BI ?</summary><p>Oui. Les métadonnées de la publication de destination exposent la table, l'identifiant d'exécution Gold, le nombre de lignes et les données SHA-256. La vidéo montre une vue Tableau reliant 24 822 lignes de commande observées à leur publication et à leur empreinte numérique complète. <a href="user-guide.html#inspect-a-gold-fingerprint-in-bi">Voir les requêtes et les captures d'écran réelles →</a></p></details>
+<details id="faq-what-exactly-does-the-gold-sha-256-identify"><summary>Qu'est-ce que le Gold SHA-256 identifie exactement ?</summary><p>Il identifie les octets du fichier de données Gold publié. L’empreinte numérique de la procédure pas à pas a été recalculée à partir de ce fichier et correspondait au manifeste Gold et à l’enregistrement de publication de destination. Les décomptes BI ont également été comparés indépendamment aux requêtes de destination.</p></details>
+<details id="faq-how-do-we-trace-a-filtered-or-calculated-bi-result"><summary>Comment tracer un résultat BI filtré ou calculé ?</summary><p>Conservez la requête et les filtres du rapport, identifiez les tables Gold utilisées et inspectez l'identifiant d'exécution et l'empreinte numérique pour chaque publication pertinente. Pour une vente liée à son client et à son produit, le guide montre chaque table Gold contributive avec sa propre empreinte de fichier. Les enregistrements du même fichier partagent cette empreinte numérique. Cela connecte le calcul à ses entrées publiées. <a href="user-guide.html#follow-a-result-back-to-its-inputs">Continuer à travers le traitement des preuves →</a></p></details>
+<details id="faq-does-the-new-video-replace-the-endurance-results"><summary>La nouvelle vidéo remplace-t-elle les résultats d'endurance ?</summary><p>Non. La vidéo à usage interne démontre le principe selon lequel nous utilisons la solution avant de la proposer aux clients. La présentation d'entreprise distincte montre la modélisation métier, la publication planifiée, les résultats BI et la provenance des fichiers Gold. L'essai d'ingestion de 66 heures et la validation du flux de travail de données publiques d'environ 36 heures restent des essais mesurés distincts. <a href="demo.html">Choisissez une visite guidée enregistrée →</a></p></details></section><section class="evidence faq" id="commercial"><p class="eyebrow">PLANS ET SERVICES</p><h2>Questions commerciales.</h2><details id="faq-who-can-use-leantrace"><summary>Qui peut utiliser LeanTrace ?</summary><p>LeanTrace s'adresse aux organisations de toutes tailles, y compris les grandes entreprises. Chaque déploiement est défini par ses sources, sa capacité de traitement, ses exigences d'accès et ses engagements de service contractuels. LeanTrace fournit le service de traitement et d'exploitation convenu. Les clients définissent leur accès aux sources, leurs règles métier et les résultats attendus. <a href="policies.html#service-scope">Lire l'étendue du service →</a></p></details>
+<details id="faq-which-plan-should-we-choose"><summary>Quel forfait choisir ?</summary><p>Choisissez le forfait dont les quotas de comptes, les sources connectées, les tables Gold, le quota mensuel de données et les engagements de service correspondent à votre déploiement. Starter comprend 2 administrateurs et 10 consommateurs ; Team 3 et 20 ; Growth 5 et 50. Enterprise offre une capacité et des engagements contractuels sur mesure. La sélection du plan suit la portée du service convenu.</p></details>
+<details id="faq-what-are-the-subscription-prices"><summary>Quels sont les tarifs d'abonnement ?</summary><p>Le Starter coûte 2 000 $/mois (24 000 $/an), Team 4 500 $/mois (54 000 $/an) et Growth 7 000 $/mois (84 000 $/an). Enterprise commence à 30 000 $/mois (360 000 $/an) avec un devis sur mesure. Les abonnements sont facturés annuellement en un seul versement. L'abonnement annuel est fixe pour la durée initiale ; il pourra être révisé lors du renouvellement dans les conditions précisées dans le contrat de prestation. Les prix sont en USD hors taxes. <a href="pricing.html">Comparez tous les forfaits et services inclus</a>.</p></details>
+<details id="faq-does-leantrace-have-a-referral-program"><summary>LeanTrace a-t-il un programme de parrainage ?</summary><p>Oui. Le programme de parrainage est ouvert à tous. Lorsqu'une entreprise que vous présentez devient client, vous percevez une commission sur son premier abonnement annuel : 10% pour Starter, 10% pour Team, 7% pour Growth et 5% hors taxes, versée une fois le premier abonnement annuel intégralement reçu. <a href="partners.html">Voir le programme de parrainage et les conditions</a>.</p></details>
+<details id="faq-what-is-included-in-the-subscription"><summary>Qu'est-ce qui est inclus dans l'abonnement ?</summary><p>LeanTrace héberge et exploite la plateforme. Chaque plan comprend la maintenance et les mises à jour de la plateforme, la préservation Raw avec les empreintes numériques SHA-256, les contrôles de qualité Silver configurés, les enregistrements rejetés conservés avec les raisons, la publication Gold planifiée, les faits et les dimensions, et la traçabilité de la source à la sortie avec les empreintes numériques de publication. L'intégration, les comptes et l'assistance sont inclus selon votre forfait.</p></details>
+<details id="faq-do-we-have-to-host-leantrace-or-obtain-its-source-code"><summary>Devons-nous héberger LeanTrace ou obtenir son code source ?</summary><p>Non. LeanTrace héberge et exploite la plateforme de traitement et ses ressources. Votre équipe connecte les sources prises en charge et configure ses flux de travail. Le code source du framework reste privé. Le bac à sable gratuit GitHub est un exemple local distinct.</p></details>
+<details id="faq-what-is-the-difference-between-an-administrator-and-a-consumer"><summary>Quelle est la différence entre un administrateur et un consommateur ?</summary><p>Les administrateurs configurent les sources, les règles, les requêtes de publication et les planifications, et gèrent les comptes d'espace de travail dans le cadre de leurs autorisations. Les consommateurs utilisent l'espace de travail Gold SQL et les ensembles de données auxquels ils sont autorisés à accéder.</p></details>
+<details id="faq-are-traceability-and-quality-checks-reserved-for-enterprise"><summary>La traçabilité et les contrôles qualité sont-ils réservés à Enterprise ?</summary><p>Non. Les empreintes numériques d’intégrité Raw, les contrôles Silver configurés, la quarantaine de rejet et la publication Gold font partie de chaque plan. Les forfaits diffèrent par les comptes inclus, les limites techniques, l'accompagnement et le support.</p></details>
+<details id="faq-what-are-the-technical-limits"><summary>Quelles sont les limites techniques ?</summary><p>Starter comprend jusqu'à 5 sources connectées, 10 tables Gold publiées et 100 Go de données entrantes par mois. Team comprend 10 sources, 20 tables Gold et 250 Go/mois. Growth comprend 15 sources, 30 tables Gold et 500 Go/mois. Les quotas d'Enterprise sont précisés dans l'accord.</p></details>
+<details id="faq-are-we-charged-for-each-source-or-each-additional-gigabyte"><summary>Sommes-nous facturés pour chaque source ou chaque gigaoctet supplémentaire ?</summary><p>L'abonnement est un forfait fixe avec forfaits techniques inclus. Il n’y a pas de frais distincts par source ni de facture automatique de dépassement d’utilisation. Une prolongation ou un changement de forfait est convenu avant son application.</p></details>
+<details id="faq-is-there-a-sharp-price-jump-after-500-gb"><summary><strong>Y a-t-il une forte hausse des prix après 500 Go ?</strong></summary><p>Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Les forfaits publiés couvrent leurs quotas mensuels de données indiqués : 100 Go pour Starter, 250 Go pour Team et 500 Go pour Growth. Enterprise commence à 30 000 $ par mois, hors taxes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique.</p></details>
+<details id="faq-what-happens-if-our-needs-exceed-the-plan"><summary>Que se passe-t-il si nos besoins dépassent le plan ?</summary><p>Contactez LeanTrace pour passer au plan couvrant la capacité requise. Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Le contrat de service enregistre les limites applicables et la manière dont elles sont atteintes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique.</p></details>
+<details id="faq-can-consumers-access-raw-and-silver"><summary>Les consommateurs peuvent-ils accéder à Raw et Silver ?</summary><p>Oui. L’administrateur décide qui peut accéder à Raw, Silver et Gold, individuellement ou en combinaison, selon les besoins de l’organisation. L'accès n'est pas attribué automatiquement par titre de poste. Raw préserve les entrées originales, Silver contient les enregistrements préparés acceptés et Gold fournit les ensembles de données métier publiées. <a href="user-guide.html#choose-layer-access">Choisissez les autorisations de couche →</a></p></details>
+<details id="faq-how-long-can-data-access-last"><summary>Combien de temps l’accès aux données peut-il durer ?</summary><p>Pour chaque couche, l'administrateur choisit Pas d'accès, 24 heures, 48 heures, 72 heures ou Sans expiration. L'accès temporaire accordé dans une invitation démarre lorsque la personne l'accepte et crée son compte. La durée de vie de 72 heures du lien d’invitation est distincte de l’accès aux couches. <a href="user-guide.html#choose-layer-access">Lire les étapes d'accès →</a></p></details>
+<details id="faq-can-an-administrator-change-or-revoke-data-access"><summary>Un administrateur peut-il modifier ou révoquer l'accès aux données ?</summary><p>Oui. Dans Administration → Comptes, choisissez le consommateur et sélectionnez Charger l'accès actuel. Modifiez les couches ou les durées, puis enregistrez l'accès. Aucun accès ne révoque une couche. Les durées inchangées conservent leur expiration actuelle ; la durée du redémarrage accorde 24, 48 ou 72 heures supplémentaires. Les révocations et expirations s'appliquent aux sessions existantes. <a href="user-guide.html#change-layer-access">Gérer les accès existants →</a></p></details>
+<details id="faq-can-i-download-data-for-analysis-or-model-training"><summary>Puis-je télécharger des données à des fins d’analyse ou de formation de modèles ?</summary><p>Oui, lorsque l'administrateur a accordé l'accès Raw ou Silver correspondant. Choisissez l'ensemble de données et l'exécution publiée, prévisualisez-les, puis sélectionnez Télécharger le fichier de données. Raw fournit l'entrée originale préservée ; les téléchargements Silver contiennent des enregistrements acceptés. Les téléchargements excluent les informations d'identification de connexion et les fichiers de configuration. L'administrateur décide quel état de données chaque personne peut utiliser. <a href="user-guide.html#access-raw-and-silver">Suivez les étapes de téléchargement →</a></p></details>
+<details id="faq-can-we-add-accounts-or-change-plans"><summary>Pouvons-nous ajouter des comptes ou modifier des forfaits ?</summary><p>Oui. Discutez des comptes d'administrateur ou de consommateur supplémentaires, des connexions sources ou de la capacité de traitement dont vous avez besoin avec LeanTrace. Le prix et la date d'entrée en vigueur du périmètre révisé sont convenus avant le changement.</p></details>
+<details id="faq-does-incoming-volume-alone-determine-performance"><summary>Le volume entrant détermine-t-il à lui seul les performances ?</summary><p>Non. La fréquence de traitement, les flux de travail concurrents, les formats de données et les requêtes de transformation affectent également les ressources requises. LeanTrace définit avec vous l'enveloppe de traitement et de stockage avant l'activation, y compris les besoins de rétention.</p></details>
+<details id="faq-what-does-onboarding-include"><summary>Que comprend l’intégration ?</summary><p>Documentation et configuration guidée de l'accès à l'espace de travail, des connexions aux sources prises en charge, des règles métier et du premier workflow de publication. Starter comprend 30 minutes de configuration guidée ; Team 1 heure ; Growth 2 heures. Il s'agit de sessions initiales, une fois lors de l'installation. Enterprise comprend une portée technique et un plan de déploiement sur mesure.</p></details>
+<details id="faq-how-many-operations-sessions-are-included-each-month"><summary>Combien de sessions d’exploitation sont incluses chaque mois ?</summary><p>Starter inclut un support opérationnel sans session mensuelle planifiée. Team comprend 1 heure par mois. Growth comprend 2 heures par mois. Enterprise comprend un contact nommé et un revue mensuelle des opérations. Ces sessions sont distinctes de l'intégration initiale.</p></details>
+<details id="faq-how-quickly-will-a-human-answer-a-support-request"><summary>À quelle vitesse un humain répondra-t-il à une demande d’assistance ?</summary><p>Starter et Team ont un objectif de première réponse de 8 heures ouvrables ; Growth 4 heures ouvrables. Les délais de réponse et la couverture d'Enterprise sont spécifiés dans le contrat. Les heures d'ouverture sont du lundi au vendredi, de 9h00 à 18h00 dans le fuseau horaire contractuel, à l'exclusion des jours fériés convenus. Il s’agit de premiers objectifs de réponse humaine, et non de délais de résolution garantis.</p></details>
+<details id="faq-what-changes-with-enterprise"><summary>Qu'est-ce qui change avec Enterprise ?</summary><p>Enterprise comprend une définition technique, un plan de déploiement sur mesure, une capacité de traitement réservée, un contact nommé et un revue mensuelle des opérations. L'accord précise les quotas de comptes et de données, la fréquence et la concurrence de traitement, la conservation, les sauvegardes, la restauration, la couverture de support et les engagements de disponibilité et de récupération.</p></details>
+<details id="faq-are-bi-subscriptions-and-destination-database-costs-included"><summary>Les abonnements BI et les coûts de la base de données de destination sont-ils inclus ?</summary><p>Les abonnements répertoriés couvrent le service LeanTrace. Vos outils BI et vos bases de données de destination externes sont des services distincts. La proposition identifie les modalités d'hébergement et de destination ainsi que tous les coûts extérieurs à l'abonnement LeanTrace.</p></details>
+<details id="faq-which-sources-and-destinations-can-we-connect"><summary>Quelles sources et destinations pouvons-nous connecter ?</summary><p>LeanTrace connecte les API CRM, les fichiers, les flux, les bases de données, le stockage d'objets et les flux de messages. Pour l'authentification CRM, la pagination et le traitement planifié, <a href="user-guide.html#connect-a-crm">suivez le guide de connexion CRM</a>. Les ensembles de données Gold publiés sont synchronisés avec la destination configurée lors du cadrage : la destination cloud ou le serveur Linux local est configuré pour votre flux de travail. Nous confirmons le connecteur, l'authentification et le format des données de votre source lors du cadrage. Voir le <a href="solution.html">présentation de la solution</a> et <a href="demo.html">démonstration du flux de travail</a>.</p></details>
+<details id="faq-does-our-bi-tool-control-whether-processing-completes"><summary>Notre outil BI contrôle-t-il la fin du traitement ?</summary><p>Non. La publication Gold et le transfert de destination sont distincts de l'accès BI. Votre outil BI lit la destination publiée de manière indépendante ; un utilisateur n'a pas besoin d'ouvrir un tableau de bord pour que le flux de travail interne s'exécute.</p></details>
+<details id="faq-what-does-the-audit-trail-record"><summary>Qu’enregistre la piste d’audit ?</summary><p>Le journal d'accès et de sécurité enregistre les connexions, les verrouillages, les déverrouillages, les changements d'adresse et les adresses refusées, avec qui, quoi et quand. Les entrées ne peuvent pas être modifiées ou supprimées via l'application. Les empreintes numériques d'intégrité des données et la provenance du flux de travail fournissent des preuves distinctes sur les fichiers reçus et les résultats publiés.</p></details>
+<details id="faq-where-are-hosting-retention-and-backup-arrangements-described"><summary>Où sont décrites les modalités d'hébergement, de conservation et de sauvegarde ?</summary><p>Le contrat de service client enregistre l'emplacement d'hébergement, les autorisations d'accès, les périodes de conservation, les modalités de sauvegarde, les procédures de restauration et de suppression avant l'activation. L'accord définit les données conservées et la portée de la sauvegarde. Voir <a href="policies.html#data">traitement des données</a>.</p></details>
+<details id="faq-what-remains-our-responsibility"><summary>Quelle reste notre responsabilité ?</summary><p>Votre organisation gère l'accès à ses systèmes sources, définit ses règles de validation métier et les ensembles de données qu'elle souhaite publier, et gère les outils BI en aval. LeanTrace exploite et maintient la plateforme de traitement hébergée. Le contrat de service enregistre les responsabilités liées au déploiement.</p></details>
+<details id="faq-can-we-evaluate-leantrace-before-subscribing"><summary>Pouvons-nous évaluer LeanTrace avant de souscrire ?</summary><p>Vous pouvez regarder le <a href="demo.html">démonstrations de produits</a>, inspectez le <a href="engineering.html">rapports d'ingénierie</a>, et exécutez le logiciel gratuit <a href="https://github.com/chouaibmouidis-py/leantrace-sandbox">bac à sable GitHub autonome</a>. Contactez LeanTrace pour discuter d'une évaluation utilisant un flux de travail défini ; son étendue et ses conditions commerciales sont convenues séparément.</p></details>
+<details id="faq-how-do-we-subscribe-and-how-is-billing-arranged"><summary>Comment s'abonner et comment se déroule la facturation ?</summary><p>Contactez LeanTrace avec vos sources, les flux de travail prévus, les besoins du compte et la planification de publication. La proposition indique le plan sélectionné, la portée du service, les taxes applicables, la planification de paiement, l'activation et tout travail distinct. La durée de l'abonnement, les modalités de renouvellement et de résiliation sont précisées dans le contrat.</p></details>
+<details id="faq-how-are-data-return-and-deletion-handled-when-the-service-ends"><summary>Comment le retour et la suppression des données sont-ils gérés à la fin du service ?</summary><p>Le contrat de service précise la restitution des données, l'étendue et le format de l'exportation, la période de récupération et la procédure de suppression, y compris le traitement des sauvegardes. Ces dispositions sont convenues avant l'activation.</p></details>
+<details id="faq-can-we-build-this-internally-instead"><summary>Pouvons-nous plutôt construire cela en interne ?</summary><p>Une mise en œuvre interne nécessite une conception, une intégration, des contrôles de qualité et de provenance, des contrôles d'accès, des tests, un déploiement et un fonctionnement continu. Les frais de logiciel et d'hébergement ne couvrent qu'une partie de ce travail. Notre <a href="build-or-buy.html">exemple de construction contre achat</a> sépare le travail initial, la maintenance récurrente et les coûts externes avec des hypothèses explicites.</p></details>
+<details id="faq-what-evidence-can-our-technical-team-review"><summary>Quelles preuves notre équipe technique peut-elle examiner ?</summary><p>Le document d'ingénierie documente l'essai d'ingestion de 66 heures et la validation de flux de travail distincte d'environ 36 heures sur 15 sources configurées et 22 tables Gold. Ce dernier a vérifié 41 533 fichiers avec zéro erreur d’intégrité et enregistre la récupération après les deux arrêts de mémoire. Lire le <a href="engineering.html#pipeline-trial">périmètre et résultats de la validation</a>.</p></details>
+<details id="faq-how-do-we-connect-our-crm"><summary>Comment connecter notre CRM ?</summary><p>Enregistrez d’abord l’accès requis dans Sources → Connexions. Ensuite, ouvrez Sources → Nouvelle source, sélectionnez CRM, saisissez l'URL de la requête HTTPS et choisissez cette connexion enregistrée. Configurez le chemin de la requête, de la pagination et des enregistrements JSON pour l'API, récupérez un échantillon et examinez ses colonnes et sa clé d'enregistrement avant de créer la source. Dans Sources → Exécutions planifiées, activez l’extraction et le traitement Silver. Configurez les règles métier dans Silver et enregistrez le modèle Gold avec sa planification de publication. <a href="user-guide.html#connect-a-crm">Suivez les étapes de connexion CRM →</a></p></details>
+<details id="faq-has-crm-ingestion-been-tested"><summary>L'ingestion CRM a-t-elle été testée ?</summary><p>Oui. Une validation API Salesforce en direct a traité 500 entreprises, 1 000 contacts et 1 000 opportunités sur 13 pages API. Les planifications des sources ont effectué la réception Raw et le traitement Silver ; la planification Gold a publié trois tables métier. Les deux relations avec la dimension entreprise n’avaient aucun enregistrement orphelin. Une requête Gold SQL a renvoyé les 1 000 opportunités. <a href="verified-behavior.html#crm-qualification">Lire le résumé de validation CRM →</a></p></details>
+<details id="faq-what-does-leantrace-not-replace"><summary>Que couvre LeanTrace ?</summary><p>LeanTrace gère ses propres planifications sources, Silver et Gold et publie vers une destination configurée. Vos systèmes sources, votre base de données de destination et vos abonnements BI restent des services distincts ; LeanTrace gère la couche de traitement et de provenance entre eux.</p></details>
+<details id="faq-can-leantrace-handle-12-tb-per-month"><summary>LeanTrace peut-il gérer 12 To par mois ?</summary><p>Les forfaits publiés incluent 100 Go, 250 Go et 500 Go de données entrantes par mois. Un flux de travail de 12 To par mois dépasse les limites publiées et nécessite une portée Enterprise. Enterprise est requis au-dessus de 500 Go par mois. L'enveloppe de traitement et de stockage, les modalités de conservation et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique.</p></details>
+<details id="faq-what-happens-if-the-operator-is-unavailable"><summary>Que se passe-t-il si l'opérateur n'est pas disponible ?</summary><p>LeanTrace héberge et exploite la plateforme. Le contrat de service enregistre la couverture de support, les objectifs de réponse, les sauvegardes, les engagements de restauration et de disponibilité ; Enterprise comprend un contact nommé et un revue mensuelle des opérations. Le code source du framework reste privé et l'auto-hébergement n'est pas proposé. Les instantanés Gold publiés peuvent être synchronisés avec la destination configurée, et les outils BI lisent cette destination indépendamment de la plateforme de traitement.</p></details>
+<details id="faq-how-should-the-measured-results-be-cited"><summary>Comment citer les résultats mesurés ?</summary><p>Citez deux essais distincts. L'essai d'ingestion de 66 heures a couvert trois API publiques et des livraisons de messages simulées ; le processus RSS est passé de 34,8 Mio au démarrage à 43,8 Mio au cours de la première heure et est resté entre 43,8 et 45,3 Mio jusqu'à 65 h 57 min. La validation distincte de bout en bout d'environ 36 heures a configuré 15 sources publiques, publié 22 tables Gold, vérifié 41 533 fichiers sans erreur d'intégrité et récupéré deux arrêts de mémoire en 12 et 13 secondes. Lire le <a href="engineering.html">papier d'ingénierie</a> pour chaque portée.</p></details></section></main>
+  <footer><span>LeanTrace</span><a href="partners.html">Partenaires</a><a href="policies.html#data">Traitement des données</a><a href="policies.html#privacy">Confidentialité</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>

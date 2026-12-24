@@ -1,23 +1,25 @@
-const {test}=require('node:test');
 const assert=require('node:assert/strict');
+const test=require('node:test').test;
 const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
 const root=path.resolve(__dirname,'..');
 const tracked=new Set(cp.execFileSync('git',['ls-files'],{cwd:root,encoding:'utf8'}).trim().split('\n'));
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
-const pages=[...tracked].filter(file=>file.endsWith('.html')&&read(file).includes('<footer>'));
+const rootPages=[...tracked].filter(file=>file.endsWith('.html')&&!file.includes('/')&&read(file).includes('<footer>'));
+const localizedPages=rootPages.flatMap(file=>['fr','ar'].map(lang=>`${lang}/${file}`));
+const expectedTargets=new Set([...tracked,...localizedPages,'lang-switcher.css','lang-switcher.js']);
 const decode=value=>value.replace(/&amp;/g,'&').replace(/&nbsp;/g,' ');
 const text=value=>decode(value.replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();
 
 test('public pages have valid internal links, assets and fragment targets',()=>{
  const problems=[];
- for(const file of pages){
+ for(const file of [...rootPages,...localizedPages]){
   const html=read(file),ids=[...html.matchAll(/\bid=["']([^"']+)["']/g)].map(m=>m[1]);
   if(new Set(ids).size!==ids.length)problems.push(file+': duplicate id');
   for(const match of html.matchAll(/\b(?:href|src|poster)=["']([^"']+)["']/g)){
    const href=decode(match[1]);if(/^(?:mailto:|tel:|data:|javascript:)/i.test(href))continue;
    const url=new URL(href,'https://leantrace.org/'+file);if(url.origin!=='https://leantrace.org')continue;
    let target=decodeURIComponent(url.pathname).replace(/^\//,'');if(!target||target.endsWith('/'))target+='index.html';
-   if(!tracked.has(target)){problems.push(file+': unpublished target '+href);continue;}
+   if(!expectedTargets.has(target)){problems.push(file+': unpublished target '+href);continue;}
    if(!fs.existsSync(path.join(root,target))){problems.push(file+': missing file '+href);continue;}
    if(url.hash&&target.endsWith('.html')){
     const fragment=decodeURIComponent(url.hash.slice(1));const source=read(target);
@@ -30,7 +32,7 @@ test('public pages have valid internal links, assets and fragment targets',()=>{
 
 test('canonical pages, navigation and sitemap agree on Partners',()=>{
  const sitemap=read('sitemap.xml');
- for(const file of pages){
+ for(const file of rootPages){
   const html=read(file),canonical=file==='index.html'?'https://leantrace.org/':'https://leantrace.org/'+file;
   assert.ok(html.includes('href="'+canonical+'"'),file+' canonical');
   assert.ok(sitemap.includes('<loc>'+canonical+'</loc>'),file+' sitemap');
@@ -41,6 +43,65 @@ test('canonical pages, navigation and sitemap agree on Partners',()=>{
   const listed=nav.includes('href="'+destination+'"');
   assert.equal(current.length,listed?1:0,file+' current navigation');
   if(listed)assert.ok(current[0][1].includes('href="'+destination+'"'),file+' active page');
+ }
+});
+
+test('French and Arabic versions exist for every public page and stay self-consistent',()=>{
+ const sitemap=read('sitemap.xml');
+ for(const source of rootPages){
+  for(const lang of ['fr','ar']){
+   const file=`${lang}/${source}`;
+   assert.ok(fs.existsSync(path.join(root,file)),file+' exists');
+   const html=read(file);
+   assert.ok(html.includes(`<html lang="${lang}"`),file+' language');
+   if(lang==='ar')assert.ok(html.includes('<html lang="ar" dir="rtl">'),file+' RTL direction');
+   const canonical=source==='index.html'?`https://leantrace.org/${lang}/`:`https://leantrace.org/${lang}/${source}`;
+   assert.ok(html.includes('href="'+canonical+'"'),file+' canonical');
+   assert.ok(sitemap.includes('<loc>'+canonical+'</loc>'),file+' localized sitemap');
+   assert.ok(html.includes('class="lang-switcher"'),file+' language switcher');
+   assert.ok(html.includes('href="../lang-switcher.css"'),file+' switcher styles');
+   assert.ok(html.includes('src="../lang-switcher.js"'),file+' switcher script');
+   assert.ok(html.includes('hreflang="en"')&&html.includes('hreflang="fr"')&&html.includes('hreflang="ar"')&&html.includes('hreflang="x-default"'),file+' hreflang set');
+   assert.ok(html.includes('src="../assistant.mjs"')&&html.includes('href="../assistant.css"'),file+' localized assistant assets');
+   const menuListed=(()=>{const sourceHtml=read(source);const nav=sourceHtml.match(/<nav aria-label="Main navigation">([\s\S]*?)<\/nav>/)?.[1]||'';return nav.includes('href="'+(source==='index.html'?'./':source)+'"');})();
+   assert.equal((html.match(/aria-current="page"/g)||[]).length,menuListed?1:0,file+' current navigation entry');
+  }
+ }
+});
+
+test('localized FAQ indexes match the English anchors and carry translated answers',()=>{
+ const english=JSON.parse(read('faq-index.json')).entries;
+ for(const lang of ['fr','ar']){
+  const localized=JSON.parse(read(`faq-index-${lang}.json`));
+  assert.equal(localized.language,lang);
+  assert.deepEqual(localized.entries.map(entry=>entry.id),english.map(entry=>entry.id),lang+' FAQ anchors');
+  assert.equal(localized.entries.length,english.length,lang+' FAQ count');
+  for(const entry of localized.entries){
+   assert.ok(entry.question.trim(),entry.id+' translated question');
+   assert.ok(entry.answer.trim(),entry.id+' translated answer');
+   assert.equal(entry.source,`${lang}/faq.html#${entry.id}`,entry.id+' source');
+  }
+  if(lang==='ar')assert.doesNotMatch(JSON.stringify(localized),/لينتريس/,lang+' product name');
+ }
+});
+
+test('shared language switcher covers every published page and both directions',()=>{
+ const script=read('lang-switcher.js'),styles=read('lang-switcher.css');
+ for(const source of rootPages){
+  assert.ok(script.includes("'"+source+"'")||source==='index.html'||script.includes(source.replace('.html','')),source+' switcher mapping');
+ }
+ for(const label of ['English','Français','العربية'])assert.ok(script.includes(label),label+' switcher language');
+ assert.ok(styles.includes('[dir="rtl"]'),'RTL presentation rules');
+ assert.ok(styles.includes('.lang-dropdown'),'switcher dropdown rules');
+});
+
+test('language switcher sits immediately before the Menu button at the right of the header',()=>{
+ for(const file of [...rootPages,...localizedPages]){
+  const header=read(file).match(/<div class="header-end">([\s\S]*?)<\/div>\s*<\/header>/);
+  assert.ok(header,file+' header end group');
+  const inner=header[1];
+  const switcher=inner.indexOf('class="lang-switcher"'),menu=inner.indexOf('class="menu-trigger"');
+  assert.ok(switcher>=0&&menu>=0&&switcher<menu,file+' switcher before menu');
  }
 });
 
@@ -86,7 +147,7 @@ test('FAQ page, search index and structured answers describe the same published 
 });
 
 test('every public page loads the same FAQ assistant and keeps one main heading',()=>{
- for(const file of pages){
+ for(const file of rootPages){
   const html=read(file);
   assert.match(html,/<script type="module" src="assistant\.mjs"><\/script>/,file+' FAQ assistant');
   assert.match(html,/<link rel="stylesheet" href="assistant\.css">/,file+' FAQ styles');

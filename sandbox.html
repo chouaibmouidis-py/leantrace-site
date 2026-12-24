@@ -13,13 +13,28 @@
   <script type="module" src="assistant.mjs"></script>
   <link rel="stylesheet" href="analytics.css?v=1">
   <script src="analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="lang-switcher.css">
+  <script src="lang-switcher.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://leantrace.org/sandbox.html">
+  <link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/sandbox.html">
+  <link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/sandbox.html">
+  <link rel="alternate" hreflang="x-default" href="https://leantrace.org/sandbox.html">
 </head>
 <body>
   <header>
     <a class="brand" href="./"><img src="logo.png" width="38" height="38" alt="">LeanTrace</a>
-    <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+    <div class="header-end">
+      <div class="lang-switcher" data-page="sandbox">
+        <button class="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <span>English</span>
+        </button>
+        <div class="lang-dropdown" role="listbox"></div>
+      </div>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
       Menu <span aria-hidden="true">☰</span>
-    </button>
+      </button>
+    </div>
   </header>
   <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
     <div class="menu-panel">

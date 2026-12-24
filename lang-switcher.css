@@ -1,0 +1,128 @@
+/* Header: brand on one side, language switcher + menu grouped on the other */
+header .header-end {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-inline-start: auto;
+}
+
+header .lang-switcher {
+  /* sits inline in the flex row, right before the menu trigger */
+}
+
+.lang-switcher {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 44px;
+  padding: .4rem .75rem;
+  border: 1px solid #526e60;
+  border-radius: 30px;          /* matches .menu-trigger rounded style */
+  background: transparent;
+  color: #f0f6ed;
+  font: inherit;
+  font-size: .88rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.lang-trigger:focus-visible {
+  outline: 2px solid #b8e5c7;
+  outline-offset: 4px;
+}
+
+.lang-trigger .globe {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.lang-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + .3rem);
+  right: 0;
+  min-width: 9.5rem;
+  background: #192c23;
+  border: 1px solid #526e60;
+  border-radius: .4rem;
+  overflow: hidden;
+  z-index: 200;
+  box-shadow: 0 4px 16px rgba(0,0,0,.45);
+}
+
+.lang-switcher.open .lang-dropdown {
+  display: block;
+}
+
+.lang-dropdown a {
+  display: block;
+  padding: .6rem 1rem;
+  color: #f0f6ed;
+  text-decoration: none;
+  font-size: .88rem;
+  transition: background .15s;
+}
+
+.lang-dropdown a:hover,
+.lang-dropdown a:focus-visible {
+  background: #253d2e;
+  outline: none;
+}
+
+.lang-dropdown a[aria-selected="true"] {
+  color: #b8e5c7;
+  font-weight: 650;
+}
+
+/* ───────────────────────────────────────────────────────────────
+   Right-to-left (Arabic) overrides
+   ─────────────────────────────────────────────────────────────── */
+[dir="rtl"] body {
+  font-family: "Noto Sans Arabic", system-ui, sans-serif;
+}
+
+[dir="rtl"] .lang-dropdown {
+  right: auto;
+  left: 0;
+}
+
+/* Flip physical margins that use logical 'left' */
+[dir="rtl"] .primary span,
+[dir="rtl"] .source-chip span { margin-left: 0; margin-right: 2rem; }
+[dir="rtl"] .source-chip span { margin-right: 15px; }
+[dir="rtl"] .card-arrow        { right: auto; left: 2rem; }
+
+/* Sidebar / guide */
+[dir="rtl"] .executive-summary  { border-left: 0; border-right: 3px solid #bdd8a4; }
+[dir="rtl"] .guide-glossary div { border-left: 0; border-right: 2px solid #b8e5c7; padding-left: 0; padding-right: 1rem; }
+
+/* Slide-in menu from the left for RTL */
+[dir="rtl"] .site-menu {
+  inset: 0 auto 0 0;
+  border-inline-start: 0;
+  border-inline-end: 1px solid #75977944;
+}
+[dir="rtl"] .site-menu[open] { animation-name: menu-enter-rtl; }
+@keyframes menu-enter-rtl { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+
+/* FAQ assistant and consent banner mirror on Arabic pages */
+[dir="rtl"] .lt-assistant-launcher { right: auto; left: 22px; }
+[dir="rtl"] .lt-assistant          { right: auto; left: 22px; }
+[dir="rtl"] .lt-assistant-close    { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .lt-assistant-question { margin-left: 0; margin-right: 28px; }
+[dir="rtl"] .lt-assistant-topic    { text-align: right; }
+
+@media (max-width: 480px) {
+  [dir="rtl"] .lt-assistant-launcher { right: auto; left: 14px; }
+  [dir="rtl"] .lt-assistant          { right: auto; left: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [dir="rtl"] .site-menu[open] { animation: none; }
+}

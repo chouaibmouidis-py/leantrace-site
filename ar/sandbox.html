@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ما تعيد البيئة التجريبية العامة في LeanTrace إنتاجه وما لا تعيده.">
+  <title>البيئة التجريبية العامة — LeanTrace</title>
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../menu.js?v=4" defer></script>
+  <link rel="canonical" href="https://leantrace.org/ar/sandbox.html">
+  <link rel="stylesheet" href="../assistant.css">
+  <script type="module" src="../assistant.mjs"></script>
+  <link rel="stylesheet" href="../analytics.css?v=1">
+  <script src="../analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lang-switcher.css">
+  <script src="../lang-switcher.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://leantrace.org/sandbox.html">
+  <link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/sandbox.html">
+  <link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/sandbox.html">
+  <link rel="alternate" hreflang="x-default" href="https://leantrace.org/sandbox.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>html[dir="rtl"] body { font-family: "Noto Sans Arabic", system-ui, sans-serif; }</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="../logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <div class="header-end">
+      <div class="lang-switcher" data-page="sandbox">
+        <button class="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <span>العربية</span>
+        </button>
+        <div class="lang-dropdown" role="listbox"></div>
+      </div>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      القائمة <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">القائمة</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="إغلاق القائمة" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a>
+<a href="solution.html">الحل</a>
+<a href="verified-behavior.html">الأدلة</a>
+<a href="engineering.html">المذكرة التقنية</a>
+<a href="demo.html">عرض توضيحي</a>
+<a href="getting-started.html">البدء</a>
+<a href="user-guide.html">دليل المستخدم</a>
+<a href="pricing.html">الأسعار</a>
+<a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">بناء أم شراء</a>
+<a href="partners.html">الشركاء</a>
+<a href="about.html">عن LeanTrace</a>
+<a href="contact.html">اتصل بنا</a></nav>
+    </div>
+  </dialog>
+  <main class="sandbox">
+    <section class="page">
+      <p class="eyebrow">البيئة التجريبية العام / التمرين المحلي</p>
+      <h1>ما يستنسخ رمل.</h1>
+      <p>يتبع فيديو سير عمل الأعمال نموذج المبيعات والخدمات اللوجستية لـEnterprise من خلال النشر Gold التلقائي لنتائج BI وتتبع نشر SHA-256. يظل سير عمل البيانات العامة والفيديو السابق المكون من ستة طلبات متاحًا كعروض توضيحية منفصلة. يقوم البيئة التجريبية العام بتشغيل تمرين قياس الجهاز الخاص به على جهازك، بدون حساب سحابي أو بيانات اعتماد أو خادم قاعدة بيانات.</p>
+      <p>تحتوي هذه الصفحة ومستودع البيئة التجريبية على المثال العام فقط. لا يتم نشر الكود المصدري للإطار والتكوين الداخلي والوثائق الخاصة.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/chouaibmouidis-py/leantrace-sandbox">افتح مستودع البيئة التجريبية <span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="demo.html">شاهد شرح المنتج →</a>
+      </div>
+    </section>
+
+    <section class="evidence" aria-labelledby="reproduced-title">
+      <h2 id="reproduced-title">مستنسخة محليا.</h2>
+      <p>يستخدم البيئة التجريبية أربعة صفوف قياس ورمز المثال الخاص به. إنه يوضح الحفظ والتحقق من صحة السجلات ومخرجات Gold من خلال عمليات فحص واضحة وقابلة للاختبار.</p>
+      <div class="evidence-table-wrap" tabindex="0" role="region" aria-label="ما يستنسخه الرمل العام">
+        <table class="evidence-table">
+          <caption>نطاق رمل</caption>
+          <thead><tr><th scope="col">تحقق</th><th scope="col">رمل عام</th><th scope="col">أدلة أوسع</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">السلامة Raw</th><td>يحافظ على وحدات البايت المصدر ويسجل SHA-256 الخاص بها <code>manifest.json</code>.</td><td><a href="verified-behavior.html">السلوك الذي تم التحقق منه</a> و <a href="engineering.html">ورقة هندسية</a>.</td></tr>
+            <tr><th scope="row">التحقق من صحة المخطط</th><td>يتطلب الرأس الدقيق <code>machine_id,measured_at,temperature_c</code> ويرفض الأعمدة غير المتوقعة أو المعاد ترتيبها.</td><td>يتم وصف القراء المكتوبين والعقود التي تم تكوينها في <a href="solution.html">صفحة الحل</a>.</td></tr>
+            <tr><th scope="row">رفض الصف</th><td>يحتفظ بصفوف المفاتيح المفقودة ودرجات الحرارة الفارغة أو غير المحدودة بعلامة صريحة <code>rejection_reason</code>.</td><td>يتم إدراج عمليات التحقق من المفتاح الأساسي والعلاقة في السلوك الذي تم التحقق منه.</td></tr>
+            <tr><th scope="row">مفاتيح مكررة</th><td>يوقف التشغيل قبل Gold عند تكرار المفتاح الكامل.</td><td>يحتفظ سير العمل Silver المستضاف بأول حدث مقبول ويعزل النسخ اللاحقة. يستخدم البيئة التجريبية المستقل فحصًا مكررًا للحظر.</td></tr>
+            <tr><th scope="row">نتائج فارغة</th><td>يرفض نشر نتيجة Gold فارغة لملف فارغ أو ملف رأس فقط أو تشغيل بدون صفوف مقبولة.</td><td>يتم تلخيص سلوك الفشل والنشر في السلوك الذي تم التحقق منه.</td></tr>
+            <tr><th scope="row">مخرجات Gold</th><td>ينشر عدد كل جهاز ومتوسط وأقصى درجة حرارة للصفوف المقبولة.</td><td>تم توضيح منشور Gold SQL واستعلامات المستهلك في صفحات العرض التوضيحي والحلول.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>قم بإجراء عمليات التحقق مع البيئة المقفلة:</p>
+      <pre><code>git clone https://github.com/chouaibmouidis-py/leantrace-sandbox.git
+cd leantrace-sandbox
+uv run --locked python sandbox.py
+uv run --locked python -m unittest discover -s tests -v</code></pre>
+      <p>النتيجة المتوقعة هي 3 قياسات مقبولة، وقياس واحد مرفوض مع معرف جهاز مفقود، وملخصين للجهاز في <code>output/gold.csv</code>.</p>
+    </section>
+
+    <section class="evidence" aria-labelledby="not-reproduced-title">
+      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">اقرأ سير عمل المنتج الحالي والأدلة المسجلة →</a></p><h2 id="not-reproduced-title">استكشف المنصة المستضافة.</h2>
+      <p>يوضح التمرين المستقل عمليات التحقق من البيانات. استكشف الخدمة المستضافة وسير عملها الأوسع من خلال هذه الموارد:</p>
+      <dl class="guarantees">
+        <div><dt>موصلات مصدر الشبكة</dt><dd>يقوم النظام الأساسي بتوصيل واجهات API CRM وموجزات الشبكة وقواعد البيانات وتخزين الكائنات والملفات البعيدة وتدفقات الرسائل. <a href="user-guide.html#connect-a-crm">اقرأ دليل اتصال CRM المستضاف →</a> تصف صفحة الحل سير عمل الاتصال.</dd></div>
+        <div><dt>أدوار مساحة العمل والعقود</dt><dd>تعرض الإرشادات التفصيلية للمنتج أدوار المسؤول والمستهلك وقواعد العمل ذات الإصدار وشاشات العزل والنشر Gold المجدول.</dd></div>
+        <div><dt>الإخطارات والوجهات</dt><dd>يُظهر تسجيل المنتج مزامنة الوجهة والإشعارات ووصول BI إلى البيانات Gold المنشورة.</dd></div>
+        <div><dt>اختبارا تحقق سحابي</dt><dd>ال <a href="engineering.html#single-process">تجربة استيعاب لمدة 66 ساعة</a> مارست ثلاث واجهات API العامة وتدفق الرسائل المحاكية. المنفصلة <a href="engineering.html#pipeline-trial">تحقق شامل من طرف إلى طرف لمدة 36 ساعة تقريبًا</a> غطى 15 مصدرًا عامًا تم تكوينه و22 جدولًا Gold منشورًا، مع التحقق من 41,533 ملفًا وعدم وجود أخطاء في السلامة. إن البيئة التجريبية القابلة للتشغيل هي التمرين الموضح أعلاه.</dd></div>
+        <div><dt>خدمة مستضافة</dt><dd>يتم تشغيل البيئة التجريبية محليًا بدون حساب سحابي. يُظهر فيديو المنتج بشكل منفصل الوجهة السحابية التي تم تكوينها.</dd></div>
+      </dl>
+      <div class="actions">
+        <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">اقرأ ضمانات الإطار في المستودع →</a>
+      </div>
+    </section>
+  <section class="evidence"><h2>إدارة الموارد في الإطار.</h2><p>تجمع المذكرة التقنية الصادرة في 14 ديسمبر بين تجربتي السحابة والتحسينات على قراءات Gold وميزانيات النقل المحلية والسحابية. يشرح قسم إدارة الموارد الآليات المطبقة؛ يسجل قسم سير العمل التحقق لمدة 36 ساعة تقريبًا ونتائج الاسترداد والسلامة.</p><a class="text-link" href="engineering.html#resource-management">اقرأ تحديث إدارة الموارد →</a></section></main>
+  <footer><span>LeanTrace</span><a href="partners.html">الشركاء</a><a href="policies.html#data">معالجة البيانات</a><a href="policies.html#privacy">الخصوصية</a><a href="contact.html">اتصل بنا</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>

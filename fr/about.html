@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Le modèle de service hébergé de LeanTrace, ce que la plateforme remplace et ne remplace pas, les responsabilités opérationnelles, les flux de travail des utilisateurs documentés et les preuves techniques.">
+  <title>À propos — LeanTrace</title>
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../menu.js?v=4" defer></script>
+  <link rel="canonical" href="https://leantrace.org/fr/about.html">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "url": "https://leantrace.org/fr/about.html",
+  "name": "À propos de LeanTrace",
+  "description": "Le modèle de service hébergé de LeanTrace, ce que la plateforme remplace et ne remplace pas, les responsabilités opérationnelles, les flux de travail des utilisateurs documentés et les preuves techniques.",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "LeanTrace",
+    "url": "https://leantrace.org/fr/",
+    "logo": "https://leantrace.org/logo.png",
+    "founder": {
+      "@type": "Person",
+      "name": "Chouaib Mouid"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/company/leantrace/"
+    ]
+  }
+}</script>
+  <link rel="stylesheet" href="../assistant.css">
+  <script type="module" src="../assistant.mjs"></script>
+  <link rel="stylesheet" href="../analytics.css?v=1">
+  <script src="../analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lang-switcher.css">
+  <script src="../lang-switcher.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://leantrace.org/about.html">
+  <link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/about.html">
+  <link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/about.html">
+  <link rel="alternate" hreflang="x-default" href="https://leantrace.org/about.html">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="../logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <div class="header-end">
+      <div class="lang-switcher" data-page="about">
+        <button class="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <span>Français</span>
+        </button>
+        <div class="lang-dropdown" role="listbox"></div>
+      </div>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="Fermer le menu" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
+<a href="solution.html">Solution</a>
+<a href="verified-behavior.html">Preuves</a>
+<a href="engineering.html">Dossier technique</a>
+<a href="demo.html">Démo</a>
+<a href="getting-started.html">Démarrer</a>
+<a href="user-guide.html">Guide utilisateur</a>
+<a href="pricing.html">Tarifs</a>
+<a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">Faire ou acheter</a>
+<a href="partners.html">Partenaires</a>
+<a href="about.html" aria-current="page">À propos</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </dialog>
+  <main><section class="page"><p class="eyebrow">À PROPOS DE LEANTRACE</p><h1>Une seule plateforme.<br>Responsabilité claire.</h1><p>LeanTrace a été fondé et développé par Chouaib Mouid pour regrouper la collecte de données, les contrôles de qualité, la modélisation métier et la publication sur une seule plateforme exploitée. Son objectif est pratique : rendre le résultat, son historique de traitement et ses sources de preuve inspectables.</p></section>
+<section class="evidence" id="scope"><h2>Ce qu’est LeanTrace – et ce qu’il n’est pas.</h2><p>LeanTrace est une plateforme de flux de données hébergée et exploitée. Il gère sa propre collection, les planifications Silver et Gold, préserve les entrées Raw avec les empreintes numériques SHA-256, conserve les enregistrements rejetés avec les raisons et publie des ensembles de données Gold pour SQL et BI.</p><dl class="guarantees"><div><dt>Ne remplace pas</dt><dd>Un orchestrateur DAG à usage général pour des tâches externes arbitraires, un entrepôt de données, un outil BI, un outil ETL inversé, un glossaire métier ou un catalogue de données collaboratif. Les systèmes sources, les bases de données de destination et les abonnements BI restent des services distincts.</dd></div><div><dt>Implémentation privée</dt><dd>Le code source du framework reste privé et l'auto-hébergement n'est pas proposé. Le bac à sable public gratuit GitHub est un exemple autonome, et non le produit hébergé ou son code source.</dd></div><div><dt>Connexions et volume</dt><dd>Les ensembles de données Gold sont publiés sur la destination cloud configurée ou sur le serveur Linux local, en utilisant la connexion convenue pour votre flux de travail. Les forfaits publiés incluent 100, 250 et 500 Go de données entrantes par mois. Une utilisation supérieure à 500 Go par mois nécessite Enterprise, avec une capacité et un prix convenus avant l'activation et sans frais de dépassement automatique.</dd></div><div><dt>Preuves</dt><dd>Signalez séparément l’essai d’ingestion de 66 heures et la validation de bout en bout d’environ 36 heures. L'emplacement d'hébergement, la conservation, les sauvegardes, la restauration et la disponibilité sont enregistrés dans le contrat de service.</dd></div></dl><div class="actions"><a href="solution.html#scope">Voir la portée complète de la plateforme →</a><a href="faq.html">Lire la FAQ →</a></div></section>
+<section class="evidence" id="operating-model"><h2>LeanTrace exploite la plateforme.</h2><p>LeanTrace s'adresse aux organisations de toutes tailles, y compris les grandes entreprises. Chaque déploiement est défini par ses sources, sa capacité de traitement, ses exigences d'accès et ses engagements de service contractuels.</p><p>Les clients s'abonnent à un service hébergé. LeanTrace gère l'hébergement, la maintenance, les mises à jour et les ressources de traitement de la plateforme. Les administrateurs clients configurent leurs sources, règles, modèles et planifications ; les consommateurs utilisent des ensembles de données Gold autorisés.</p><p>Le contrat de service définit la couverture du support, les engagements de réponse, l'hébergement, la conservation, les sauvegardes, la restauration et les modalités de disponibilité. Les plans publiés distinguent les délais d’intégration, d’accompagnement continu et de support.</p><a href="pricing.html#support">Lire les engagements de service →</a></section>
+<section class="evidence" id="documented-operation"><h2>Flux de travail documentés et responsabilités distinctes.</h2><p>L'accès au compte, le traitement planifié, le statut de publication, les transferts de destination et l'envoi des notifications sont observables via leurs outils d'espace de travail respectifs. Le guide de l'utilisateur illustré documente les parcours de l'administrateur et du consommateur, y compris les contrôles opérationnels et les situations courantes.</p><p>Les connexions utilisent des interfaces et des formats de données documentés. BI lit la destination configurée indépendamment de la plateforme de traitement. La mise en œuvre reste privée ; les données des clients, les modalités de connexion et les responsabilités d’exploitation sont définies explicitement.</p><a href="user-guide.html#daily-operating-checklist">Lire la liste de contrôle d'exploitation quotidienne →</a></section>
+<section class="evidence" id="engineering"><h2>Jugez l’ingénierie par ses résultats.</h2><p>Le document d'ingénierie sépare l'essai d'ingestion de 66 heures de la validation de bout en bout d'environ 36 heures. Ce dernier a configuré 15 sources publiques, publié 22 tables Gold et vérifié 41 533 fichiers sans aucune erreur d'intégrité.</p><p>Un flux de travail d'entreprise distinct démontre la modélisation des ventes et de la logistique, la publication automatique Gold et les résultats BI réels avec provenance des fichiers. Un <a href="verified-behavior.html#crm-qualification">validation CRM en direct</a> vérifie également la collecte des API et le traitement planifié dans les tables métier. Les rapports publiés documentent les résultats observés.</p><a href="verified-behavior.html">Explorez les preuves →</a></section>
+<section class="evidence" id="policies"><h2>Service et traitement des données.</h2><p>Les modalités d'hébergement, d'accès, de conservation, de sauvegarde, de restitution des données et de suppression sont précisées avant l'activation. La confidentialité du site Web et le traitement des données des clients sont documentés séparément.</p><div class="actions"><a href="policies.html#data">Traitement des données →</a><a href="contact.html">Parlez à LeanTrace ↗</a></div></section></main>
+  <footer><span>LeanTrace</span><a href="partners.html">Partenaires</a><a href="policies.html#data">Traitement des données</a><a href="policies.html#privacy">Confidentialité</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>

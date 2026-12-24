@@ -1,0 +1,1259 @@
+{
+  "language": "ar",
+  "entries": [
+    {
+      "id": "faq-what-does-leantrace-do",
+      "question": "ماذا تفعل LeanTrace؟",
+      "answer": "فهو يتلقى بيانات المصدر، ويحافظ على مدخلات Raw، ويطبق فحوصات الجودة التي تم تكوينها في Silver، وينشر مجموعات البيانات Gold لـ SQL وBI. يمكن للمسؤولين بناء الحقائق والأبعاد وجدولة النشر وفحص بصمات النشر.",
+      "source": "ar/faq.html#faq-what-does-leantrace-do",
+      "tags": [
+        "platform",
+        "solution",
+        "workflow",
+        "produit",
+        "fonctionnement",
+        "plateforme",
+        "service"
+      ]
+    },
+    {
+      "id": "faq-who-manages-the-infrastructure",
+      "question": "من يدير البنية التحتية؟",
+      "answer": "تقوم LeanTrace باستضافة وتشغيل النظام الأساسي وموارد المعالجة الخاصة به. يقوم العملاء بتوصيل المصادر المدعومة وتكوين قواعدهم. يتم تضمين صيانة النظام الأساسي وتحديثاته في الاشتراك.",
+      "source": "ar/faq.html#faq-who-manages-the-infrastructure",
+      "tags": [
+        "infrastructure",
+        "hosting",
+        "hebergement",
+        "maintenance",
+        "exploitation",
+        "serveur",
+        "server"
+      ]
+    },
+    {
+      "id": "faq-how-do-people-sign-in",
+      "question": "كيف يقوم الأشخاص بتسجيل الدخول؟",
+      "answer": "لا يوجد حساب افتراضي أو كلمة مرور. يقوم مشغل LeanTrace بدعوة المسؤول الأول عبر البريد الإلكتروني. رابط الدعوة يعمل مرة واحدة لمدة 72 ساعة. تحتاج كلمات المرور إلى 12 حرفًا على الأقل، ويتم رفض كلمات المرور الشائعة. تطلب كل عملية تسجيل دخول أيضًا رمزًا من تطبيق المصادقة (TOTP). يتم عرض عشرة رموز استرداد أحادية الاستخدام مرة واحدة، في حالة فقدان الهاتف.",
+      "source": "ar/faq.html#faq-how-do-people-sign-in",
+      "tags": [
+        "login",
+        "signin",
+        "password",
+        "connexion",
+        "connecter",
+        "invitation",
+        "authentification",
+        "mot",
+        "passe",
+        "2fa",
+        "totp",
+        "compte",
+        "authenticator",
+        "authentificateur"
+      ]
+    },
+    {
+      "id": "faq-what-happens-after-wrong-codes",
+      "question": "ماذا يحدث بعد الرموز الخاطئة؟",
+      "answer": "ثلاثة رموز خاطئة تقفل الحساب. يقوم مسؤول آخر بإلغاء قفله من صفحة الحسابات. في حالة عدم توفر مسؤول، يمكن لدعم LeanTrace إلغاء قفله.",
+      "source": "ar/faq.html#faq-what-happens-after-wrong-codes",
+      "tags": [
+        "locked",
+        "lockout",
+        "unlock",
+        "bloque",
+        "bloquer",
+        "debloquer",
+        "codes",
+        "erreur",
+        "compte",
+        "account"
+      ]
+    },
+    {
+      "id": "faq-who-can-reach-my-workspace",
+      "question": "من يمكنه الوصول إلى مساحة العمل الخاصة بي؟",
+      "answer": "يحصل كل عميل على عنوانه الخاص، مثل yourcompany.leantrace.org. يسمح الوكيل الموجود أمام التطبيق فقط بالعناوين التي تعلنها شركتك: العناوين أو النطاقات الفردية. أي شخص آخر يتلقى \"تم رفض الوصول\". قبل الوصول إلى التطبيق. يمكن فقط لدعم LeanTrace تغيير هذه القائمة. تظل شبكتك وأجهزتك مسؤوليتك.",
+      "source": "ar/faq.html#faq-who-can-reach-my-workspace",
+      "tags": [
+        "ip",
+        "allowlist",
+        "network",
+        "reseau",
+        "adresse",
+        "acces",
+        "access",
+        "entreprise",
+        "autorise"
+      ]
+    },
+    {
+      "id": "faq-is-there-an-audit-trail",
+      "question": "هل هناك مسار التدقيق؟",
+      "answer": "نعم. تتم كتابة عمليات تسجيل الدخول والإغلاق وفتح القفل وتغيير العناوين والعناوين المرفوضة في إحدى المجلات. يسجل من وماذا ومتى. لا يمكن تحرير الإدخالات أو حذفها من التطبيق.",
+      "source": "ar/faq.html#faq-is-there-an-audit-trail",
+      "tags": [
+        "audit",
+        "journal",
+        "trail",
+        "logs",
+        "journalisation",
+        "immuable",
+        "historique",
+        "securite"
+      ]
+    },
+    {
+      "id": "faq-where-is-my-data-stored",
+      "question": "أين يتم تخزين بياناتي؟",
+      "answer": "يستضيف LeanTrace ويدير منصة المعالجة. يمكن أيضًا مزامنة اللقطات Gold المنشورة مع قاعدة بيانات الوجهة التي تم تكوينها، أو استضافتها محليًا أو في السحابة. تقرأ أدوات BI الخاصة بك تلك الوجهة بشكل مستقل. يتم تسجيل ترتيبات الاستضافة والاحتفاظ في اتفاقية الخدمة.",
+      "source": "ar/faq.html#faq-where-is-my-data-stored",
+      "tags": [
+        "stored",
+        "storage",
+        "location",
+        "stockage",
+        "stockees",
+        "donnees",
+        "localisation",
+        "hebergement"
+      ]
+    },
+    {
+      "id": "faq-can-a-customer-manage-their-own-rules",
+      "question": "هل يمكن للعميل إدارة القواعد الخاصة به؟",
+      "answer": "نعم. تدعم مساحة عمل المسؤول الحالية معاينات تحويل التنسيق وقواعد العمل على مستوى العمود وشروط التحقق من صحة SQL. يقوم المسؤولون بحفظ إصدارات العقود وتنشيطها، وفحص أسباب الرفض وتكوين استعلامات وجداول النشر Gold. لدى المستهلكين مساحة عمل Gold SQL منفصلة.",
+      "source": "ar/faq.html#faq-can-a-customer-manage-their-own-rules",
+      "tags": [
+        "rules",
+        "regles",
+        "conversions",
+        "nettoyage",
+        "cleaning",
+        "qualite",
+        "contrats",
+        "contrats",
+        "versions",
+        "validation"
+      ]
+    },
+    {
+      "id": "faq-can-gold-updates-run-automatically",
+      "question": "هل يمكن تشغيل التحديثات Gold تلقائيًا؟",
+      "answer": "نعم. يمكن للمسؤولين حفظ استعلام المنشور Gold وتكراره، ثم تمكين الجدولة. أثناء تشغيل التطبيق، يقوم المجدول بفحص المدخلات Silver المكتملة وينشر عندما يتغير الإدخال أو الاستعلام. تعرض مساحة العمل جدولة النشر وحالة التنفيذ الخاصة به.",
+      "source": "ar/faq.html#faq-can-gold-updates-run-automatically",
+      "tags": [
+        "automatic",
+        "automatically",
+        "schedule",
+        "schudle",
+        "schedule",
+        "schedules",
+        "automatique",
+        "automatise",
+        "actualisation",
+        "publication",
+        "gold"
+      ]
+    },
+    {
+      "id": "faq-what-happens-when-records-fail-validation",
+      "question": "ماذا يحدث عندما تفشل السجلات في التحقق من صحتها؟",
+      "answer": "مع عقد عمل نشط، يتم عزل السجلات التي تفشل في قواعدها مع أسباب الرفض بينما تستمر السجلات المقبولة. تحتفظ حالات فشل تحويل التنسيق أيضًا بسجلاتها وأسبابها الأصلية. يتطلب فقدان المفاتيح الأساسية بدون عقد نشط إعادة محاولة صريحة؛ يتم الاحتفاظ بأول ظهور مقبول للمفتاح الأساسي وتنتقل النسخ اللاحقة إلى العزل.",
+      "source": "ar/faq.html#faq-what-happens-when-records-fail-validation",
+      "tags": [
+        "rejection",
+        "rejected",
+        "rejets",
+        "rejet",
+        "quarantaine",
+        "quarantine",
+        "doublons",
+        "duplicates",
+        "validation",
+        "invalides"
+      ]
+    },
+    {
+      "id": "faq-how-do-notifications-and-email-work",
+      "question": "كيف تعمل الإشعارات والبريد الإلكتروني؟",
+      "answer": "يمكن للمسؤولين تكوين مرسل ومستلمين منفصلين للمسؤول والمستهلك. يجب أن يكون SMTP متصلاً قبل إرسال بريد إلكتروني تجريبي. تظل إشعارات التطبيق متاحة بشكل مستقل عن تسليم البريد الإلكتروني.",
+      "source": "ar/faq.html#faq-how-do-notifications-and-email-work",
+      "tags": [
+        "notification",
+        "email",
+        "mail",
+        "courriel",
+        "smtp",
+        "recipients",
+        "destinataires",
+        "envoi"
+      ]
+    },
+    {
+      "id": "faq-can-i-connect-my-bi-tool",
+      "question": "هل يمكنني توصيل أداة BI الخاصة بي؟",
+      "answer": "تقوم مساحة العمل بمزامنة لقطات Gold التي تم التحقق منها إلى وجهة تم تكوينها. يتصل مستخدمو BI بوصول منفصل للقراءة. تُظهر الإرشادات التفصيلية للأعمال نموذج المبيعات والخدمات اللوجستية في Tableau، مع نتائج أعمال تم التحقق منها وSHA-256 الكامل للمنشور Gold. يُظهر مقطع الفيديو المنفصل للبيانات العامة سير عمل NOAA السابق.",
+      "source": "ar/faq.html#faq-can-i-connect-my-bi-tool",
+      "tags": [
+        "bi",
+        "tableau",
+        "powerbi",
+        "reporting",
+        "dashboard",
+        "rapports",
+        "graphiques",
+        "outil",
+        "connecter",
+        "connect",
+        "outil bi",
+        "report"
+      ]
+    },
+    {
+      "id": "faq-can-i-connect-my-own-sources-without-server-access",
+      "question": "هل يمكنني توصيل مصادري الخاصة دون الوصول إلى الخادم؟",
+      "answer": "نعم. في المصادر → الاتصالات، احفظ بيانات الاعتماد الخاصة بطريقة الاتصال المدعومة، ثم اختر هذا الاتصال المحفوظ في المصادر → مصدر جديد. قم بتكوين الموقع والطلب والصفحات ومسار السجلات لمصدرك، واقرأ نموذجًا وراجع أعمدته قبل إنشائه. يتم تشفير بيانات الاعتماد ولا يتم عرض القيم المخزنة. يفتح متصفح OAuth نافذة ترخيص الموفر بعد حفظ الاتصال.",
+      "source": "ar/faq.html#faq-can-i-connect-my-own-sources-without-server-access",
+      "tags": [
+        "connect",
+        "source",
+        "connection",
+        "credentials",
+        "oauth",
+        "without",
+        "server",
+        "autonomy",
+        "brancher",
+        "connecter",
+        "identifiants",
+        "sans",
+        "script",
+        "serveur",
+        "connexion",
+        "connexions",
+        "reutilisable",
+        "reutilisables",
+        "reusable",
+        "ga4",
+        "analytics"
+      ]
+    },
+    {
+      "id": "faq-can-i-change-silver-column-types-from-the-interface",
+      "question": "هل يمكنني تغيير أنواع الأعمدة Silver من الواجهة؟",
+      "answer": "نعم. افتح Silver → أنواع الأعمدة، وحدد مجموعة البيانات، واختر أنواع المخرجات المطلوبة وحدد حفظ أنواع الأعمدة. قم بتكوين التطبيع في علامة التبويب Silver → Conversions المنفصلة عند الحاجة. يؤدي حفظ التحويلات أيضًا إلى تعيين أنواع المخرجات المطابقة لها. قم بتشغيل Silver مرة أخرى أو استخدم الجدولة المحفوظة، ثم قم بمراجعة التشغيل الجديد. تبقى المسارات Raw والتاريخية دون تغيير. اتبع خطوات نوع العمود →",
+      "source": "ar/faq.html#faq-can-i-change-silver-column-types-from-the-interface",
+      "tags": [
+        "type",
+        "types",
+        "colonne",
+        "colonnes",
+        "column",
+        "columns",
+        "modifier",
+        "conversion",
+        "silver",
+        "schema"
+      ]
+    },
+    {
+      "id": "faq-can-i-correct-a-json-records-path-without-recreating-the-source",
+      "question": "هل يمكنني تصحيح مسار سجلات JSON دون إعادة إنشاء المصدر؟",
+      "answer": "نعم. في المصادر → المصادر المكونة، حدد المصدر واختر تحميل إعدادات القراءة. قم بتعيين مسار السجلات إلى بنية الاستجابة الفعلية، باستخدام .item لعنصر الصفيف، ثم حدد حفظ إعدادات القراءة. في Silver → Run Silver، قم بمعالجة لقطة Raw الموجودة وتفحص النتيجة الجديدة. يتم الحفاظ على المصدر وبيانات الاعتماد والمسارات التاريخية. اتبع خطوات قراءة JSON →",
+      "source": "ar/faq.html#faq-can-i-correct-a-json-records-path-without-recreating-the-source",
+      "tags": [
+        "json",
+        "path",
+        "chemin",
+        "lecture",
+        "reading",
+        "corriger",
+        "correction",
+        "collection",
+        "records"
+      ]
+    },
+    {
+      "id": "faq-does-the-demo-require-source-code-access",
+      "question": "هل يتطلب العرض التوضيحي الوصول إلى كود المصدر؟",
+      "answer": "يمكنك مشاهدة الإرشادات المضمنة دون الوصول إلى الكود المصدري. يعد البيئة التجريبية GitHub المنفصل مثالًا يمكنك تشغيله بنفسك.",
+      "source": "ar/faq.html#faq-does-the-demo-require-source-code-access",
+      "tags": [
+        "demo",
+        "demonstration",
+        "source",
+        "code",
+        "prive",
+        "privee",
+        "depot",
+        "github",
+        "regarder",
+        "video"
+      ]
+    },
+    {
+      "id": "faq-what-has-been-verified",
+      "question": "ما الذي تم التحقق منه؟",
+      "answer": "تم التحقق من مجموعة تجريبية للاستيعاب السحابي مدتها 66 ساعة من ثلاث واجهات API العامة إلى جانب تدفق الرسائل المحاكية. يوثق تقرير 14 ديسمبر اختبار تحقق منفصلًا مدته 36 ساعة تقريبًا يغطي 15 مصدرًا عامًا تم تكوينه و22 جدولًا Gold منشورًا، مع التحقق من 41,533 ملفًا وعدم وجود أخطاء في السلامة. يتم استرداد التطبيق تلقائيًا بعد توقف الذاكرة مرتين. اقرأ المذكرة التقنية للنطاق الكامل.",
+      "source": "ar/faq.html#faq-what-has-been-verified",
+      "tags": [
+        "verified",
+        "evidence",
+        "preuve",
+        "preuves",
+        "endurance",
+        "campagne",
+        "qualification",
+        "test",
+        "tests",
+        "mesure",
+        "rapport"
+      ]
+    },
+    {
+      "id": "faq-how-does-leantrace-coordinate-memory-use",
+      "question": "كيف يقوم LeanTrace بتنسيق استخدام الذاكرة؟",
+      "answer": "يقوم ملف تعريف السعة المحدد بتنسيق عمليات النقل والحساب والوجهة. يقرأ المسح Gold دفعات صغيرة دون القراءة مسبقًا. تقوم عمليات النقل بحجز حصة مشتقة من الملف الشخصي، وانتظر السعة وحررها بعد النجاح أو الفشل. يظل النشر Gold والوصول إلى BI منفصلين. اقرأ التحديث الهندسي للآليات والتحقق.",
+      "source": "ar/faq.html#faq-how-does-leantrace-coordinate-memory-use",
+      "tags": [
+        "memory",
+        "ram",
+        "memoire",
+        "ressources",
+        "capacity",
+        "capacite",
+        "budget",
+        "profile",
+        "profils"
+      ]
+    },
+    {
+      "id": "faq-can-we-build-facts-and-dimensions-without-writing-the-publication-sql",
+      "question": "هل يمكننا بناء الحقائق والأبعاد دون كتابة منشور SQL؟",
+      "answer": "نعم. يحدد المسؤولون المصادر والأعمدة Silver، ويحددون طبيعة كل حقيقة، ويختارون مفاتيح الأبعاد، ويربطون العلاقات في محرر النموذج Gold. يقوم LeanTrace بإنشاء التعريف للفحص. قم بمعاينة الصفوف الفعلية، ثم احفظ النموذج بجدولته التلقائية. اتبع الخطوات الموضحة ←",
+      "source": "ar/faq.html#faq-can-we-build-facts-and-dimensions-without-writing-the-publication-sql",
+      "tags": [
+        "schema",
+        "schemas",
+        "model",
+        "modele",
+        "modelisation",
+        "etoile",
+        "star",
+        "fact",
+        "faits",
+        "dimensions",
+        "dimension",
+        "builder",
+        "editeur"
+      ]
+    },
+    {
+      "id": "faq-does-every-fact-need-to-be-aggregated",
+      "question": "هل يجب تجميع كل الحقائق؟",
+      "answer": "لا. بدون المقاييس المحسوبة، تحتفظ الصفوف Silver المقبولة المحددة بتفاصيلها. عند إضافة المقاييس، تحدد أعمدة الحقائق المحددة التجميع. يمكن أن تحافظ خطوط الطلب وأجزاء التسليم وحركات المخزون والمخزون اليومي على مستوى تفصيل مميز.",
+      "source": "ar/faq.html#faq-does-every-fact-need-to-be-aggregated",
+      "tags": [
+        "aggregate",
+        "aggregation",
+        "agregation",
+        "agreger",
+        "grain",
+        "detail",
+        "lignes",
+        "mesures"
+      ]
+    },
+    {
+      "id": "faq-how-are-model-relationships-checked",
+      "question": "كيف يتم التحقق من العلاقات النموذجية؟",
+      "answer": "يتم التحقق من مفاتيح البعد للتأكد من تفردها، ويجب أن تتطابق المفاتيح الخارجية ذات الحقيقة غير الخالية مع مفتاح البعد. يحتوي نموذج Enterprise المسجل على 23 علاقة عبر 4 حقائق و9 أبعاد؛ لم تعثر عمليات التحقق من الوجهة على أي مفاتيح أبعاد مكررة أو مراجع يتيمة.",
+      "source": "ar/faq.html#faq-how-are-model-relationships-checked",
+      "tags": [
+        "relationships",
+        "relation",
+        "relations",
+        "foreign",
+        "etrangere",
+        "orphans",
+        "orphelines",
+        "unicite",
+        "unique",
+        "keys",
+        "cles"
+      ]
+    },
+    {
+      "id": "faq-is-publication-automatic-for-a-whole-business-model",
+      "question": "هل النشر تلقائي لنموذج العمل بأكمله؟",
+      "answer": "نعم. احفظ النموذج والفاصل الزمني الخاص به بالثواني وإعداد النشر التلقائي الممكّن. يستخدم النموذج المسجل 60 ثانية. تستخدم جداول نشر SQL الفردية الدقائق. لا تؤدي تقارير BI إلى تفعيل النشر الداخلي لـGold أو منعه.",
+      "source": "ar/faq.html#faq-is-publication-automatic-for-a-whole-business-model",
+      "tags": [
+        "model",
+        "whole",
+        "schedule",
+        "automatic",
+        "modele",
+        "publication",
+        "globale",
+        "automatique",
+        "planification"
+      ]
+    },
+    {
+      "id": "faq-can-we-inspect-a-cryptographic-fingerprint-from-our-bi-tool",
+      "question": "هل يمكننا فحص بصمة التشفير من خلال أداة BI الخاصة بنا؟",
+      "answer": "نعم. تكشف بيانات تعريف المنشور الوجهة عن الجدول ومعرف التشغيل Gold وعدد الصفوف والبيانات SHA-256. يُظهر الفيديو طريقة عرض Tableau تربط 24,822 سطرًا من الطلبات المرصودة لنشرها وبصمة كاملة. راجع الاستعلامات ولقطات الشاشة الفعلية →",
+      "source": "ar/faq.html#faq-can-we-inspect-a-cryptographic-fingerprint-from-our-bi-tool",
+      "tags": [
+        "cryptographic",
+        "fingerprint",
+        "cryptographique",
+        "empreinte",
+        "tracer",
+        "bi",
+        "tableau",
+        "provenance"
+      ]
+    },
+    {
+      "id": "faq-what-exactly-does-the-gold-sha-256-identify",
+      "question": "ما الذي يحدده Gold SHA-256 بالضبط؟",
+      "answer": "وهو يحدد بايتات ملف البيانات Gold المنشورة. تمت إعادة حساب بصمة الإرشادات التفصيلية من هذا الملف وتطابقت مع بيان Gold وسجل نشر الوجهة. وتمت أيضًا مقارنة أعداد BI بشكل مستقل مع استعلامات الوجهة.",
+      "source": "ar/faq.html#faq-what-exactly-does-the-gold-sha-256-identify",
+      "tags": [
+        "sha",
+        "sha256",
+        "sha",
+        "256",
+        "empreinte",
+        "hash",
+        "fingerprint",
+        "fichier",
+        "file",
+        "identifier",
+        "identifie"
+      ]
+    },
+    {
+      "id": "faq-how-do-we-trace-a-filtered-or-calculated-bi-result",
+      "question": "كيف يمكننا تتبع نتيجة BI المصفاة أو المحسوبة؟",
+      "answer": "احتفظ باستعلام التقرير وعوامل التصفية، وحدد الجداول Gold المستخدمة، وافحص معرف التشغيل وبصمة لكل منشور ذي صلة. بالنسبة لعملية بيع مرتبطة بالعميل والمنتج، يعرض الدليل كل جدول Gold مساهم مع بصمة الملف الخاصة به. السجلات من نفس الملف تشترك في بصمة هذه. يؤدي هذا إلى ربط الحساب بمدخلاته المنشورة. تابع من خلال أدلة المعالجة →",
+      "source": "ar/faq.html#faq-how-do-we-trace-a-filtered-or-calculated-bi-result",
+      "tags": [
+        "filtered",
+        "filters",
+        "calculated",
+        "calcul",
+        "calcule",
+        "filtre",
+        "filtres",
+        "resultat",
+        "provenance"
+      ]
+    },
+    {
+      "id": "faq-does-the-new-video-replace-the-endurance-results",
+      "question": "هل الفيديو الجديد يحل محل نتائج التحمل؟",
+      "answer": "لا. يوضح فيديو الاستخدام الداخلي مبدأ استخدامنا للحل قبل تقديمه للعملاء. يوضح الدليل التفصيلي المنفصل لـEnterprise نماذج الأعمال والنشر المجدول ونتائج BI ومصدر الملف Gold. تظل تجربة الاستيعاب التي تبلغ مدتها 66 ساعة واختبار تحقق سير عمل البيانات العامة لمدة 36 ساعة تقريبًا بمثابة تجارب منفصلة يتم قياسها. اختر إرشادات مسجلة →",
+      "source": "ar/faq.html#faq-does-the-new-video-replace-the-endurance-results",
+      "tags": [
+        "video",
+        "endurance",
+        "campaigns",
+        "campagnes",
+        "preuve",
+        "distinction",
+        "demonstration"
+      ]
+    },
+    {
+      "id": "faq-who-can-use-leantrace",
+      "question": "من يمكنه استخدام LeanTrace؟",
+      "answer": "يخدم LeanTrace المؤسسات من أي حجم، بما في ذلك المؤسسات الكبيرة. ويتم تحديد كل عملية نشر من خلال مصادرها وقدرات المعالجة ومتطلبات الوصول والتزامات الخدمة التعاقدية. تقدم LeanTrace خدمة المعالجة والتشغيل المتفق عليها. يحدد العملاء وصولهم إلى المصدر وقواعد العمل والمخرجات المتوقعة. اقرأ نطاق الخدمة →",
+      "source": "ar/faq.html#faq-who-can-use-leantrace",
+      "tags": [
+        "organizations",
+        "entreprises",
+        "enterprise",
+        "large",
+        "grand",
+        "grands",
+        "compte",
+        "comptes",
+        "pme",
+        "sme",
+        "eligibility",
+        "taille"
+      ]
+    },
+    {
+      "id": "faq-which-plan-should-we-choose",
+      "question": "أي خطة يجب أن نختار؟",
+      "answer": "اختر الخطة التي تتطابق مخصصات الحساب والمصادر المتصلة والجداول Gold وبدل البيانات الشهرية والتزامات الخدمة مع النشر الخاص بك. يتضمن Starter مديرين و10 مستهلكين؛ Team 3 و 20؛ Growth 5 و50. توفر Enterprise قدرات مخصصة والتزامات تعاقدية. يتبع اختيار الخطة نطاق الخدمة المتفق عليه.",
+      "source": "ar/faq.html#faq-which-plan-should-we-choose",
+      "tags": [
+        "choose",
+        "choosing",
+        "choisir",
+        "choix",
+        "plan",
+        "offre",
+        "starter",
+        "team",
+        "growth",
+        "enterprise",
+        "besoins"
+      ]
+    },
+    {
+      "id": "faq-what-are-the-subscription-prices",
+      "question": "ما هي أسعار الاشتراك؟",
+      "answer": "Starter هو 2,000 دولار أمريكي في الشهر (24,000 دولار أمريكي في السنة)، Team 4,500 دولار أمريكي في الشهر (54,000 دولار أمريكي في السنة) وGrowth 7,000 دولار أمريكي في الشهر (84,000 دولار أمريكي في السنة). يبدأ سعر Enterprise بمبلغ 30,000 دولار أمريكي شهريًا (360,000 دولار أمريكي سنويًا) مع عرض أسعار مخصص. تُفوتر الاشتراكات سنويًا في دفعة واحدة. الاشتراك السنوي ثابت للمدة الأولية؛ ويجوز مراجعتها عند التجديد بموجب الشروط المنصوص عليها في اتفاقية الخدمة. الأسعار بالدولار الأمريكي باستثناء الضرائب. قارن جميع الخطط والخدمات المضمنة.",
+      "source": "ar/faq.html#faq-what-are-the-subscription-prices",
+      "tags": [
+        "pricing",
+        "prices",
+        "tarif",
+        "tarifs",
+        "prix",
+        "cout",
+        "coute",
+        "abonnement",
+        "abonnements",
+        "subscription",
+        "facturation",
+        "dollars",
+        "dollar",
+        "plan",
+        "starter",
+        "team",
+        "growth",
+        "enterprise",
+        "cost",
+        "much",
+        "combien"
+      ]
+    },
+    {
+      "id": "faq-does-leantrace-have-a-referral-program",
+      "question": "هل لدى LeanTrace برنامج إحالة؟",
+      "answer": "نعم. برنامج الإحالة مفتوح للجميع. عندما تصبح الشركة التي تقدمها عميلاً، فإنك تتلقى عمولة على اشتراكها السنوي الأول: 10% لـStarter، و10% لـTeam، و7% لـGrowth، و5% لـEnterprise، باستثناء الضرائب، تُدفع بمجرد استلام الاشتراك السنوي الأول بالكامل. راجع برنامج الإحالة وشروطه.",
+      "source": "ar/faq.html#faq-does-leantrace-have-a-referral-program",
+      "tags": [
+        "referral",
+        "referral program",
+        "partner",
+        "partners",
+        "partenaire",
+        "partenaires",
+        "partenariat",
+        "commission",
+        "commissions",
+        "apporteur",
+        "affiliation",
+        "recommendation",
+        "recommandation",
+        "introduce",
+        "introduction"
+      ]
+    },
+    {
+      "id": "faq-what-is-included-in-the-subscription",
+      "question": "ما الذي يتضمنه الاشتراك؟",
+      "answer": "تستضيف LeanTrace المنصة وتديرها. تتضمن كل خطة صيانة النظام الأساسي وتحديثاته، والحفظ الأولي باستخدام بصمات SHA-256، وفحوصات الجودة Silver التي تم تكوينها، والسجلات المرفوضة التي تم الاحتفاظ بها مع الأسباب، والنشر Gold المجدول، والحقائق والأبعاد، وإمكانية التتبع من المصدر إلى المخرجات باستخدام بصمات النشر. يتم تضمين الإعداد والحسابات والدعم وفقًا لخطتك.",
+      "source": "ar/faq.html#faq-what-is-included-in-the-subscription",
+      "tags": [
+        "included",
+        "inclus",
+        "incluse",
+        "subscription",
+        "abonnement",
+        "maintenance",
+        "mises",
+        "jour",
+        "services"
+      ]
+    },
+    {
+      "id": "faq-do-we-have-to-host-leantrace-or-obtain-its-source-code",
+      "question": "هل يتعين علينا استضافة LeanTrace أو الحصول على الكود المصدري الخاص به؟",
+      "answer": "لا، تقوم LeanTrace باستضافة وتشغيل منصة المعالجة ومواردها. يقوم فريقك بتوصيل المصادر المدعومة وتكوين سير العمل الخاص به. يظل كود مصدر الإطار خاصًا. يعد البيئة التجريبية GitHub المجاني مثالًا محليًا منفصلاً.",
+      "source": "ar/faq.html#faq-do-we-have-to-host-leantrace-or-obtain-its-source-code",
+      "tags": [
+        "host",
+        "selfhost",
+        "onprem",
+        "code",
+        "source",
+        "heberger",
+        "hebergement",
+        "installer",
+        "installation",
+        "serveur"
+      ]
+    },
+    {
+      "id": "faq-what-is-the-difference-between-an-administrator-and-a-consumer",
+      "question": "ما الفرق بين المسؤول والمستهلك؟",
+      "answer": "يقوم المسؤولون بتكوين المصادر والقواعد واستعلامات النشر والجداول الزمنية وإدارة حسابات مساحة العمل ضمن الأذونات الخاصة بهم. يستخدم المستهلكون مساحة عمل Gold SQL ومجموعات البيانات المصرح لهم بالوصول إليها.",
+      "source": "ar/faq.html#faq-what-is-the-difference-between-an-administrator-and-a-consumer",
+      "tags": [
+        "administrator",
+        "consumer",
+        "admin",
+        "administrateur",
+        "administrateurs",
+        "consommateur",
+        "consumers",
+        "utilisateurs",
+        "roles",
+        "comptes"
+      ]
+    },
+    {
+      "id": "faq-are-traceability-and-quality-checks-reserved-for-enterprise",
+      "question": "هل التتبع وفحوصات الجودة مخصصة لـEnterprise؟",
+      "answer": "لا. تعد بصمات السلامة الأولية والفحوصات Silver التي تم تكوينها وعزل الرفض والنشر Gold جزءًا من كل خطة. تختلف الخطط في الحسابات المضمنة والحصص الفنية والمرافقة والدعم.",
+      "source": "ar/faq.html#faq-are-traceability-and-quality-checks-reserved-for-enterprise",
+      "tags": [
+        "enterprise",
+        "traceability",
+        "quality",
+        "qualite",
+        "tracabilite",
+        "options",
+        "fonctionnalites",
+        "features"
+      ]
+    },
+    {
+      "id": "faq-what-are-the-technical-limits",
+      "question": "ما هي الحدود الفنية؟",
+      "answer": "يتضمن Starter ما يصل إلى 5 مصادر متصلة و10 جداول Gold منشورة و100 جيجابايت من البيانات الواردة شهريًا. يتضمن Team 10 مصادر و20 جدول Gold و250 جيجابايت/شهر. يتضمن Growth 15 مصدرًا و30 جدول Gold و500 جيجابايت/الشهر. يتم تحديد حصص Enterprise في الاتفاقية.",
+      "source": "ar/faq.html#faq-what-are-the-technical-limits",
+      "tags": [
+        "limits",
+        "limit",
+        "limites",
+        "quota",
+        "quotas",
+        "sources",
+        "tables",
+        "volume",
+        "gigaoctets",
+        "go",
+        "gb",
+        "capacity"
+      ]
+    },
+    {
+      "id": "faq-are-we-charged-for-each-source-or-each-additional-gigabyte",
+      "question": "هل يتم محاسبتنا على كل مصدر أم على كل جيجابايت إضافية؟",
+      "answer": "الاشتراك عبارة عن خطة ثابتة مع السماحات الفنية المضمنة. لا توجد رسوم منفصلة لكل مصدر أو فاتورة زيادة الاستخدام التلقائي. يتم الاتفاق على التمديد أو تغيير الخطة قبل تطبيقه.",
+      "source": "ar/faq.html#faq-are-we-charged-for-each-source-or-each-additional-gigabyte",
+      "tags": [
+        "charged",
+        "overage",
+        "additional",
+        "supplement",
+        "surcout",
+        "gigabyte",
+        "gigaoctet",
+        "octet",
+        "facture",
+        "depassement"
+      ]
+    },
+    {
+      "id": "faq-is-there-a-sharp-price-jump-after-500-gb",
+      "question": "هل هناك قفزة حادة في الأسعار بعد 500 جيجابايت؟",
+      "answer": "يتطلب الاستخدام الذي يزيد عن 500 جيجابايت شهريًا استخدام Enterprise. تغطي الخطط المنشورة حدود البيانات الشهرية المعلنة: 100 جيجابايت لـStarter، و250 جيجابايت لـTeam، و500 جيجابايت لـGrowth. يبدأ سعر Enterprise بمبلغ 30 ألف دولار شهريًا، باستثناء الضرائب. يتم الاتفاق على السعة والسعر قبل التنشيط؛ لا يتم تطبيق أي رسوم زائدة تلقائية.",
+      "source": "ar/faq.html#faq-is-there-a-sharp-price-jump-after-500-gb",
+      "tags": [
+        "500",
+        "sharp",
+        "cliff",
+        "jump",
+        "basculement",
+        "obligatoire",
+        "force",
+        "forcing",
+        "seuil",
+        "depasser",
+        "depassement",
+        "go",
+        "gb"
+      ]
+    },
+    {
+      "id": "faq-what-happens-if-our-needs-exceed-the-plan",
+      "question": "ماذا يحدث إذا تجاوزت احتياجاتنا الخطة؟",
+      "answer": "اتصل بـ LeanTrace للانتقال إلى الخطة التي تغطي السعة المطلوبة لديك. يتطلب الاستخدام الذي يزيد عن 500 جيجابايت شهريًا استخدام Enterprise. تسجل اتفاقية الخدمة الحدود المطبقة وكيفية التعامل مع الوصول إليها. يتم الاتفاق على السعة والسعر قبل التنشيط؛ لا يتم تطبيق أي رسوم زائدة تلقائية.",
+      "source": "ar/faq.html#faq-what-happens-if-our-needs-exceed-the-plan",
+      "tags": [
+        "exceed",
+        "extension",
+        "extensions",
+        "augmenter",
+        "capacite",
+        "depasser",
+        "depassement",
+        "besoins"
+      ]
+    },
+    {
+      "id": "faq-can-consumers-access-raw-and-silver",
+      "question": "هل يمكن للمستهلكين الوصول إلى Raw وSilver؟",
+      "answer": "نعم. يقرر المسؤول من يمكنه الوصول إلى Raw وSilver وGold، بشكل فردي أو مجتمع، وفقًا لاحتياجات المؤسسة. لا يتم تعيين الوصول تلقائيًا حسب المسمى الوظيفي. يحتفظ Raw بالمدخلات الأصلية، بينما يحتوي Silver على سجلات معدة مقبولة، بينما يوفر Gold مجموعات بيانات الأعمال المنشورة. اختر أذونات الطبقة →",
+      "source": "ar/faq.html#faq-can-consumers-access-raw-and-silver",
+      "tags": [
+        "permissions",
+        "acces",
+        "droits",
+        "autorisation",
+        "raw",
+        "silver",
+        "gold",
+        "admin",
+        "administrateur",
+        "choisit",
+        "who"
+      ]
+    },
+    {
+      "id": "faq-how-long-can-data-access-last",
+      "question": "إلى متى يمكن أن يستمر الوصول إلى البيانات؟",
+      "answer": "لكل طبقة، يختار المسؤول عدم الوصول أو 24 ساعة أو 48 ساعة أو 72 ساعة أو بدون انتهاء الصلاحية. يبدأ الوصول المؤقت الممنوح في الدعوة عندما يقبلها الشخص وينشئ حسابه. إن عمر رابط الدعوة الذي يبلغ 72 ساعة منفصل عن الوصول إلى الطبقة. اقرأ خطوات الوصول →",
+      "source": "ar/faq.html#faq-how-long-can-data-access-last",
+      "tags": [
+        "duration",
+        "duree",
+        "temporaire",
+        "temporary",
+        "expiration",
+        "expire",
+        "24",
+        "48",
+        "72",
+        "hours",
+        "heures",
+        "permanent",
+        "illimite"
+      ]
+    },
+    {
+      "id": "faq-can-an-administrator-change-or-revoke-data-access",
+      "question": "هل يمكن للمسؤول تغيير أو إلغاء الوصول إلى البيانات؟",
+      "answer": "نعم. في الإدارة → الحسابات، اختر المستهلك وحدد تحميل الوصول الحالي. قم بتغيير الطبقات أو الفترات، ثم قم بحفظ الوصول. لا يوجد وصول يلغي الطبقة. تحتفظ الفترات غير المتغيرة بانتهاء صلاحيتها الحالية؛ تمنح مدة إعادة التشغيل 24 أو 48 أو 72 ساعة جديدة. تنطبق عمليات الإلغاء وانتهاء الصلاحية على الجلسات الحالية. إدارة الوصول الحالي →",
+      "source": "ar/faq.html#faq-can-an-administrator-change-or-revoke-data-access",
+      "tags": [
+        "revoke",
+        "revocation",
+        "revoquer",
+        "retirer",
+        "renouveler",
+        "renew",
+        "permissions",
+        "changer",
+        "modifier",
+        "droit",
+        "session"
+      ]
+    },
+    {
+      "id": "faq-can-i-download-data-for-analysis-or-model-training",
+      "question": "هل يمكنني تنزيل البيانات للتحليل أو التدريب على النماذج؟",
+      "answer": "نعم، عندما يمنح المسؤول حق الوصول الأولي أو Silver ذي الصلة. اختر مجموعة البيانات والتشغيل المنشور، وقم بمعاينتها، ثم حدد تنزيل ملف البيانات. يوفر Raw المدخلات الأصلية المحفوظة؛ تحتوي التنزيلات Silver على سجلات مقبولة. تستبعد التنزيلات بيانات اعتماد الاتصال وملفات التكوين. يقرر المسؤول حالة البيانات التي يمكن لكل شخص استخدامها. اتبع خطوات التنزيل →",
+      "source": "ar/faq.html#faq-can-i-download-data-for-analysis-or-model-training",
+      "tags": [
+        "download",
+        "telecharger",
+        "training",
+        "entrainer",
+        "entrainement",
+        "modele",
+        "model",
+        "science",
+        "scientist",
+        "machine",
+        "learning",
+        "analysis"
+      ]
+    },
+    {
+      "id": "faq-can-we-add-accounts-or-change-plans",
+      "question": "هل يمكننا إضافة حسابات أو تغيير الخطط؟",
+      "answer": "نعم. ناقش حسابات المسؤول أو المستهلكين الإضافية أو اتصالات المصدر أو سعة المعالجة التي تحتاجها مع LeanTrace. يتم الاتفاق على السعر وتاريخ سريان النطاق المعدل قبل التغيير.",
+      "source": "ar/faq.html#faq-can-we-add-accounts-or-change-plans",
+      "tags": [
+        "accounts",
+        "comptes",
+        "ajouter",
+        "utilisateurs",
+        "changer",
+        "changement",
+        "plan",
+        "offre",
+        "upgrade"
+      ]
+    },
+    {
+      "id": "faq-does-incoming-volume-alone-determine-performance",
+      "question": "هل الحجم الوارد وحده يحدد الأداء؟",
+      "answer": "لا. يؤثر أيضًا تكرار المعالجة ومسارات العمل المتزامنة وتنسيقات البيانات واستعلامات التحويل على الموارد المطلوبة. يقوم LeanTrace بتحديد نطاق المعالجة والتخزين معك قبل التنشيط، بما في ذلك احتياجات الاحتفاظ.",
+      "source": "ar/faq.html#faq-does-incoming-volume-alone-determine-performance",
+      "tags": [
+        "volume",
+        "throughput",
+        "performance",
+        "debit",
+        "concurrence",
+        "frequence",
+        "formats",
+        "capacity"
+      ]
+    },
+    {
+      "id": "faq-what-does-onboarding-include",
+      "question": "ماذا يشمل الإعداد؟",
+      "answer": "التوثيق والتكوين الموجه للوصول إلى مساحة العمل، واتصالات المصادر المدعومة، وقواعد العمل، وسير عمل النشر الأول. يتضمن برنامج Starter 30 دقيقة من الإعداد الموجه؛ Team 1 ساعة؛ Growth 2 ساعة. هذه جلسات أولية، بمجرد الإعداد. تتضمن Enterprise النطاق الفني وخطة النشر المخصصة.",
+      "source": "ar/faq.html#faq-what-does-onboarding-include",
+      "tags": [
+        "onboarding",
+        "demarrage",
+        "accompagnement",
+        "configuration",
+        "initiale",
+        "session",
+        "installation",
+        "commencer"
+      ]
+    },
+    {
+      "id": "faq-how-many-operations-sessions-are-included-each-month",
+      "question": "كم عدد جلسات العمليات المتضمنة كل شهر؟",
+      "answer": "يشمل Starter الدعم التشغيلي بدون جلسة شهرية مجدولة. يتضمن Team ساعة واحدة شهريًا. يشمل Growth ساعتين شهريًا. تتضمن Enterprise جهة اتصال محددة ومراجعة شهرية للعمليات. هذه الجلسات منفصلة عن الإعداد الأولي.",
+      "source": "ar/faq.html#faq-how-many-operations-sessions-are-included-each-month",
+      "tags": [
+        "operations",
+        "sessions",
+        "mensuel",
+        "mensuelles",
+        "accompagnement",
+        "heures",
+        "formation"
+      ]
+    },
+    {
+      "id": "faq-how-quickly-will-a-human-answer-a-support-request",
+      "question": "ما مدى سرعة استجابة الإنسان لطلب الدعم؟",
+      "answer": "لدى Starter وTeam هدف الاستجابة الأولى وهو 8 ساعات عمل؛ Growth 4 ساعات عمل. يتم تحديد أوقات استجابة Enterprise والتغطية في العقد. ساعات العمل هي من الاثنين إلى الجمعة، من الساعة 09:00 إلى الساعة 18:00 حسب المنطقة الزمنية التعاقدية، باستثناء أيام العطل الرسمية المتفق عليها. هذه هي أهداف الاستجابة البشرية الأولى، وليست أوقات حل مضمونة.",
+      "source": "ar/faq.html#faq-how-quickly-will-a-human-answer-a-support-request",
+      "tags": [
+        "support",
+        "human",
+        "response",
+        "delai",
+        "reponse",
+        "horaires",
+        "aide",
+        "assistance",
+        "contact",
+        "urgence"
+      ]
+    },
+    {
+      "id": "faq-what-changes-with-enterprise",
+      "question": "ما الذي يتغير مع إنتربرايز؟",
+      "answer": "يتضمن Enterprise النطاق الفني وخطة النشر المخصصة وقدرة المعالجة المحجوزة وجهة اتصال محددة ومراجعة شهرية للعمليات. تحدد الاتفاقية حصص الحساب والبيانات، وتكرار المعالجة والتزامن، والاحتفاظ، والنسخ الاحتياطية، والاستعادة، وتغطية الدعم، والتزامات التوفر والاسترداد.",
+      "source": "ar/faq.html#faq-what-changes-with-enterprise",
+      "tags": [
+        "enterprise",
+        "grand",
+        "compte",
+        "grands",
+        "comptes",
+        "contrat",
+        "reserve",
+        "capacite",
+        "scoping",
+        "deployment",
+        "deploiement"
+      ]
+    },
+    {
+      "id": "faq-are-bi-subscriptions-and-destination-database-costs-included",
+      "question": "هل يتم تضمين اشتراكات BI وتكاليف قاعدة البيانات الوجهة؟",
+      "answer": "تغطي الاشتراكات المدرجة خدمة LeanTrace. تعد أدوات BI وقواعد بيانات الوجهة الخارجية خدمات منفصلة. يحدد الاقتراح ترتيبات الاستضافة والوجهة وأي تكاليف خارج اشتراك LeanTrace.",
+      "source": "ar/faq.html#faq-are-bi-subscriptions-and-destination-database-costs-included",
+      "tags": [
+        "external",
+        "destination",
+        "database",
+        "bi",
+        "cost",
+        "included",
+        "cout",
+        "abonnement",
+        "tableau",
+        "powerbi",
+        "facture",
+        "externe"
+      ]
+    },
+    {
+      "id": "faq-which-sources-and-destinations-can-we-connect",
+      "question": "ما هي المصادر والوجهات التي يمكننا الاتصال بها؟",
+      "answer": "يقوم LeanTrace بتوصيل واجهات API CRM والملفات والخلاصات وقواعد البيانات وتخزين الكائنات وتدفقات الرسائل. بالنسبة لمصادقة CRM وترقيم الصفحات والمعالجة المجدولة، اتبع دليل اتصال CRM. تتم مزامنة مجموعات البيانات Gold المنشورة مع الوجهة التي تم تكوينها أثناء تحديد النطاق: يتم تكوين الوجهة السحابية أو خادم Linux المحلي لسير عملك. نقوم بتأكيد الموصل والمصادقة وتنسيق البيانات لمصدرك أثناء تحديد النطاق. راجع نظرة عامة على الحل والعرض التوضيحي لسير العمل.",
+      "source": "ar/faq.html#faq-which-sources-and-destinations-can-we-connect",
+      "tags": [
+        "sources",
+        "destinations",
+        "connections",
+        "connecter",
+        "connecteurs",
+        "connexion",
+        "api",
+        "fichiers",
+        "files",
+        "flux",
+        "streams",
+        "objets",
+        "cloud",
+        "local",
+        "linux",
+        "base",
+        "donnees",
+        "supportees",
+        "supporte",
+        "formats",
+        "format",
+        "supported",
+        "pris",
+        "charge"
+      ]
+    },
+    {
+      "id": "faq-does-our-bi-tool-control-whether-processing-completes",
+      "question": "هل تتحكم أداة BI الخاصة بنا في اكتمال المعالجة؟",
+      "answer": "لا. إن نشر Gold ونقل الوجهة منفصلان عن الوصول إلى BI. تقرأ أداة BI الخاصة بك الوجهة المنشورة بشكل مستقل؛ لا يحتاج المستخدم إلى فتح لوحة معلومات لتشغيل سير العمل الداخلي.",
+      "source": "ar/faq.html#faq-does-our-bi-tool-control-whether-processing-completes",
+      "tags": [
+        "bi",
+        "dashboard",
+        "processing",
+        "bloque",
+        "bloquer",
+        "dependance",
+        "dependant",
+        "production",
+        "publication",
+        "independence",
+        "independant"
+      ]
+    },
+    {
+      "id": "faq-what-does-the-audit-trail-record",
+      "question": "ماذا يسجل مسار التدقيق؟",
+      "answer": "تسجل سجل الوصول والأمان عمليات تسجيل الدخول وعمليات الإغلاق وإلغاء القفل وتغييرات العناوين والعناوين المرفوضة، مع من وماذا ومتى. لا يمكن تحرير الإدخالات أو حذفها من خلال التطبيق. توفر بصمات سلامة البيانات ومصدر سير العمل دليلاً منفصلاً حول الملفات المستلمة والنتائج المنشورة.",
+      "source": "ar/faq.html#faq-what-does-the-audit-trail-record",
+      "tags": [
+        "audit",
+        "access",
+        "trail",
+        "logs",
+        "journal",
+        "securite",
+        "acces",
+        "traces",
+        "lockout",
+        "historique"
+      ]
+    },
+    {
+      "id": "faq-where-are-hosting-retention-and-backup-arrangements-described",
+      "question": "أين يتم وصف ترتيبات الاستضافة والاحتفاظ والنسخ الاحتياطي؟",
+      "answer": "تسجل اتفاقية خدمة العملاء موقع الاستضافة وأذونات الوصول وفترات الاحتفاظ وترتيبات النسخ الاحتياطي وإجراءات الاستعادة والحذف قبل التنشيط. تحدد الاتفاقية البيانات المحتجزة ونطاق النسخ الاحتياطي. انظر معالجة البيانات.",
+      "source": "ar/faq.html#faq-where-are-hosting-retention-and-backup-arrangements-described",
+      "tags": [
+        "retention",
+        "backups",
+        "backup",
+        "restore",
+        "restoration",
+        "sauvegarde",
+        "sauvegardes",
+        "restauration",
+        "conservation",
+        "localisation",
+        "hosting"
+      ]
+    },
+    {
+      "id": "faq-what-remains-our-responsibility",
+      "question": "ماذا تبقى من مسؤوليتنا؟",
+      "answer": "تدير مؤسستك الوصول إلى أنظمة المصدر الخاصة بها، وتحدد قواعد التحقق من صحة الأعمال ومجموعات البيانات التي تريد نشرها، وتدير أدوات BI النهائية. تقوم LeanTrace بتشغيل وصيانة منصة المعالجة المستضافة. تسجل اتفاقية الخدمة مسؤوليات النشر.",
+      "source": "ar/faq.html#faq-what-remains-our-responsibility",
+      "tags": [
+        "responsibility",
+        "responsibilities",
+        "responsabilites",
+        "client",
+        "droits",
+        "business",
+        "rules",
+        "exploitation"
+      ]
+    },
+    {
+      "id": "faq-can-we-evaluate-leantrace-before-subscribing",
+      "question": "هل يمكننا تقييم LeanTrace قبل الاشتراك؟",
+      "answer": "يمكنك مشاهدة العروض التوضيحية للمنتج، وفحص التقارير الهندسية، وتشغيل البيئة التجريبية GitHub المستقل والمجاني. اتصل بـ LeanTrace لمناقشة التقييم باستخدام سير عمل محدد؛ ويتم الاتفاق على نطاقها وشروطها التجارية بشكل منفصل.",
+      "source": "ar/faq.html#faq-can-we-evaluate-leantrace-before-subscribing",
+      "tags": [
+        "evaluate",
+        "evaluation",
+        "essayer",
+        "tester",
+        "essai",
+        "sandbox",
+        "demo",
+        "demonstrations",
+        "decouvrir"
+      ]
+    },
+    {
+      "id": "faq-how-do-we-subscribe-and-how-is-billing-arranged",
+      "question": "كيف نقوم بالاشتراك وكيف يتم ترتيب الفواتير؟",
+      "answer": "اتصل بـ LeanTrace لتزويدك بمصادرك وسير العمل المقصود واحتياجات الحساب وجدولة النشر. يوضح الاقتراح الخطة المحددة ونطاق الخدمة والضرائب المطبقة وجدول الدفع والتنشيط وأي عمل منفصل النطاق. يتم تحديد مدة الاشتراك وشروط التجديد والإلغاء في الاتفاقية.",
+      "source": "ar/faq.html#faq-how-do-we-subscribe-and-how-is-billing-arranged",
+      "tags": [
+        "subscribe",
+        "souscrire",
+        "abonner",
+        "inscription",
+        "facturation",
+        "billing",
+        "payment",
+        "paiement",
+        "contrat",
+        "abonnement",
+        "renouvellement",
+        "resiliation"
+      ]
+    },
+    {
+      "id": "faq-how-are-data-return-and-deletion-handled-when-the-service-ends",
+      "question": "كيف يتم التعامل مع إرجاع البيانات وحذفها عند انتهاء الخدمة؟",
+      "answer": "تحدد اتفاقية الخدمة إعادة البيانات، ونطاق التصدير وتنسيقه، وفترة الاسترداد وإجراءات الحذف، بما في ذلك معالجة النسخ الاحتياطية. ويتم الاتفاق على هذه الترتيبات قبل التنشيط.",
+      "source": "ar/faq.html#faq-how-are-data-return-and-deletion-handled-when-the-service-ends",
+      "tags": [
+        "termination",
+        "exit",
+        "return",
+        "deletion",
+        "supprimer",
+        "suppression",
+        "retour",
+        "restituer",
+        "recuperer",
+        "donnees",
+        "fin",
+        "contrat",
+        "export",
+        "effacer",
+        "effacement",
+        "delete"
+      ]
+    },
+    {
+      "id": "faq-can-we-build-this-internally-instead",
+      "question": "هل يمكننا بناء هذا داخليا بدلا من ذلك؟",
+      "answer": "يتطلب التنفيذ الداخلي التصميم والتكامل والتحقق من الجودة والمصدر وضوابط الوصول والاختبار والنشر والتشغيل المستمر. ولا تغطي تكاليف البرامج والاستضافة سوى جزء من هذا العمل. يفصل مثال البناء مقابل الشراء لدينا بين العمل الأولي والصيانة المتكررة والتكاليف الخارجية بافتراضات واضحة.",
+      "source": "ar/faq.html#faq-can-we-build-this-internally-instead",
+      "tags": [
+        "internal",
+        "diy",
+        "build",
+        "maison",
+        "interne",
+        "reproduire",
+        "reproduction",
+        "developper",
+        "alternative",
+        "alternative",
+        "cout",
+        "assemblage"
+      ]
+    },
+    {
+      "id": "faq-what-evidence-can-our-technical-team-review",
+      "question": "ما هي الأدلة التي يمكن لفريقنا الفني مراجعتها؟",
+      "answer": "يوثق المذكرة التقنية تجربة الاستيعاب لمدة 66 ساعة واختبار تحقق سير العمل المنفصل لمدة 36 ساعة تقريبًا عبر 15 مصدرًا تم تكوينه و22 جدولًا Gold. قام الأخير بالتحقق من 41,533 ملفًا بدون أي أخطاء في السلامة وسجلات الاسترداد بعد توقف الذاكرة. اقرأ نطاق التحقق والنتائج.",
+      "source": "ar/faq.html#faq-what-evidence-can-our-technical-team-review",
+      "tags": [
+        "technical",
+        "evidence",
+        "proofs",
+        "reports",
+        "technique",
+        "preuves",
+        "rapport",
+        "rapports",
+        "qualification",
+        "fichier",
+        "fichiers",
+        "verifier",
+        "tests"
+      ]
+    },
+    {
+      "id": "faq-how-do-we-connect-our-crm",
+      "question": "كيف يمكننا ربط CRM لدينا؟",
+      "answer": "قم أولاً بحفظ الوصول المطلوب في المصادر → الاتصالات. ثم افتح المصادر → مصدر جديد، وحدد CRM، وأدخل عنوان URL لاستعلام HTTPS واختر هذا الاتصال المحفوظ. قم بتكوين الطلب وترقيم الصفحات ومسار سجلات JSON لAPI، واجلب عينة وراجع أعمدتها ومفتاح السجل قبل إنشاء المصدر. في المصادر → عمليات التشغيل المجدولة، قم بتمكين الاستخراج ومعالجة Silver. قم بتكوين قواعد العمل في Silver واحفظ النموذج Gold مع جدولة النشر الخاص به. اتبع خطوات اتصال CRM →",
+      "source": "ar/faq.html#faq-how-do-we-connect-our-crm",
+      "tags": [
+        "crm",
+        "connect",
+        "connecter",
+        "branchement",
+        "connexion",
+        "oauth",
+        "token",
+        "jeton",
+        "pagination",
+        "salesforce",
+        "api",
+        "authentication",
+        "authentification",
+        "brancher",
+        "raccorder"
+      ]
+    },
+    {
+      "id": "faq-has-crm-ingestion-been-tested",
+      "question": "هل تم اختبار استيعاب CRM؟",
+      "answer": "نعم. نفّذ اختبار التحقق المباشر لـ Salesforce API بمعالجة 500 شركة و1,000 جهة اتصال و1,000 فرصة عبر 13 صفحة لAPI. نفّذت جداول المصدر الزمنية استقبال Raw ومعالجة Silver؛ نشر جدولة Gold ثلاثة جداول أعمال. لم يكن لدى كلا العلاقتين لبُعد الشركة أي سجلات معزولة. أعاد استعلام Gold SQL كافة الفرص البالغ عددها 1,000 فرصة. اقرأ ملخص تحقق CRM →",
+      "source": "ar/faq.html#faq-has-crm-ingestion-been-tested",
+      "tags": [
+        "crm",
+        "salesforce",
+        "client",
+        "clients",
+        "contact",
+        "contacts",
+        "opportunites",
+        "opportunities",
+        "tested",
+        "teste",
+        "qualification",
+        "pagination",
+        "13",
+        "2500"
+      ]
+    },
+    {
+      "id": "faq-what-does-leantrace-not-replace",
+      "question": "ما الذي يغطيه LeanTrace؟",
+      "answer": "يدير LeanTrace مصدره الخاص، ويقوم بجدولة Silver وGold وينشر إلى وجهة تم تكوينها. تظل الأنظمة المصدر وقاعدة البيانات الوجهة واشتراكات BI خدمات منفصلة؛ يقوم LeanTrace بتشغيل طبقة المعالجة والمصدر بينهما.",
+      "source": "ar/faq.html#faq-what-does-leantrace-not-replace",
+      "tags": [
+        "cover",
+        "covers",
+        "coverage",
+        "scope",
+        "perimetre",
+        "couvre",
+        "couverture",
+        "fonctionnalites",
+        "responsabilites",
+        "workflow",
+        "processing",
+        "traitement"
+      ]
+    },
+    {
+      "id": "faq-can-leantrace-handle-12-tb-per-month",
+      "question": "هل يستطيع LeanTrace التعامل مع 12 تيرابايت شهريًا؟",
+      "answer": "تتضمن الخطط المنشورة 100 جيجابايت و250 جيجابايت و500 جيجابايت من البيانات الواردة شهريًا. يعد سير العمل الذي يبلغ 12 تيرابايت شهريًا خارج تلك المسموحات المنشورة ويتطلب تحديد نطاق Enterprise. مطلوب Enterprise أكثر من 500 جيجابايت شهريا. يتم الاتفاق على مظروف المعالجة والتخزين وترتيبات الاحتفاظ والسعر قبل التنشيط؛ لا يتم تطبيق أي رسوم زائدة تلقائية.",
+      "source": "ar/faq.html#faq-can-leantrace-handle-12-tb-per-month",
+      "tags": [
+        "12",
+        "tb",
+        "to",
+        "terabyte",
+        "teraoctet",
+        "teraoctets",
+        "volume",
+        "gros",
+        "grand",
+        "month",
+        "mois",
+        "mensuel",
+        "allowance",
+        "quota",
+        "limite"
+      ]
+    },
+    {
+      "id": "faq-what-happens-if-the-operator-is-unavailable",
+      "question": "ماذا يحدث إذا كان المشغل غير متوفر؟",
+      "answer": "تستضيف LeanTrace المنصة وتديرها. تسجل اتفاقية الخدمة تغطية الدعم وأهداف الاستجابة والنسخ الاحتياطي والتزامات الاستعادة والتوفر؛ تتضمن Enterprise جهة اتصال محددة ومراجعة شهرية للعمليات. يظل الكود المصدري لإطار العمل خاصًا ولا يتم تقديم الاستضافة الذاتية. يمكن مزامنة اللقطات Gold المنشورة مع الوجهة التي تم تكوينها، وتقوم أدوات BI بقراءة تلك الوجهة بشكل مستقل عن النظام الأساسي للمعالجة.",
+      "source": "ar/faq.html#faq-what-happens-if-the-operator-is-unavailable",
+      "tags": [
+        "operator",
+        "operateur",
+        "unavailable",
+        "indisponible",
+        "continuity",
+        "continuite",
+        "panne",
+        "incident",
+        "backup",
+        "sauvegarde",
+        "restore",
+        "restauration",
+        "availability",
+        "disponibilite",
+        "named",
+        "contact",
+        "passe",
+        "disparait",
+        "disparition",
+        "faillite",
+        "fermeture",
+        "cessation"
+      ]
+    },
+    {
+      "id": "faq-how-should-the-measured-results-be-cited",
+      "question": "كيف ينبغي الاستشهاد بالنتائج المقاسة؟",
+      "answer": "اذكر تجربتين منفصلتين. غطت تجربة العرض التي مدتها 66 ساعة ثلاث واجهات API العامة وعمليات تسليم الرسائل المحاكاة؛ ارتفعت عملية RSS من 34.8 ميجا بايت في البداية إلى 43.8 ميجا بايت خلال الساعة الأولى وبقيت بين 43.8 و45.3 ميجا بايت حتى 65 ساعة و57 دقيقة. نفّذ اختبار التحقق المنفصل الذي استغرق حوالي 36 ساعة بتكوين 15 مصدرًا عامًا ونشر 22 جدولًا Gold والتحقق من 41,533 ملفًا بدون أي أخطاء في السلامة وتم استردادها من محطتي توقف للذاكرة في 12 و13 ثانية. اقرأ المذكرة التقنية لكل نطاق.",
+      "source": "ar/faq.html#faq-how-should-the-measured-results-be-cited",
+      "tags": [
+        "cite",
+        "citer",
+        "citation",
+        "measured",
+        "mesure",
+        "result",
+        "resultats",
+        "66",
+        "36",
+        "rss",
+        "memory",
+        "memoire",
+        "41533",
+        "41",
+        "533",
+        "files",
+        "fichiers",
+        "report",
+        "rapport"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,34 @@
   const id = 'G-2TW1D5FQ9Y';
   const key = 'leantrace-analytics-choice-v1';
   const lifetime = 180 * 24 * 60 * 60 * 1000;
+  const language = document.documentElement?.lang || 'en';
+  const copy = {
+    en: {
+      title: 'Your analytics choice.',
+      body: 'May we use Google Analytics to measure page visits and successful contact requests? Optional analytics stays off until you accept.',
+      learn: 'Learn more', accept: 'Accept', refuse: 'Refuse', settings: 'Analytics preferences'
+    },
+    fr: {
+      title: 'Votre choix analytique.',
+      body: "Pouvons-nous utiliser Google Analytics pour mesurer les visites et les demandes de contact réussies ? L'analyse optionnelle reste désactivée tant que vous n'acceptez pas.",
+      learn: 'En savoir plus', accept: 'Accepter', refuse: 'Refuser', settings: 'Préférences analytiques'
+    },
+    ar: {
+      title: 'اختيارك للتحليلات.',
+      body: 'هل نستخدم Google Analytics لقياس زيارات الصفحات وطلبات الاتصال الناجحة؟ تبقى التحليلات الاختيارية معطّلة حتى الموافقة.',
+      learn: 'اعرف المزيد', accept: 'أوافق', refuse: 'أرفض', settings: 'تفضيلات التحليلات'
+    }
+  }[language] || {
+    title: 'Your analytics choice.',
+    body: 'May we use Google Analytics to measure page visits and successful contact requests? Optional analytics stays off until you accept.',
+    learn: 'Learn more', accept: 'Accept', refuse: 'Refuse', settings: 'Analytics preferences'
+  };
+  const policyHref = language === 'en' ? 'policies.html#analytics' : language + '/policies.html#analytics';
   let accepted = false;
   let loaded = false;
   let previousFocus;
   const production = location.hostname === 'leantrace.org' || location.hostname === 'www.leantrace.org';
+
   function readChoice() {
     try {
       const choice = JSON.parse(localStorage.getItem(key));
@@ -15,6 +39,7 @@
         ? choice.value : null;
     } catch { return null; }
   }
+
   function clearCookies() {
     for (const cookie of document.cookie.split(';')) {
       const name = cookie.trim().split('=')[0];
@@ -24,6 +49,7 @@
       }
     }
   }
+
   function start() {
     if (!production || loaded) return;
     loaded = true;
@@ -50,11 +76,13 @@
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
     document.head.append(script);
   }
+
   const banner = document.createElement('section');
   banner.className = 'analytics-consent';
   banner.setAttribute('role', 'region');
   banner.setAttribute('aria-labelledby', 'analytics-consent-title');
-  banner.innerHTML = '<div><h2 id="analytics-consent-title">Your analytics choice.</h2><p>May we use Google Analytics to measure page visits and successful contact requests? Optional analytics stays off until you accept. <a href="policies.html#analytics">Learn more</a></p></div><div class="analytics-consent-actions"><button type="button" data-choice="accepted">Accept</button><button type="button" data-choice="refused">Refuse</button></div>';
+  banner.innerHTML = `<div><h2 id="analytics-consent-title">${copy.title}</h2><p>${copy.body} <a href="${policyHref}">${copy.learn}</a></p></div><div class="analytics-consent-actions"><button type="button" data-choice="accepted">${copy.accept}</button><button type="button" data-choice="refused">${copy.refuse}</button></div>`;
+
   function choose(value) {
     accepted = value === 'accepted';
     try { localStorage.setItem(key, JSON.stringify({ value, at: Date.now() })); } catch { /* Current-page choice still applies. */ }
@@ -63,25 +91,27 @@
     else {
       window['ga-disable-' + id] = true;
       clearCookies();
-      // Stop already-loaded Google code and discard pending events after withdrawal.
       if (loaded) { location.reload(); return; }
     }
     if (previousFocus) previousFocus.focus();
   }
+
   banner.querySelectorAll('[data-choice]').forEach(button => {
     button.addEventListener('click', () => choose(button.dataset.choice));
   });
   document.body.append(banner);
+
   const settings = document.createElement('button');
   settings.type = 'button';
   settings.className = 'analytics-settings';
-  settings.textContent = 'Analytics preferences';
+  settings.textContent = copy.settings;
   settings.addEventListener('click', () => {
     previousFocus = document.activeElement;
     banner.hidden = false;
     banner.querySelector('button').focus();
   });
   (document.querySelector('footer') || document.body).append(settings);
+
   const choice = readChoice();
   accepted = choice === 'accepted';
   banner.hidden = choice !== null;

@@ -1,18 +1,243 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://leantrace.org/</loc><priority>1.0</priority></url>
-  <url><loc>https://leantrace.org/solution.html</loc><priority>0.9</priority></url>
-  <url><loc>https://leantrace.org/demo.html</loc><priority>0.9</priority></url>
-  <url><loc>https://leantrace.org/verified-behavior.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/engineering.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/sandbox.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/about.html</loc><priority>0.7</priority></url>
-  <url><loc>https://leantrace.org/faq.html</loc><priority>0.7</priority></url>
-  <url><loc>https://leantrace.org/pricing.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/contact.html</loc><priority>0.6</priority></url>
-  <url><loc>https://leantrace.org/policies.html</loc><priority>0.4</priority></url>
-  <url><loc>https://leantrace.org/user-guide.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/getting-started.html</loc><priority>0.8</priority></url>
-  <url><loc>https://leantrace.org/build-or-buy.html</loc><priority>0.7</priority></url>
-  <url><loc>https://leantrace.org/partners.html</loc><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://leantrace.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/solution.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/solution.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/solution.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/solution.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/solution.html"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/solution.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/solution.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/pricing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/pricing.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/pricing.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/pricing.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/about.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/about.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/about.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/about.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/contact.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/contact.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/contact.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/partners.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/partners.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/partners.html"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/partners.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/partners.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/faq.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/faq.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/faq.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/engineering.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/engineering.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/engineering.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/engineering.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/getting-started.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/getting-started.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/getting-started.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/getting-started.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/getting-started.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/getting-started.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/getting-started.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/build-or-buy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/build-or-buy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/build-or-buy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/build-or-buy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/build-or-buy.html"/>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/build-or-buy.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/build-or-buy.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/sandbox.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/sandbox.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/sandbox.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/sandbox.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/sandbox.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/sandbox.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/sandbox.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/demo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/demo.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/demo.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/demo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/demo.html"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/demo.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/demo.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/verified-behavior.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/verified-behavior.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/verified-behavior.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/verified-behavior.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/verified-behavior.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/verified-behavior.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/verified-behavior.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/user-guide.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/user-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/user-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/user-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/user-guide.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/user-guide.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/user-guide.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/policies.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://leantrace.org/policies.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/policies.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/policies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://leantrace.org/policies.html"/>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/fr/policies.html</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://leantrace.org/ar/policies.html</loc>
+    <priority>0.3</priority>
+  </url>
 </urlset>

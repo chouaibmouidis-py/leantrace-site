@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preuve LeanTrace : ingestion séparée de 66 heures et essais de bout en bout d&#x27;environ 36 heures, intégrité des fichiers stockés, récupération automatique et résultats BI vérifiés.">
+  <title>Comportement vérifié — LeanTrace</title>
+  <link rel="icon" href="../logo.png">
+  <link rel="stylesheet" href="../style.css?v=3">
+  <script src="../menu.js?v=4" defer></script>
+  <link rel="canonical" href="https://leantrace.org/fr/verified-behavior.html">
+  <link rel="stylesheet" href="../assistant.css">
+  <script type="module" src="../assistant.mjs"></script>
+  <link rel="stylesheet" href="../analytics.css?v=1">
+  <script src="../analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="../lang-switcher.css">
+  <script src="../lang-switcher.js" defer></script>
+  <link rel="alternate" hreflang="en" href="https://leantrace.org/verified-behavior.html">
+  <link rel="alternate" hreflang="fr" href="https://leantrace.org/fr/verified-behavior.html">
+  <link rel="alternate" hreflang="ar" href="https://leantrace.org/ar/verified-behavior.html">
+  <link rel="alternate" hreflang="x-default" href="https://leantrace.org/verified-behavior.html">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="../logo.png" width="38" height="38" alt="">LeanTrace</a>
+    <div class="header-end">
+      <div class="lang-switcher" data-page="verified-behavior">
+        <button class="lang-trigger" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <span class="globe" aria-hidden="true">🌐</span>
+          <span>Français</span>
+        </button>
+        <div class="lang-dropdown" role="listbox"></div>
+      </div>
+      <button class="menu-trigger" type="button" aria-haspopup="dialog" aria-controls="site-menu">
+      Menu <span aria-hidden="true">☰</span>
+      </button>
+    </div>
+  </header>
+  <dialog id="site-menu" class="site-menu" aria-labelledby="menu-title">
+    <div class="menu-panel">
+      <div class="menu-heading">
+        <h2 id="menu-title">Menu</h2>
+        <form method="dialog">
+          <button type="submit" class="menu-close" aria-label="Fermer le menu" autofocus><span aria-hidden="true">×</span></button>
+        </form>
+      </div>
+      <nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
+<a href="solution.html">Solution</a>
+<a href="verified-behavior.html" aria-current="page">Preuves</a>
+<a href="engineering.html">Dossier technique</a>
+<a href="demo.html">Démo</a>
+<a href="getting-started.html">Démarrer</a>
+<a href="user-guide.html">Guide utilisateur</a>
+<a href="pricing.html">Tarifs</a>
+<a href="faq.html">FAQ</a>
+<a href="build-or-buy.html">Faire ou acheter</a>
+<a href="partners.html">Partenaires</a>
+<a href="about.html">À propos</a>
+<a href="contact.html">Contact</a></nav>
+    </div>
+  </dialog>
+  <main>
+    <section class="page">
+      <h1 id="verified-title">Comportement vérifié</h1>
+      <p>Preuves mesurées pour le flux de travail hébergé : collecte, contrôles de qualité, publication, récupération et provenance BI.</p><div class="actions"><a href="#ingestion-endurance">Comparez les campagnes d'endurance ↓</a><a href="#business-model-verification">Voir le modèle métier et les résultats BI ↓</a></div>
+    </section>
+    <ul class="layers" aria-label="Couches de données">
+      <li><h2>Raw</h2><p>Conservez les données sources telles que reçues.</p></li>
+      <li><h2>Silver</h2><p>Standardisez les enregistrements et vérifiez les clés et les relations configurées.</p></li>
+      <li><h2>Gold</h2><p>Publiez des ensembles de données que les consommateurs pourront interroger en SQL.</p></li>
+    </ul>
+    <section class="evidence" aria-labelledby="publication-checks">
+      <h2 id="publication-checks">Contrôles d’intégrité et de publication</h2>
+      <div class="evidence-grid">
+        <dl class="guarantees">
+          <div><dt>Intégrité Raw</dt><dd>LeanTrace préserve les octets d'origine et enregistre leur empreinte numérique SHA-256.</dd></div>
+          <div><dt>Publication du fichier atomique</dt><dd>LeanTrace remplace la destination uniquement une fois le nouveau fichier terminé. Dans les scénarios d'échec testés, le fichier précédent est conservé.</dd></div>
+          <div><dt>relecture du flux de messages</dt><dd>La relecture d'un enregistrement de flux de messages à la même position avec des octets identiques réutilise le fichier Raw existant. Des octets en conflit laissent la livraison non confirmée.</dd></div>
+          <div><dt>Rejet explicite</dt><dd>Sans contrat métier actif, les clés primaires manquantes bloquent Silver jusqu'à ce qu'une nouvelle tentative explicite les conserve comme rejets. Avec un contrat actif, les lignes de clé manquante sont mises en quarantaine tandis que les enregistrements acceptés continuent.</dd></div>
+        </dl>
+        <figure>
+          <a href="../prepare-silver.png">
+            <img src="../prepare-silver.png" width="624" height="344" loading="lazy" alt="Écran d&#x27;administration LeanTrace : Prepare Silver arrête la publication car order_id est manquant et propose une nouvelle tentative qui conserve les lignes exclues comme rejets.">
+          </a>
+          <figcaption>Dans la démo, Silver renvoie HTTP 409 lorsqu'un identifiant de commande est manquant. L'administrateur peut réessayer explicitement et conserver la ligne rejetée pour examen.</figcaption>
+        </figure>
+      </div>
+<h2 id="business-model-verification">Modèle métier et vérification BI</h2><p>Le flux de travail métier teste les faits, les dimensions et leurs relations, avec une publication Gold automatique. Tableau affiche les résultats dans plus de 700 000 enregistrements métier. Chaque groupe affiché correspond à une requête de destination indépendante ; les vérifications des relations n'ont trouvé aucune clé de dimension en double ni aucune référence orpheline.</p><p>La vue de trace Tableau connecte le nombre de lignes de commande observé à son identifiant d'exécution Gold et à son SHA-256 complet. Le hachage a été recalculé à partir du fichier Gold publié et correspondait aux métadonnées du manifeste et de la destination. La vue des preuves de vente jointes affiche en outre les ventes, les clients et les produits avec les empreintes numériques distinctes de leurs trois fichiers Gold. Il s’agit d’empreintes numériques de fichiers, ainsi que de lignes commerciales et de décomptes BI vérifiés séparément.</p><p><a href="demo.html#enterprise-workflow">Regardez le flux de travail métier vérifié →</a> · <a href="user-guide.html#inspect-a-gold-fingerprint-in-bi">Inspecter la trace →</a></p><h2>Portée de la vérification</h2>
+      <p>Les contrôles du flux de messages couvrent les exécutions limitées, la relecture de livraisons identiques et les transferts de points de contrôle planifiés à l'aide de messages simulés. L'essai d'application des 13 et 14 décembre a également utilisé un courtier de messages et des producteurs de flux.</p>
+      <p>Le <a href="sandbox.html">bac à sable public</a> reproduit les contrôles d'en-tête, de rejet et de résultat vide sélectionnés sur les mesures de la machine. Il ne couvre pas les connecteurs réseau, le flux de messages ni l'espace de travail administrateur.</p>
+    </section>
+
+    <section class="evidence" id="ingestion-endurance"><p class="eyebrow">DEUX ESSAIS CLOUD</p><h2>Collecte, traitement et valorisation.</h2><p>Un essai de collecte de 66 heures a vérifié la réception régulière de trois API publiques et des diffusions de flux simulées. La validation séparée de bout en bout d'environ 36 heures a configuré 15 sources publiques et publié 22 tables Gold, avec transferts de destination. Sa fenêtre d'événement source était de 35 h 12 min 36 s ; le document d'ingénierie enregistre les fenêtres d'étape individuelles.</p><p>Dans l’essai du pipeline, l’application a redémarré après l’arrêt des deux mémoires. Les vérifications finales ont vérifié 41 533 fichiers et les liens de provenance Raw → Silver → Gold, sans aucune erreur d'intégrité détectée.</p>
+      <div class="pricing-table-wrap" role="region" aria-label="Résultats mesurés, deux essais distincts" tabindex="0"><table class="pricing-table"><caption>Deux essais distincts ; citer les séparément</caption><thead><tr><th scope="col">Essai</th><th scope="col">Portée</th><th scope="col">Résultat mesuré</th></tr></thead><tbody><tr><th scope="row">Essai d'ingestion de 66 heures</th><td>Trois API publiques et livraisons de messages simulées ; processus unique</td><td>Le Process RSS est passé de 34,8 Mio au démarrage à 43,8 Mio au cours de la première heure, puis est resté entre 43,8 et 45,3 Mio jusqu'à 65 h 57 min.</td></tr><tr><th scope="row">Validation complète d'environ 36 heures</th><td>15 sources publiques configurées ; 22 tables Gold publiées ; Raw → Silver → Gold → Destination</td><td>41 533 fichiers vérifiés ; zéro erreur d'intégrité ; deux arrêts de mémoire ; récupération automatique en 12 et 13 secondes ; plus de 3,3 millions de enregistrements acceptés par NYC Taxi.</td></tr></tbody></table></div>
+      <a class="text-link" href="engineering.html">Lire les deux essais et leurs résultats →</a></section>
+  <section class="evidence" id="crm-qualification"><p class="eyebrow">CRM / WORKFLOW VÉRIFIÉ</p><h2>Des enregistrements CRM aux tables métier publiées.</h2><p>Une validation API Salesforce en direct a traité 2 500 enregistrements sur 13 pages : entreprises, contacts et opportunités. Les planifications sources ont effectué une réception Raw et un traitement Silver sans aucune ligne rejetée. La planification Gold a publié trois tables métier, avec deux relations avec la dimension entreprise et aucun enregistrement orphelin.</p><p>Une requête Gold SQL joignant les opportunités aux entreprises a renvoyé les 1 000 opportunités. Cette validation vérifie la collecte, la pagination et le traitement planifié Raw → Silver → Gold de l'API CRM.</p><a href="user-guide.html#connect-a-crm">Suivez la connexion CRM illustrée →</a> · <a href="faq.html#faq-has-crm-ingestion-been-tested">Lire la réponse CRM →</a></section><section class="page" id="recorded-workflow"><p class="eyebrow">FLUX DE TRAVAIL DE PRODUIT ENREGISTRÉ</p><h2>Sources réelles, accès Gold et BI publiés.</h2><p>L'enregistrement des données publiques montre les planifications sources, les conversions Silver versionnées et les règles métier, les identifiants d'exécution réels, les notifications de quarantaine et la synchronisation des bases de données. L'espace de travail capturé comporte 15 sources configurées et 22 tables Gold publiées ; ces décomptes décrivent différentes étapes du flux de travail.</p><p>BI affiche le réel <code>gold.noaa_alerts</code> table via une connexion cloud en direct : 13 champs et 668 lignes au moment de la capture. L'enregistrement montre l'accès au cloud et une destination locale distincte. Sélectionnez le connecteur correspondant à votre base de données locale ou cloud.</p><p>L'enregistrement montre le flux de travail opérationnel. Le journal des transferts enregistre les opérations de destination et se distingue de l'historique des données conservées.</p><a class="text-link" href="demo.html">Regardez les flux de travail enregistrés →</a></section><section class="evidence" id="resource-management"><p class="eyebrow">GESTION DES RESSOURCES</p><h2>Donnez à chaque opération sa part.</h2><p>Les lectures de Gold utilisent de petits lots sans lectures spéculatives. Les transferts locaux et cloud réservent la capacité du profil sélectionné, attendent lorsqu'il est occupé et libèrent leur réservation lorsqu'ils sont terminés. Cela coordonne les transferts avec l'ingestion et le calcul tout en gardant la publication Gold séparée de l'accès BI.</p><a class="text-link" href="engineering.html#resource-management">Lire la mise à jour technique →</a></section></main>
+  <footer><span>LeanTrace</span><a href="partners.html">Partenaires</a><a href="policies.html#data">Traitement des données</a><a href="policies.html#privacy">Confidentialité</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+</body>
+</html>
