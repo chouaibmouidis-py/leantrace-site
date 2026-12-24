@@ -511,7 +511,7 @@
     {
       "id": "faq-what-are-the-subscription-prices",
       "question": "What are the subscription prices?",
-      "answer": "Starter is $2,000/month ($24,000/year), Team $4,500/month ($54,000/year) and Growth $7,000/month ($84,000/year). Enterprise starts at $30,000/month ($360,000/year) with a tailored quote. Subscriptions are billed annually in one payment. The annual subscription is fixed for the initial term; it may be revised at renewal under the conditions stated in the service agreement. Prices are in USD excluding taxes. Compare all plans and included services .",
+      "answer": "Starter is $2,000/month ($24,000/year), Team $4,500/month ($54,000/year) and Growth $7,000/month ($84,000/year). Enterprise is priced on a tailored quote. Subscriptions are billed annually in one payment. The annual subscription is fixed for the initial term; it may be revised at renewal under the conditions stated in the service agreement. Prices are in USD excluding taxes. Compare all plans and included services .",
       "source": "faq.html#faq-what-are-the-subscription-prices",
       "tags": [
         "pricing",
@@ -632,7 +632,7 @@
     {
       "id": "faq-what-are-the-technical-limits",
       "question": "What are the technical limits?",
-      "answer": "Starter includes up to 5 connected sources, 10 published Gold tables and 100 GB of incoming data per month. Team includes 10 sources, 20 Gold tables and 250 GB/month. Growth includes 15 sources, 30 Gold tables and 500 GB/month. Enterprise allowances are specified in the agreement.",
+      "answer": "Starter includes up to 5 connected sources, 15 published Gold tables and 100 GB of incoming data per month. Team includes 10 sources, 20 Gold tables and 250 GB/month. Growth includes 15 sources, 30 Gold tables and 500 GB/month. Enterprise allowances are specified in the agreement.",
       "source": "faq.html#faq-what-are-the-technical-limits",
       "tags": [
         "limits",
@@ -670,7 +670,7 @@
     {
       "id": "faq-is-there-a-sharp-price-jump-after-500-gb",
       "question": "Is there a sharp price jump after 500 GB?",
-      "answer": "Usage above 500 GB per month requires Enterprise. Published plans cover their stated monthly data allowances: 100 GB for Starter, 250 GB for Team and 500 GB for Growth. Enterprise starts at $30,000 per month, excluding taxes. Capacity and price are agreed before activation; no automatic overage charge applies.",
+      "answer": "Usage above 500 GB per month requires Enterprise. Published plans cover their stated monthly data allowances: 100 GB for Starter, 250 GB for Team and 500 GB for Growth. Enterprise is priced on a tailored quote, excluding taxes. Capacity and price are agreed before activation; no automatic overage charge applies.",
       "source": "faq.html#faq-is-there-a-sharp-price-jump-after-500-gb",
       "tags": [
         "500",

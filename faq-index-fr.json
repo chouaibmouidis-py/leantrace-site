@@ -513,7 +513,7 @@
     {
       "id": "faq-what-are-the-subscription-prices",
       "question": "Quels sont les tarifs d'abonnement ?",
-      "answer": "Le Starter coûte 2 000 $/mois (24 000 $/an), Team 4 500 $/mois (54 000 $/an) et Growth 7 000 $/mois (84 000 $/an). Enterprise commence à 30 000 $/mois (360 000 $/an) avec un devis sur mesure. Les abonnements sont facturés annuellement en un seul versement. L'abonnement annuel est fixe pour la durée initiale ; il pourra être révisé lors du renouvellement dans les conditions précisées dans le contrat de prestation. Les prix sont en USD hors taxes. Comparez tous les forfaits et services inclus.",
+      "answer": "Le Starter coûte 2 000 $/mois (24 000 $/an), Team 4 500 $/mois (54 000 $/an) et Growth 7 000 $/mois (84 000 $/an). Enterprise fait l'objet d'un devis sur mesure. Les abonnements sont facturés annuellement en un seul versement. L'abonnement annuel est fixe pour la durée initiale ; il pourra être révisé lors du renouvellement dans les conditions précisées dans le contrat de prestation. Les prix sont en USD hors taxes. Comparez tous les forfaits et services inclus.",
       "source": "fr/faq.html#faq-what-are-the-subscription-prices",
       "tags": [
         "pricing",
@@ -634,7 +634,7 @@
     {
       "id": "faq-what-are-the-technical-limits",
       "question": "Quelles sont les limites techniques ?",
-      "answer": "Starter comprend jusqu'à 5 sources connectées, 10 tables Gold publiées et 100 Go de données entrantes par mois. Team comprend 10 sources, 20 tables Gold et 250 Go/mois. Growth comprend 15 sources, 30 tables Gold et 500 Go/mois. Les quotas d'Enterprise sont précisés dans l'accord.",
+      "answer": "Starter comprend jusqu'à 5 sources connectées, 15 tables Gold publiées et 100 Go de données entrantes par mois. Team comprend 10 sources, 20 tables Gold et 250 Go/mois. Growth comprend 15 sources, 30 tables Gold et 500 Go/mois. Les quotas d'Enterprise sont précisés dans l'accord.",
       "source": "fr/faq.html#faq-what-are-the-technical-limits",
       "tags": [
         "limits",
@@ -672,7 +672,7 @@
     {
       "id": "faq-is-there-a-sharp-price-jump-after-500-gb",
       "question": "Y a-t-il une forte hausse des prix après 500 Go ?",
-      "answer": "Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Les forfaits publiés couvrent leurs quotas mensuels de données indiqués : 100 Go pour Starter, 250 Go pour Team et 500 Go pour Growth. Enterprise commence à 30 000 $ par mois, hors taxes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique.",
+      "answer": "Une utilisation supérieure à 500 Go par mois nécessite Enterprise. Les forfaits publiés couvrent leurs quotas mensuels de données indiqués : 100 Go pour Starter, 250 Go pour Team et 500 Go pour Growth. Enterprise fait l'objet d'un devis sur mesure, hors taxes. La capacité et le prix sont convenus avant l'activation ; aucun frais de dépassement automatique ne s’applique.",
       "source": "fr/faq.html#faq-is-there-a-sharp-price-jump-after-500-gb",
       "tags": [
         "500",

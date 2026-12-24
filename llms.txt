@@ -40,10 +40,10 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 
 | Plan | Monthly equivalent | Annual subscription | Administrators | Consumers | Connected sources | Published Gold tables | Incoming data per month |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Starter | $2,000/month | $24,000/year | 2 | 10 | 5 | 10 | 100 GB |
+| Starter | $2,000/month | $24,000/year | 2 | 10 | 5 | 15 | 100 GB |
 | Team | $4,500/month | $54,000/year | 3 | 20 | 10 | 20 | 250 GB |
 | Growth | $7,000/month | $84,000/year | 5 | 50 | 15 | 30 | 500 GB |
-| Enterprise | From $30,000/month | From $360,000/year, tailored quote | Custom | Custom | Custom | Custom | Custom |
+| Enterprise | Tailored quote | Tailored quote | Custom | Custom | Custom | Custom | Custom |
 
 - Prices exclude taxes. The annual subscription is paid once a year in one payment.
 - The annual subscription is fixed for the initial term; it may be revised at renewal under the conditions stated in the service agreement.
@@ -59,7 +59,7 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 - Source of truth: https://leantrace.org/partners.html
 - Open to everyone (any individual or organization), non-exclusive; no territory is granted.
 - The referral commission applies to the first annual subscription, excluding taxes, actually received and retained by LeanTrace, when a company introduced by the referrer becomes a customer.
-- Rates: Starter 10% ($2,400 on the published $24,000 annual subscription); Team 10% ($5,400 on $54,000); Growth 7% ($5,880 on $84,000); Enterprise 5% (on the annual subscription agreed with the customer; from $18,000 on the published $360,000 starting annual subscription).
+- Rates: Starter 10% ($2,400 on the published $24,000 annual subscription); Team 10% ($5,400 on $54,000); Growth 7% ($5,880 on $84,000); Enterprise 5% (on the annual subscription agreed with the customer).
 - Eligible customers are new companies: not existing LeanTrace customers and not already in active discussion with LeanTrace. The introduction is registered and confirmed in writing before it counts.
 - Commission is paid in one payment within 30 days after the first annual subscription is received in full and the partner's invoice is received. No commission is due on renewals, later additions or options outside the published plan. If the first annual subscription is refunded or cancelled, the commission is adjusted or repaid on the same basis.
 - Partners have no authority to negotiate, quote, sign or commit on behalf of LeanTrace. The service agreement is between LeanTrace and the customer. These published terms apply to each registered introduction.

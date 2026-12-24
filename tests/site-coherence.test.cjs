@@ -112,8 +112,17 @@ test('referral amounts match annualized public prices and the advertised rates',
  const rates={Starter:10,Team:10,Growth:7,Enterprise:5};
  assert.equal(rows.length,4);
  for(const [plan,annual,rate,commission] of rows){
-  const price=Number(offers.find(offer=>offer.name===plan).price)*12;
   const amount=value=>Number(value.replace(/[^\d.]/g,''));
+  if(plan==='Enterprise'){
+   // Enterprise is priced on a tailored quote: no published price, only the rate.
+   assert.equal(offers.find(offer=>offer.name===plan).price,undefined,'Enterprise has no published price');
+   assert.equal(annual,'Agreed in the contract');
+   assert.equal(amount(rate),rates[plan],plan+' rate');
+   assert.equal(commission,'5% of the signed subscription');
+   assert.ok(read('llms.txt').includes('Enterprise 5% (on the annual subscription agreed with the customer).'),plan+' public summary');
+   continue;
+  }
+  const price=Number(offers.find(offer=>offer.name===plan).price)*12;
   assert.equal(amount(annual),price,plan+' annual price');
   assert.equal(amount(rate),rates[plan],plan+' rate');
   assert.equal(amount(commission),price*rates[plan]/100,plan+' commission');
