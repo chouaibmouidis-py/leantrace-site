@@ -62,7 +62,7 @@ test('French and Arabic versions exist for every public page and stay self-consi
    assert.ok(html.includes('href="../lang-switcher.css"'),file+' switcher styles');
    assert.ok(html.includes('src="../lang-switcher.js"'),file+' switcher script');
    assert.ok(html.includes('hreflang="en"')&&html.includes('hreflang="fr"')&&html.includes('hreflang="ar"')&&html.includes('hreflang="x-default"'),file+' hreflang set');
-   assert.ok(html.includes('src="../assistant.mjs"')&&html.includes('href="../assistant.css"'),file+' localized assistant assets');
+   assert.ok(html.includes('src="../assistant.mjs')&&html.includes('href="../assistant.css'),file+' localized assistant assets');
    const menuListed=(()=>{const sourceHtml=read(source);const nav=sourceHtml.match(/<nav aria-label="Main navigation">([\s\S]*?)<\/nav>/)?.[1]||'';return nav.includes('href="'+(source==='index.html'?'./':source)+'"');})();
    assert.equal((html.match(/aria-current="page"/g)||[]).length,menuListed?1:0,file+' current navigation entry');
   }
@@ -149,8 +149,8 @@ test('FAQ page, search index and structured answers describe the same published 
 test('every public page loads the same FAQ assistant and keeps one main heading',()=>{
  for(const file of rootPages){
   const html=read(file);
-  assert.match(html,/<script type="module" src="assistant\.mjs"><\/script>/,file+' FAQ assistant');
-  assert.match(html,/<link rel="stylesheet" href="assistant\.css">/,file+' FAQ styles');
+  assert.match(html,/<script type="module" src="assistant\.mjs(\?v=[\w.-]+)?"><\/script>/,file+' FAQ assistant');
+  assert.match(html,/<link rel="stylesheet" href="assistant\.css(\?v=[\w.-]+)?">/,file+' FAQ styles');
   assert.equal([...html.matchAll(/<h1\b/g)].length,1,file+' main heading');
  }
 });
