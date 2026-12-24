@@ -53,7 +53,7 @@
 <a href="user-guide.html">Guide utilisateur</a>
 <a href="pricing.html">Tarifs</a>
 <a href="faq.html">Questions fréquentes</a>
-<a href="build-or-buy.html">Faire ou acheter</a>
+<a href="build-or-buy.html">Construire ou acheter</a>
 <a href="partners.html">Partenaires</a>
 <a href="about.html">À propos</a>
 <a href="contact.html">Contact</a></nav>
@@ -80,7 +80,7 @@
           <thead><tr><th scope="col">Vérifier</th><th scope="col">Bac à sable public</th><th scope="col">Des preuves plus larges</th></tr></thead>
           <tbody>
             <tr><th scope="row">Intégrité Raw</th><td>Préserve les octets sources et enregistre leur SHA-256 dans <code>manifest.json</code>.</td><td><a href="verified-behavior.html">Comportement vérifié</a> et le <a href="engineering.html">document d'ingénierie</a>.</td></tr>
-            <tr><th scope="row">Validation du schéma</th><td>Nécessite l'en-tête exact <code>machine_id,measured_at,temperature_c</code> et rejette les colonnes inattendues ou réorganisées.</td><td>Les lecteurs typés et les contrats configurés sont décrits sur la page <a href="solution.html">page de solutions</a>.</td></tr>
+            <tr><th scope="row">Validation du schéma</th><td>Nécessite l'en-tête exact <code>machine_id,measured_at,temperature_c</code> et rejette les colonnes inattendues ou réorganisées.</td><td>Les lecteurs typés et les contrats configurés sont décrits sur la <a href="solution.html">page Solution</a>.</td></tr>
             <tr><th scope="row">Rejet de ligne</th><td>Conserve les lignes de clés manquantes et les températures nulles ou non finies avec un explicite <code>rejection_reason</code>.</td><td>Les vérifications de clé primaire et de relation sont répertoriées dans le comportement vérifié.</td></tr>
             <tr><th scope="row">Clés en double</th><td>Arrête l'exécution avant Gold lorsqu'une clé complète se répète.</td><td>Le workflow Silver hébergé conserve la première occurrence acceptée et met en quarantaine les copies ultérieures. Le bac à sable autonome utilise une vérification bloquante des doublons.</td></tr>
             <tr><th scope="row">Résultats vides</th><td>Refuse de publier un résultat Gold vide pour un fichier vide, un fichier contenant uniquement un en-tête ou une exécution sans lignes acceptées.</td><td>Le comportement d’échec et de publication est résumé dans le comportement vérifié.</td></tr>
@@ -103,7 +103,7 @@ uv run --locked python -m unittest discover -s tests -v</code></pre>
         <div><dt>Connecteurs de sources réseau</dt><dd>La plateforme connecte les API CRM, les flux réseau, les bases de données, le stockage d'objets, les fichiers distants et les flux de messages. <a href="user-guide.html#connect-a-crm">Lire le guide de connexion CRM hébergé →</a> La page Solution décrit le workflow de connexion.</dd></div>
         <div><dt>Rôles et contrats dans l'espace de travail</dt><dd>La présentation du produit présente les rôles d'administrateur et de consommateur, les règles métier versionnées, les écrans de quarantaine et la publication Gold planifiée.</dd></div>
         <div><dt>Notifications et destinations</dt><dd>L'enregistrement du produit montre la synchronisation de la destination, les notifications et l'accès BI aux données Gold publiées.</dd></div>
-        <div><dt>Deux essais de validation cloud</dt><dd>Le <a href="engineering.html#single-process">Essai d'ingestion de 66 heures</a> a utilisé trois API publiques et un flux de messages simulé. Le séparé <a href="engineering.html#pipeline-trial">validation complète d'environ 36 heures</a> couvrait 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et aucune erreur d'intégrité. Le bac à sable exécutable est l'exercice décrit ci-dessus.</dd></div>
+        <div><dt>Deux essais de validation cloud</dt><dd>L'<a href="engineering.html#single-process">essai d'ingestion de 66 heures</a> a utilisé trois API publiques et un flux de messages simulé. Le séparé <a href="engineering.html#pipeline-trial">validation complète d'environ 36 heures</a> couvrait 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et aucune erreur d'intégrité. Le bac à sable exécutable est l'exercice décrit ci-dessus.</dd></div>
         <div><dt>Service hébergé</dt><dd>Le bac à sable s'exécute localement sans compte cloud. La vidéo du produit montre séparément la destination cloud configurée.</dd></div>
       </dl>
       <div class="actions">

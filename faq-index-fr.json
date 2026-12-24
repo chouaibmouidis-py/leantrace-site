@@ -316,7 +316,7 @@
     },
     {
       "id": "faq-how-does-leantrace-coordinate-memory-use",
-      "question": "Comment la mémoire de coordonnées LeanTrace est-elle utilisée ?",
+      "question": "Comment LeanTrace coordonne-t-il l'utilisation de la mémoire ?",
       "answer": "Le profil de capacité sélectionné coordonne l’ingestion, le calcul et les transferts de destination. Les analyses de Gold lisent de petits lots sans lecture préalable. Les transferts réservent une allocation dérivée du profil, attendent la capacité et la libèrent après un succès ou un échec. La publication Gold et l'accès BI restent séparés. Lisez la mise à jour technique pour les mécanismes et la vérification.",
       "source": "fr/faq.html#faq-how-does-leantrace-coordinate-memory-use",
       "tags": [

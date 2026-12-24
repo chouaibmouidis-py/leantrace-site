@@ -83,7 +83,7 @@
           <caption>نطاق البيئة التجريبية</caption>
           <thead><tr><th scope="col">تحقق</th><th scope="col">Sandbox عام</th><th scope="col">أدلة أوسع</th></tr></thead>
           <tbody>
-            <tr><th scope="row">السلامة Raw</th><td>يحافظ على وحدات البايت المصدر ويسجل SHA-256 الخاص بها <code>manifest.json</code>.</td><td><a href="verified-behavior.html">السلوك الذي تم التحقق منه</a> و <a href="engineering.html">ورقة هندسية</a>.</td></tr>
+            <tr><th scope="row">سلامة بيانات Raw</th><td>يحافظ على وحدات البايت المصدر ويسجل SHA-256 الخاص بها <code>manifest.json</code>.</td><td><a href="verified-behavior.html">السلوك الذي تم التحقق منه</a> و<a href="engineering.html">الورقة الهندسية</a>.</td></tr>
             <tr><th scope="row">التحقق من صحة المخطط</th><td>يتطلب الرأس الدقيق <code>machine_id,measured_at,temperature_c</code> ويرفض الأعمدة غير المتوقعة أو المعاد ترتيبها.</td><td>يتم وصف القراء المكتوبين والعقود التي تم تكوينها في <a href="solution.html">صفحة الحل</a>.</td></tr>
             <tr><th scope="row">رفض الصف</th><td>يحتفظ بصفوف المفاتيح المفقودة ودرجات الحرارة الفارغة أو غير المحدودة بعلامة صريحة <code>rejection_reason</code>.</td><td>يتم إدراج عمليات التحقق من المفتاح الأساسي والعلاقة في السلوك الذي تم التحقق منه.</td></tr>
             <tr><th scope="row">مفاتيح مكررة</th><td>يوقف التشغيل قبل Gold عند تكرار المفتاح الكامل.</td><td>يحتفظ سير العمل Silver المستضاف بأول حدث مقبول ويعزل النسخ اللاحقة. تستخدم البيئة التجريبية المستقلة فحصًا للتكرار يحظر التشغيل.</td></tr>
@@ -107,14 +107,14 @@ uv run --locked python -m unittest discover -s tests -v</code></pre>
         <div><dt>موصلات مصدر الشبكة</dt><dd>تقوم المنصة بتوصيل واجهات API CRM وموجزات الشبكة وقواعد البيانات وتخزين الكائنات والملفات البعيدة وتدفقات الرسائل. <a href="user-guide.html#connect-a-crm">اقرأ دليل اتصال CRM المستضاف →</a> تصف صفحة الحل سير عمل الاتصال.</dd></div>
         <div><dt>أدوار مساحة العمل والعقود</dt><dd>تعرض الإرشادات التفصيلية للمنتج أدوار المسؤول والمستهلك وقواعد العمل ذات الإصدار وشاشات العزل والنشر Gold المجدول.</dd></div>
         <div><dt>الإشعارات والوجهات</dt><dd>يُظهر تسجيل المنتج مزامنة الوجهة والإشعارات ووصول BI إلى البيانات Gold المنشورة.</dd></div>
-        <div><dt>اختبارا تحقق سحابيان</dt><dd>ال <a href="engineering.html#single-process">تجربة استيعاب لمدة 66 ساعة</a> مارست ثلاث واجهات API العامة وتدفق الرسائل المحاكية. المنفصلة <a href="engineering.html#pipeline-trial">تحقق شامل من طرف إلى طرف لمدة 36 ساعة تقريبًا</a> غطى 15 مصدرًا عامًا تم تكوينه و22 جدولًا Gold منشورًا، مع التحقق من 41,533 ملفًا وعدم وجود أخطاء في السلامة. إن البيئة التجريبية القابلة للتشغيل هي التمرين الموضح أعلاه.</dd></div>
+        <div><dt>اختبارا تحقق سحابيان</dt><dd><a href="engineering.html#single-process">تجربة استيعاب لمدة 66 ساعة</a> مارست ثلاث واجهات API العامة وتدفق الرسائل المحاكية. أما <a href="engineering.html#pipeline-trial">التحقق الشامل من طرف إلى طرف لمدة 36 ساعة تقريبًا</a>، وهو منفصل، فقد غطى 15 مصدرًا عامًا تم تكوينه و22 جدولًا Gold منشورًا، مع التحقق من 41,533 ملفًا وعدم وجود أخطاء في سلامة الملفات. إن البيئة التجريبية القابلة للتشغيل هي التمرين الموضح أعلاه.</dd></div>
         <div><dt>خدمة مستضافة</dt><dd>يتم تشغيل البيئة التجريبية محليًا بدون حساب سحابي. يُظهر فيديو المنتج بشكل منفصل الوجهة السحابية التي تم تكوينها.</dd></div>
       </dl>
       <div class="actions">
         <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">اقرأ ضمانات الإطار في المستودع →</a>
       </div>
     </section>
-  <section class="evidence"><h2>إدارة الموارد في الإطار.</h2><p>تجمع المذكرة التقنية الصادرة في 14 ديسمبر بين تجربتي السحابة والتحسينات على قراءات Gold وميزانيات النقل المحلية والسحابية. يشرح قسم إدارة الموارد الآليات المطبقة؛ يسجل قسم سير العمل التحقق لمدة 36 ساعة تقريبًا ونتائج الاسترداد والسلامة.</p><a class="text-link" href="engineering.html#resource-management">اقرأ تحديث إدارة الموارد →</a></section></main>
+  <section class="evidence"><h2>إدارة الموارد في الإطار.</h2><p>تجمع المذكرة التقنية الصادرة في 14 ديسمبر بين تجربتي السحابة والتحسينات على قراءات Gold وميزانيات النقل المحلية والسحابية. يشرح قسم إدارة الموارد الآليات المطبقة؛ يسجل قسم سير العمل التحقق لمدة 36 ساعة تقريبًا ونتائج الاسترداد وسلامة الملفات.</p><a class="text-link" href="engineering.html#resource-management">اقرأ تحديث إدارة الموارد →</a></section></main>
   <footer><span>LeanTrace</span><a href="partners.html">الشركاء</a><a href="policies.html#data">معالجة البيانات</a><a href="policies.html#privacy">الخصوصية</a><a href="contact.html">اتصل بنا</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
 </body>
 </html>
