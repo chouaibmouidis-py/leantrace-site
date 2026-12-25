@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ce que le bac à sable public LeanTrace reproduit, et ce qu&#x27;il ne reproduit pas.">
+  <meta name="description" content="Ce que reproduit le bac à sable public de LeanTrace, et ce qu’il ne reproduit pas.">
   <title>Bac à sable public — LeanTrace</title>
   <link rel="icon" href="../logo.png">
   <link rel="stylesheet" href="../style.css?v=3">
@@ -47,12 +47,12 @@
       <nav aria-label="Navigation principale"><a href="index.html">Accueil</a>
 <a href="solution.html">Solution</a>
 <a href="verified-behavior.html">Preuves</a>
-<a href="engineering.html">Dossier technique</a>
+<a href="engineering.html">Article technique</a>
 <a href="demo.html">Démo</a>
-<a href="getting-started.html">Démarrer</a>
+<a href="getting-started.html">Premiers pas</a>
 <a href="user-guide.html">Guide utilisateur</a>
 <a href="pricing.html">Tarifs</a>
-<a href="faq.html">Questions fréquentes</a>
+<a href="faq.html">FAQ</a>
 <a href="build-or-buy.html">Construire ou acheter</a>
 <a href="partners.html">Partenaires</a>
 <a href="about.html">À propos</a>
@@ -61,56 +61,56 @@
   </dialog>
   <main class="sandbox">
     <section class="page">
-      <p class="eyebrow">BAC À SABLE PUBLIC / EXERCICE LOCAL</p>
+      <p class="eyebrow">BAC À SABLE PUBLIC / EXERCICE EN LOCAL</p>
       <h1>Ce que reproduit le bac à sable.</h1>
-      <p>La vidéo du workflow métier suit un modèle des ventes et de la logistique d'entreprise grâce à la publication automatique Gold dans les résultats BI et à une trace de publication SHA-256. Le workflow de données publiques et la vidéo précédente en six commandes restent disponibles sous forme de démonstrations distinctes. Le bac à sable public exécute son propre exercice de mesure de la machine sur votre machine, sans compte cloud, sans informations d'identification ni serveur de base de données.</p>
-      <p>Cette page et le référentiel sandbox contiennent uniquement l'exemple public. Le code source du framework, la configuration interne et la documentation privée ne sont pas publiés.</p>
+      <p>La vidéo du flux métier suit un modèle d’entreprise ventes et logistique, de la publication Gold automatique jusqu’aux résultats BI et à une trace de publication SHA-256. Le flux sur données publiques et l’ancienne vidéo à six commandes restent disponibles comme démonstrations séparées. Le bac à sable public exécute son propre exercice de mesures de machines sur votre ordinateur, sans compte cloud, sans identifiants et sans serveur de base de données.</p>
+      <p>Cette page et le dépôt du bac à sable ne contiennent que l’exemple public. Le code source du framework, la configuration interne et la documentation privée ne sont pas publiés.</p>
       <div class="actions">
         <a class="primary" href="https://github.com/chouaibmouidis-py/leantrace-sandbox">Ouvrir le dépôt du bac à sable <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="demo.html">Regardez la présentation du produit →</a>
+        <a class="text-link" href="demo.html">Voir la présentation du produit →</a>
       </div>
     </section>
 
     <section class="evidence" aria-labelledby="reproduced-title">
-      <h2 id="reproduced-title">Reproduit localement.</h2>
-      <p>Le bac à sable utilise quatre lignes de mesure et son propre exemple de code. Il démontre la préservation, la validation des enregistrements et la sortie Gold grâce à des contrôles explicites et testables.</p>
+      <h2 id="reproduced-title">Reproduit en local.</h2>
+      <p>Le bac à sable utilise quatre lignes de mesures et son propre code d’exemple. Il montre la conservation, la validation des enregistrements et la sortie Gold par des contrôles explicites et testables.</p>
       <div class="evidence-table-wrap" tabindex="0" role="region" aria-label="Ce que reproduit le bac à sable public">
         <table class="evidence-table">
-          <caption>Portée du bac à sable</caption>
-          <thead><tr><th scope="col">Vérifier</th><th scope="col">Bac à sable public</th><th scope="col">Des preuves plus larges</th></tr></thead>
+          <caption>Périmètre du bac à sable</caption>
+          <thead><tr><th scope="col">Contrôle</th><th scope="col">Bac à sable public</th><th scope="col">Preuves plus larges</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Intégrité Raw</th><td>Préserve les octets sources et enregistre leur SHA-256 dans <code>manifest.json</code>.</td><td><a href="verified-behavior.html">Comportement vérifié</a> et le <a href="engineering.html">document d'ingénierie</a>.</td></tr>
-            <tr><th scope="row">Validation du schéma</th><td>Nécessite l'en-tête exact <code>machine_id,measured_at,temperature_c</code> et rejette les colonnes inattendues ou réorganisées.</td><td>Les lecteurs typés et les contrats configurés sont décrits sur la <a href="solution.html">page Solution</a>.</td></tr>
-            <tr><th scope="row">Rejet de ligne</th><td>Conserve les lignes de clés manquantes et les températures nulles ou non finies avec un explicite <code>rejection_reason</code>.</td><td>Les vérifications de clé primaire et de relation sont répertoriées dans le comportement vérifié.</td></tr>
-            <tr><th scope="row">Clés en double</th><td>Arrête l'exécution avant Gold lorsqu'une clé complète se répète.</td><td>Le workflow Silver hébergé conserve la première occurrence acceptée et met en quarantaine les copies ultérieures. Le bac à sable autonome utilise une vérification bloquante des doublons.</td></tr>
-            <tr><th scope="row">Résultats vides</th><td>Refuse de publier un résultat Gold vide pour un fichier vide, un fichier contenant uniquement un en-tête ou une exécution sans lignes acceptées.</td><td>Le comportement d’échec et de publication est résumé dans le comportement vérifié.</td></tr>
-            <tr><th scope="row">Sortie Gold</th><td>Publie le nombre par machine, la température moyenne et maximale pour les lignes acceptées.</td><td>La publication Gold SQL et les requêtes des consommateurs sont décrites dans les pages de démonstration et de solution.</td></tr>
+            <tr><th scope="row">Intégrité Raw</th><td>Conserve les octets sources et enregistre leur SHA-256 dans <code>manifest.json</code>.</td><td><a href="verified-behavior.html">Comportement vérifié</a> et le <a href="engineering.html">rapport technique</a>.</td></tr>
+            <tr><th scope="row">Validation du schéma</th><td>Exige l’en-tête exact <code>machine_id,measured_at,temperature_c</code> et rejette les colonnes inattendues ou dans un autre ordre.</td><td>Les lecteurs typés et les contrats configurés sont décrits sur la <a href="solution.html">page Solution</a>.</td></tr>
+            <tr><th scope="row">Rejet de lignes</th><td>Garde les lignes sans clé et les températures nulles ou non finies, avec un <code>rejection_reason</code>.</td><td>Les contrôles de clé primaire et de relations sont listés dans Comportement vérifié.</td></tr>
+            <tr><th scope="row">Clés en double</th><td>Arrête l’exécution avant Gold quand une clé complète se répète.</td><td>Le flux Silver hébergé garde la première occurrence acceptée et met les copies suivantes en quarantaine. Le bac à sable autonome utilise un contrôle de doublons bloquant.</td></tr>
+            <tr><th scope="row">Résultats vides</th><td>Refuse de publier un résultat Gold vide pour un fichier vide, un fichier avec seulement l’en-tête ou une exécution sans ligne acceptée.</td><td>Le comportement en cas d’échec et la publication sont résumés dans Comportement vérifié.</td></tr>
+            <tr><th scope="row">Sortie Gold</th><td>Publie, par machine, le nombre de mesures, la température moyenne et la température maximale des lignes acceptées.</td><td>La publication SQL Gold et les requêtes des utilisateurs sont décrites dans les pages Démo et Solution.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Exécutez les vérifications avec l'environnement verrouillé :</p>
+      <p>Lancez les contrôles avec l’environnement verrouillé :</p>
       <pre><code>git clone https://github.com/chouaibmouidis-py/leantrace-sandbox.git
 cd leantrace-sandbox
 uv run --locked python sandbox.py
 uv run --locked python -m unittest discover -s tests -v</code></pre>
-      <p>Le résultat attendu est 3 mesures acceptées, 1 mesure rejetée avec un identifiant de machine manquant et 2 résumés de machine dans <code>output/gold.csv</code>.</p>
+      <p>Le résultat attendu est de 3 mesures acceptées, 1 mesure rejetée car l’identifiant de machine manque, et 2 résumés par machine dans <code>output/gold.csv</code>.</p>
     </section>
 
     <section class="evidence" aria-labelledby="not-reproduced-title">
-      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">Lire le workflow actuel du produit et ses preuves enregistrées →</a></p><h2 id="not-reproduced-title">Explorez la plateforme hébergée.</h2>
-      <p>L'exercice autonome démontre les vérifications des données. Explorez le service hébergé et son workflow plus large grâce à ces ressources :</p>
+      <p><a href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/current-workflow.md">Lire le flux actuel du produit et ses preuves enregistrées →</a></p><h2 id="not-reproduced-title">Découvrir la plateforme hébergée.</h2>
+      <p>L’exercice autonome montre des contrôles de données. Découvrez le service hébergé et son flux plus large avec ces ressources :</p>
       <dl class="guarantees">
-        <div><dt>Connecteurs de sources réseau</dt><dd>La plateforme connecte les API CRM, les flux réseau, les bases de données, le stockage d'objets, les fichiers distants et les flux de messages. <a href="user-guide.html#connect-a-crm">Lire le guide de connexion CRM hébergé →</a> La page Solution décrit le workflow de connexion.</dd></div>
-        <div><dt>Rôles et contrats dans l'espace de travail</dt><dd>La présentation du produit présente les rôles d'administrateur et de consommateur, les règles métier versionnées, les écrans de quarantaine et la publication Gold planifiée.</dd></div>
-        <div><dt>Notifications et destinations</dt><dd>L'enregistrement du produit montre la synchronisation de la destination, les notifications et l'accès BI aux données Gold publiées.</dd></div>
-        <div><dt>Deux essais de validation cloud</dt><dd>L'<a href="engineering.html#single-process">essai d'ingestion de 66 heures</a> a utilisé trois API publiques et un flux de messages simulé. Le séparé <a href="engineering.html#pipeline-trial">validation complète d'environ 36 heures</a> couvrait 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et aucune erreur d'intégrité. Le bac à sable exécutable est l'exercice décrit ci-dessus.</dd></div>
-        <div><dt>Service hébergé</dt><dd>Le bac à sable s'exécute localement sans compte cloud. La vidéo du produit montre séparément la destination cloud configurée.</dd></div>
+        <div><dt>Connecteurs de sources réseau</dt><dd>La plateforme connecte des API CRM, des flux réseau, des bases de données, du stockage objet, des fichiers distants et des flux de messages. <a href="user-guide.html#connect-a-crm">Lire le guide de connexion CRM hébergé →</a> La page Solution décrit la connexion des sources.</dd></div>
+        <div><dt>Rôles et contrats de l’espace de travail</dt><dd>La présentation du produit montre les rôles administrateur et utilisateur, les règles métier versionnées, les écrans de quarantaine et la publication Gold planifiée.</dd></div>
+        <div><dt>Notifications et destinations</dt><dd>L’enregistrement du produit montre la synchronisation des destinations, les notifications et l’accès BI aux données Gold publiées.</dd></div>
+        <div><dt>Deux essais de qualification dans le cloud</dt><dd>Un <a href="engineering.html#single-process">essai d’ingestion de 66 heures</a> a fait tourner trois API publiques et un flux de messages simulé. La <a href="engineering.html#pipeline-trial">qualification de bout en bout d’environ 36 heures</a> menée à part a couvert 15 sources publiques configurées et 22 tables Gold publiées, avec 41 533 fichiers vérifiés et zéro erreur d’intégrité. Le bac à sable exécutable est l’exercice décrit plus haut.</dd></div>
+        <div><dt>Service hébergé</dt><dd>Le bac à sable tourne en local sans compte cloud. La vidéo du produit montre à part la destination cloud configurée.</dd></div>
       </dl>
       <div class="actions">
-        <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">Lire le cadre des garanties dans le référentiel →</a>
+        <a class="text-link" href="https://github.com/chouaibmouidis-py/leantrace-sandbox/blob/main/docs/framework-guarantees.md">Lire les garanties du framework dans le dépôt →</a>
       </div>
     </section>
-  <section class="evidence"><h2>Gestion des ressources dans le framework.</h2><p>Le document d'ingénierie du 14 décembre rassemble les deux essais cloud et les améliorations apportées aux lectures Gold et aux budgets de transfert locaux et cloud. La section gestion des ressources explique les mécanismes mis en œuvre ; la section workflow enregistre la validation d'environ 36 heures, ses résultats de récupération et d'intégrité.</p><a class="text-link" href="engineering.html#resource-management">Lire la mise à jour sur la gestion des ressources →</a></section></main>
-  <footer><span>LeanTrace</span><a href="partners.html">Partenaires</a><a href="policies.html#data">Traitement des données</a><a href="policies.html#privacy">Confidentialité</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
+  <section class="evidence"><h2>La gestion des ressources dans le framework.</h2><p>L’article technique du 14 décembre réunit les deux essais dans le cloud et les améliorations des lectures Gold et des budgets de transfert locaux et cloud. La section sur la gestion des ressources explique les mécanismes en place ; la section sur le flux décrit la qualification d’environ 36 heures, sa reprise et ses résultats d’intégrité.</p><a class="text-link" href="engineering.html#resource-management">Lire la mise à jour sur la gestion des ressources →</a></section></main>
+  <footer><span>LeanTrace</span><a href="partners.html">Partenaires</a><a href="policies.html#data">Traitement des données</a><a href="policies.html#privacy">Confidentialité du site</a><a href="contact.html">Contact</a><a href="https://www.linkedin.com/company/leantrace/">LinkedIn</a></footer>
 </body>
 </html>

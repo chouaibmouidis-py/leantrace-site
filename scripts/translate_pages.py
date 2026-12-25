@@ -234,9 +234,14 @@ MANUAL_TRANSLATIONS = {
 
 
 def needs_translation(value: str) -> bool:
-    if not value or not re.search(r"[A-Za-z]", value):
+    if not value:
         return False
-    if value in MANUAL_TRANSLATIONS or any(value in reviewed for reviewed in REVIEWED_TRANSLATIONS.values()):
+    if any(value in reviewed for reviewed in REVIEWED_TRANSLATIONS.values()):
+        # Reviewed text, including French number formats such as "2 000 $".
+        return True
+    if not re.search(r"[A-Za-z]", value):
+        return False
+    if value in MANUAL_TRANSLATIONS:
         # Hand-checked labels such as "Open:" must reach the translation path
         # even though the anti-code filter below would skip them.
         return True
@@ -970,6 +975,11 @@ class SiteHTMLParser(HTMLParser):
         if self.collect_only:
             self.collected.add(value)
             return value
+        # A reviewed entry keyed "page.html::text" fixes a fragment whose
+        # grammar depends on its neighbours (articles before links).
+        page_specific = REVIEWED_TRANSLATIONS.get(self.lang, {}).get(f"{getattr(self, 'current_page', '')}::{value}")
+        if page_specific:
+            return page_specific
         return polish_translation(value, self.translations.get(value, value), self.lang)
 
     def collect_json_strings(self, value):
