@@ -104,6 +104,14 @@ PRESERVED_EXACT_STRINGS = {
 
 JSON_TECHNICAL_KEYS = {"@type", "applicationCategory", "operatingSystem", "priceCurrency"}
 
+# Human-reviewed page text, keyed by the English source string. It wins over
+# every other source and skips the machine-translation cleanups.
+REVIEWED_TRANSLATIONS = {
+    lang: json.loads(path.read_text(encoding="utf-8"))
+    for lang in ("fr", "ar")
+    if (path := SCRIPT_DIR / f"reviewed-{lang}.json").exists()
+}
+
 # Hand-checked labels keep navigation, page titles and product layer names exact.
 # All other strings use the cached translation plus the glossary normalization below.
 MANUAL_TRANSLATIONS = {
@@ -228,7 +236,7 @@ MANUAL_TRANSLATIONS = {
 def needs_translation(value: str) -> bool:
     if not value or not re.search(r"[A-Za-z]", value):
         return False
-    if value in MANUAL_TRANSLATIONS:
+    if value in MANUAL_TRANSLATIONS or any(value in reviewed for reviewed in REVIEWED_TRANSLATIONS.values()):
         # Hand-checked labels such as "Open:" must reach the translation path
         # even though the anti-code filter below would skip them.
         return True
@@ -256,6 +264,11 @@ def polish_translation(source: str, translation: str, lang: str) -> str:
     API, Tableau, YouTube and GitHub stay in English. Source-guided cleanups
     fix recurring mistranslations without touching unrelated sentences.
     """
+    reviewed = REVIEWED_TRANSLATIONS.get(lang, {}).get(source)
+    if reviewed:
+        # Human-reviewed text is final: the glossary fixes below are for
+        # machine output only and would damage correct French.
+        return reviewed
     manual = MANUAL_TRANSLATIONS.get(source)
     if manual and lang in manual:
         return manual[lang]
