@@ -492,7 +492,7 @@
     {
       "id": "faq-which-plan-should-we-choose",
       "question": "Quelle formule choisir ?",
-      "answer": "Choisissez la formule dont les comptes, les sources connectées, les tables Gold, le volume de données mensuel et les engagements de service correspondent à votre déploiement. Starter comprend 2 administrateurs et 10 utilisateurs ; Team 3 et 20 ; Growth 5 et 50. Enterprise offre une capacité et des engagements contractuels sur mesure. Le choix de la formule suit le périmètre de service convenu.",
+      "answer": "Starter met un premier flux métier en exploitation avec jusqu’à 5 sources, 15 tables Gold et 100 Go d’ingestion par mois. Deux administrateurs configurent le flux et jusqu’à 10 utilisateurs exploitent les données. L’exploitation de la plateforme, la maintenance, les mises à jour et l’assistance à l’exploitation sont comprises.\n\nTeam étend le flux à davantage d’activités avec jusqu’à 10 sources, 20 tables Gold et 250 Go d’ingestion par mois. Trois administrateurs et jusqu’à 20 utilisateurs peuvent travailler avec les données. Une heure mensuelle d’accompagnement de l’exploitation permet de revoir les exécutions, les règles et les questions opérationnelles.\n\nGrowth accompagne un périmètre d’exploitation plus large avec jusqu’à 15 sources, 30 tables Gold et 500 Go d’ingestion par mois. La formule comprend 5 administrateurs, 50 utilisateurs, deux heures mensuelles d’accompagnement de l’exploitation et un objectif de première réponse humaine de 4 heures ouvrées.\n\nEnterprise répond aux exigences de votre organisation avec un nombre convenu de sources, de tables et de comptes, un volume d’ingestion défini, une capacité de traitement réservée et des engagements de service sur mesure. La formule comprend le cadrage technique, un plan de déploiement adapté, un interlocuteur dédié et une revue mensuelle de l’exploitation.\n\nChaque formule comprend les mêmes mécanismes de traçabilité, de contrôle qualité et de gestion des accès. Choisissez selon vos sources, votre volume d’ingestion, vos utilisateurs et vos besoins d’exploitation. Plusieurs sources peuvent enrichir les mêmes faits et dimensions : une analyse plus complète ne demande pas une table Gold distincte pour chaque source.\n\nLa capacité de traitement évolue avec la formule choisie. La fréquence de publication, les traitements simultanés et la conservation sont définis avant l’activation.",
       "source": "fr/faq.html#faq-which-plan-should-we-choose",
       "tags": [
         "choose",
@@ -505,7 +505,17 @@
         "team",
         "growth",
         "enterprise",
-        "besoins"
+        "besoins",
+        "difference",
+        "differences",
+        "différence",
+        "différences",
+        "compare",
+        "comparison",
+        "comparaison",
+        "الفرق",
+        "مقارنة",
+        "اختيار"
       ]
     },
     {
@@ -691,7 +701,7 @@
     {
       "id": "faq-what-happens-if-our-needs-exceed-the-plan",
       "question": "Que se passe-t-il si nos besoins dépassent la formule ?",
-      "answer": "Contactez LeanTrace pour passer à la formule qui couvre la capacité nécessaire. Au-delà de 500 Go par mois, la formule Enterprise est nécessaire. Le contrat de service précise les limites applicables et ce qui se passe quand elles sont atteintes. La capacité et le prix sont fixés avant la mise en service ; aucun dépassement n’est facturé automatiquement.",
+      "answer": "Le volume mensuel correspond à l’ingestion : la taille en octets des données reçues et publiées en Raw. Chaque nouvelle extraction compte son volume Raw publié, y compris lorsqu’elle reprend intégralement des données déjà reçues. Une même exécution Raw n’est comptée qu’une fois. Les traitements Silver et Gold et les lectures BI n’ajoutent pas de volume d’ingestion. Un Go correspond à 1 000 000 000 d’octets.\n\nVotre période mensuelle commence à la date anniversaire d’activation. Les administrateurs sont avertis par e-mail à 50 %, 75 % et 100 % du volume inclus, une fois par seuil et par période. Les ingestions continuent lorsque ce volume est atteint, sans facturation automatique du dépassement. LeanTrace contacte l’administrateur pour convenir de la capacité adaptée ; au-delà de 500 Go par mois, le besoin est cadré dans l’offre Enterprise.",
       "source": "fr/faq.html#faq-what-happens-if-our-needs-exceed-the-plan",
       "tags": [
         "exceed",

@@ -10,6 +10,49 @@ const expectedTargets=new Set([...tracked,...localizedPages,'lang-switcher.css',
 const decode=value=>value.replace(/&amp;/g,'&').replace(/&nbsp;/g,' ');
 const text=value=>decode(value.replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();
 
+test('All four plan explanations stay aligned across pricing, FAQ and localized assistant answers',()=>{
+ for(const lang of ['en','fr','ar']){
+  const prefix=lang==='en'?'':lang+'/';
+  const pricing=read(prefix+'pricing.html');
+  const guidance=pricing.match(/<section class="evidence" id="plan-scope">([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(guidance,lang+' plan choice guidance');
+  for(const plan of ['Starter','Team','Growth','Enterprise'])assert.ok(guidance.includes(plan),lang+' '+plan+' explanation');
+  const faq=read(prefix+'faq.html');
+  const body=faq.match(/<details id="faq-which-plan-should-we-choose"><summary>[\s\S]*?<\/summary>([\s\S]*?)<\/details>/)[1];
+  const answer=[...body.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m=>text(m[1])).join('\n\n');
+  const index=JSON.parse(read(lang==='en'?'faq-index.json':`faq-index-${lang}.json`));
+  const entry=index.entries.find(entry=>entry.id==='faq-which-plan-should-we-choose');
+  assert.equal(entry.answer,answer,lang+' assistant matches visible answer');
+  const structured=[...faq.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1])).find(doc=>doc['@type']==='FAQPage');
+  assert.equal(structured.mainEntity.find(item=>item.name===entry.question).acceptedAnswer.text,answer,lang+' structured answer');
+ }
+});
+
+test('all public prices show the annual payment and ingestion guidance follows the agreed policy',()=>{
+ const expected={
+  en:{annual:['$24,000','$54,000','$84,000'],thresholds:['50%','75%','100%'],continuous:/Ingestions continue/,period:/activation anniversary/},
+  fr:{annual:['24 000 $','54 000 $','84 000 $'],thresholds:['50 %','75 %','100 %'],continuous:/Les ingestions continuent/,period:/date anniversaire d’activation/},
+  ar:{annual:['$24,000','$54,000','$84,000'],thresholds:['50%','75%','100%'],continuous:/يستمر إدخال البيانات/,period:/تاريخ التفعيل/},
+ };
+ for(const [lang,values] of Object.entries(expected)){
+  const html=read((lang==='en'?'':lang+'/')+'pricing.html');
+  const home=read((lang==='en'?'':lang+'/')+'index.html');
+  for(const [i,plan] of ['starter','team','growth'].entries()){
+   const card=html.match(new RegExp('<article class="plan-card" id="'+plan+'">([\\s\\S]*?)<\\/article>'))[1];
+   assert.ok(card.includes(values.annual[i]),lang+' '+plan+' annual commitment');
+   const title=plan[0].toUpperCase()+plan.slice(1);
+   const homeCard=home.match(new RegExp('<article class="plan-card"><h3>'+title+'<\\/h3>([\\s\\S]*?)<\\/article>'))[1];
+   assert.ok(homeCard.includes(values.annual[i]),lang+' '+plan+' annual commitment on home');
+  }
+  const guidance=html.match(/<section class="evidence" id="ingestion-allowance">([\s\S]*?)<\/section>/)[1];
+  for(const threshold of values.thresholds)assert.ok(guidance.includes(threshold),lang+' usage alert '+threshold);
+  assert.match(text(guidance),values.continuous,lang+' continued ingestion');
+  assert.match(text(guidance),values.period,lang+' subscription period');
+  assert.match(text(guidance),/Raw/,lang+' metered stage');
+  assert.match(text(guidance),lang==='ar'?/Silver.*Gold.*ذكاء الأعمال/:/Silver.*Gold.*BI/,lang+' downstream stages distinguished');
+ }
+});
+
 test('public pages have valid internal links, assets and fragment targets',()=>{
  const problems=[];
  for(const file of [...rootPages,...localizedPages]){

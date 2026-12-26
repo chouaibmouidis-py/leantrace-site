@@ -90,7 +90,7 @@ if (copy) {
 
   // Pages are served from their own language folder, so links stay relative.
   const localizedPath = file => file;
-  const faqIndexUrl = (language === 'en' ? './faq-index.json' : `./faq-index-${language}.json`) + '?v=20261224c';
+  const faqIndexUrl = (language === 'en' ? './faq-index.json' : `./faq-index-${language}.json`) + '?v=20261225commercial';
 
   const mascot = `<svg class="lt-mimi" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#254f38"/><path d="M32 17V9" stroke="#d4edb4" stroke-width="3"/><circle cx="32" cy="8" r="4" fill="#d4edb4"/><rect x="12" y="18" width="40" height="31" rx="12" fill="#b8e5c7"/><path d="M10 29v10m44-10v10" stroke="#b8e5c7" stroke-width="4" stroke-linecap="round"/><g class="lt-mimi-eye" fill="#173b28"><circle cx="24" cy="30" r="3"/><circle cx="40" cy="30" r="3"/></g><path d="m22 41 10-3 10-6" stroke="#265839" stroke-width="2" fill="none"/><g fill="#265839"><circle cx="22" cy="41" r="2.5"/><circle cx="32" cy="38" r="2.5"/><circle cx="42" cy="32" r="2.5"/></g></svg>`;
   const topicButtons = copy.topics.map(([id, label]) =>

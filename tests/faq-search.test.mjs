@@ -2,6 +2,21 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { searchFaq } from '../faq-search.mjs';
 
+test('plan comparison questions reach all four offers in each site language', async () => {
+  const {readFileSync} = await import('node:fs');
+  for (const [language, question] of [
+    ['en', 'What is the difference between Starter Team Growth Enterprise?'],
+    ['fr', 'Quelle différence entre Starter Team Growth Enterprise ?'],
+    ['ar', 'ما الفرق بين Starter وTeam وGrowth وEnterprise؟'],
+  ]) {
+    const file = language === 'en' ? 'faq-index.json' : `faq-index-${language}.json`;
+    const {entries} = JSON.parse(readFileSync(new URL('../' + file, import.meta.url), 'utf8'));
+    const result = searchFaq(question, entries)[0];
+    assert.equal(result?.entry.id, 'faq-which-plan-should-we-choose', language);
+    for (const plan of ['Starter', 'Team', 'Growth', 'Enterprise']) assert.ok(result.entry.answer.includes(plan), language + ' ' + plan);
+  }
+});
+
 const entries = [
   { id: 'prices', question: 'What are the subscription prices?', answer: 'Starter is $2,000/month, Team $4,500/month and Growth $7,000/month.', tags: ['pricing', 'tarif', 'prix', 'cout', 'abonnement', 'price', 'subscription'] },
   { id: 'capacity', question: 'Is there a sharp price jump after 500 GB?', answer: 'Usage above 500 GB per month requires Enterprise. No automatic overage charge applies.', tags: ['500', 'depassement', 'depasser', 'overage', 'seuil', 'switch', 'basculement'] },

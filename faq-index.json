@@ -492,7 +492,7 @@
     {
       "id": "faq-which-plan-should-we-choose",
       "question": "Which plan should we choose?",
-      "answer": "Choose the plan whose account allowances, connected sources, Gold tables, monthly data allowance and service commitments match your deployment. Starter includes 2 administrators and 10 consumers; Team 3 and 20; Growth 5 and 50. Enterprise provides tailored capacity and contractual commitments. Plan selection follows the agreed service scope.",
+      "answer": "Starter brings a first business workflow into operation with up to 5 sources, 15 Gold tables and 100 GB of ingestion per month. Two administrators configure the workflow and up to 10 consumers use the data. Platform operation, maintenance, updates and operational support are included.\n\nTeam extends the workflow to more activities with up to 10 sources, 20 Gold tables and 250 GB of ingestion per month. Three administrators and up to 20 consumers can work with the data. One hour of monthly operations accompaniment helps you review executions, rules and operational questions.\n\nGrowth supports a broader operating scope with up to 15 sources, 30 Gold tables and 500 GB of ingestion per month. It includes 5 administrators, 50 consumers, two hours of monthly operations accompaniment and a first human response target of 4 business hours.\n\nEnterprise matches your organization’s requirements with agreed source, table, account and ingestion allowances, reserved processing capacity and tailored service commitments. It includes technical scoping, a tailored deployment plan, a named contact and a monthly operations review.\n\nEvery plan includes the same traceability, quality checks and access controls. Choose by your sources, ingestion volume, users and operating needs. Several sources can enrich the same facts and dimensions: a more complete analysis does not require a separate Gold table for every source.\n\nProcessing capacity scales with the selected plan. Publication frequency, concurrent workflows and retention are agreed before activation.",
       "source": "faq.html#faq-which-plan-should-we-choose",
       "tags": [
         "choose",
@@ -505,7 +505,17 @@
         "team",
         "growth",
         "enterprise",
-        "besoins"
+        "besoins",
+        "difference",
+        "differences",
+        "différence",
+        "différences",
+        "compare",
+        "comparison",
+        "comparaison",
+        "الفرق",
+        "مقارنة",
+        "اختيار"
       ]
     },
     {
@@ -691,7 +701,7 @@
     {
       "id": "faq-what-happens-if-our-needs-exceed-the-plan",
       "question": "What happens if our needs exceed the plan?",
-      "answer": "Contact LeanTrace to move to the plan covering your required capacity. Usage above 500 GB per month requires Enterprise. The service agreement records the applicable limits and how reaching them is handled. Capacity and price are agreed before activation; no automatic overage charge applies.",
+      "answer": "The monthly volume is ingestion: the size in bytes of the data received and published in Raw. Each new extraction counts its published Raw volume, including a fresh full extraction of previously received data. The same Raw run is counted once. Silver and Gold processing and BI reads do not add to ingestion volume. One GB equals 1,000,000,000 bytes.\n\nYour monthly period starts on the activation anniversary date. Administrators are notified by email when usage reaches 50%, 75% and 100% of the allowance, once per threshold and period. Ingestions continue when the allowance is reached, with no automatic overage charge. LeanTrace contacts the administrator to agree the appropriate capacity; usage above 500 GB per month is scoped under Enterprise.",
       "source": "faq.html#faq-what-happens-if-our-needs-exceed-the-plan",
       "tags": [
         "exceed",

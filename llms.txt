@@ -54,6 +54,12 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 - Monthly operations accompaniment: Starter operational support; Team 1 hour; Growth 2 hours; Enterprise named contact and monthly operations review.
 - First human response target: Starter and Team 8 business hours; Growth 4 business hours; Enterprise response time specified in the contract. These are first-response targets, not guaranteed resolution times. Business hours are Monday–Friday, 09:00–18:00 in the contractual time zone, excluding agreed public holidays.
 
+- Starter puts a complete first business workflow into operation. Team extends it to more activities and teams, with one hour of monthly operations accompaniment. Growth expands the operating scope with two monthly hours and a 4-business-hour first response target. Enterprise provides agreed capacity and service commitments with a named contact and monthly operations review.
+- Processing capacity scales with the plan; publication frequency, concurrency and retention are agreed before activation.
+- All four plans include the same traceability, quality checks and access controls. Several sources can enrich the same facts and dimensions.
+- Monthly ingestion is measured from the bytes received and published in Raw, counted once per Raw run. A fresh full extraction counts again; Silver/Gold processing and BI reads do not count. One GB is 1,000,000,000 bytes. Periods follow the monthly activation anniversary.
+- Usage emails notify administrators at 50%, 75% and 100%, once per threshold and period. Ingestions continue with no automatic overage charge; LeanTrace agrees the appropriate capacity with the administrator. Requirements above 500 GB/month are scoped under Enterprise.
+
 ## Referral program
 
 - Source of truth: https://leantrace.org/partners.html
