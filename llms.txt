@@ -11,6 +11,15 @@ Evidence: https://leantrace.org/engineering.html and https://leantrace.org/verif
 
 Use this file as a summary and follow the linked pages for details. Do not present destinations, volumes or prices that are not listed here as published allowances.
 
+## Account for your data, with evidence.
+
+LeanTrace connects a published business result to its received files, applied rules and responsible people. Administrators can examine this evidence for internal reviews, external audits, incident investigations and compliance assessments.
+
+- Applied business-contract snapshots record created_by, created_at, activated_by, activated_at, activation_id, the contract version and sha256.
+- Standardization snapshots record configured_by, configured_at, revision, plan and sha256. Gold carries the recorded contract and standardization snapshots; publication_actor identifies the Gold publisher separately.
+- Run and file references connect Gold to Silver and Raw. File fingerprints can be compared against the exact referenced files.
+- Administrator walkthrough in English, French and Arabic: https://leantrace.org/user-guide.html#contract-decision-trail
+
 ## What LeanTrace does
 
 - Hosts, operates and maintains the processing platform, including maintenance and updates.

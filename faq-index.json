@@ -91,7 +91,7 @@
     {
       "id": "faq-is-there-an-audit-trail",
       "question": "Is there an audit trail?",
-      "answer": "Yes. Sign-ins, lockouts, unlocks, address changes and refused addresses are written to a journal. It records who, what and when. Entries cannot be edited or deleted from the application.",
+      "answer": "Yes. Sign-ins, lockouts, unlocks, address changes and refused addresses are written to a journal. It records who, what and when. Entries cannot be edited or deleted from the application.\n\nAlongside the access journal, run manifests preserve data-processing evidence: SHA-256 file fingerprints, the applied contract version, its creator and activation decision, and references from Gold to Silver and Raw. These let your administrators account for a result with evidence.\n\nSee the evidence and decision trail →",
       "source": "faq.html#faq-is-there-an-audit-trail",
       "tags": [
         "audit",
@@ -968,7 +968,7 @@
     {
       "id": "faq-what-does-the-audit-trail-record",
       "question": "What does the audit trail record?",
-      "answer": "The access and security journal records sign-ins, lockouts, unlocks, address changes and refused addresses, with who, what and when. Entries cannot be edited or deleted through the application. Data integrity fingerprints and workflow provenance provide separate evidence about received files and published results.",
+      "answer": "The access and security journal records sign-ins, lockouts, unlocks, address changes and refused addresses, with who, what and when. Entries cannot be edited or deleted through the application. Data integrity fingerprints and workflow provenance provide separate evidence about received files and published results.\n\nThe applied business-contract snapshot records created_by, created_at, activated_by, activated_at, activation_id and sha256. The standardization snapshot records its configured_by, configured_at and revision. Gold carries these snapshots; publication_actor identifies the Gold publisher separately.\n\nSee the evidence and decision trail →",
       "source": "faq.html#faq-what-does-the-audit-trail-record",
       "tags": [
         "audit",
@@ -980,7 +980,34 @@
         "acces",
         "traces",
         "lockout",
-        "historique"
+        "historique",
+        "created",
+        "creator",
+        "author",
+        "activated",
+        "activator",
+        "activation",
+        "contract",
+        "accountability",
+        "evidence",
+        "created_by",
+        "activated_by",
+        "cree",
+        "createur",
+        "auteur",
+        "active",
+        "activee",
+        "activation",
+        "contrat",
+        "responsable",
+        "preuves",
+        "أنشأ",
+        "منشئ",
+        "العقد",
+        "فعله",
+        "تفعيل",
+        "مسؤول",
+        "أدلة"
       ]
     },
     {

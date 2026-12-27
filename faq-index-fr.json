@@ -91,7 +91,7 @@
     {
       "id": "faq-is-there-an-audit-trail",
       "question": "Existe-t-il une piste d’audit ?",
-      "answer": "Oui. Les connexions, les verrouillages, les déverrouillages, les changements d’adresse et les adresses refusées sont écrits dans un journal. Il enregistre qui, quoi et quand. Ses entrées ne peuvent être ni modifiées ni supprimées depuis l’application.",
+      "answer": "Oui. Les connexions, les verrouillages, les déverrouillages, les changements d’adresse et les adresses refusées sont écrits dans un journal. Il enregistre qui, quoi et quand. Ses entrées ne peuvent être ni modifiées ni supprimées depuis l’application.\n\nEn complément du journal des accès, les manifests d’exécution conservent les preuves de traitement : empreintes SHA-256 des fichiers, version du contrat appliqué, auteur et décision d’activation, références de Gold vers Silver et Raw. Vos administrateurs peuvent ainsi rendre compte d’un résultat, preuves à l’appui.\n\nVoir les preuves et la trace des décisions →",
       "source": "fr/faq.html#faq-is-there-an-audit-trail",
       "tags": [
         "audit",
@@ -968,7 +968,7 @@
     {
       "id": "faq-what-does-the-audit-trail-record",
       "question": "Qu’enregistre la piste d’audit ?",
-      "answer": "Le journal des accès et de la sécurité enregistre les connexions, les verrouillages, les déverrouillages, les changements d’adresse et les adresses refusées, avec qui, quoi et quand. Ses entrées ne peuvent être ni modifiées ni supprimées depuis l’application. Les empreintes d’intégrité des données et la provenance du flux sont des preuves distinctes sur les fichiers reçus et les résultats publiés.",
+      "answer": "Le journal des accès et de la sécurité enregistre les connexions, les verrouillages, les déverrouillages, les changements d’adresse et les adresses refusées, avec qui, quoi et quand. Ses entrées ne peuvent être ni modifiées ni supprimées depuis l’application. Les empreintes d’intégrité des données et la provenance du flux sont des preuves distinctes sur les fichiers reçus et les résultats publiés.\n\nLe snapshot du contrat métier appliqué enregistre created_by, created_at, activated_by, activated_at, activation_id et sha256. Le snapshot de standardisation enregistre configured_by, configured_at et revision. Gold reprend ces snapshots ; publication_actor identifie séparément l’acteur de publication Gold.\n\nVoir les preuves et la trace des décisions →",
       "source": "fr/faq.html#faq-what-does-the-audit-trail-record",
       "tags": [
         "audit",
@@ -980,7 +980,34 @@
         "acces",
         "traces",
         "lockout",
-        "historique"
+        "historique",
+        "created",
+        "creator",
+        "author",
+        "activated",
+        "activator",
+        "activation",
+        "contract",
+        "accountability",
+        "evidence",
+        "created_by",
+        "activated_by",
+        "cree",
+        "createur",
+        "auteur",
+        "active",
+        "activee",
+        "activation",
+        "contrat",
+        "responsable",
+        "preuves",
+        "أنشأ",
+        "منشئ",
+        "العقد",
+        "فعله",
+        "تفعيل",
+        "مسؤول",
+        "أدلة"
       ]
     },
     {
