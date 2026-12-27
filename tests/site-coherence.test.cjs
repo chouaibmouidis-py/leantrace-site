@@ -216,7 +216,7 @@ test('security links reach the security recording and old walkthroughs identify 
 });
 
 test('full journey video replaces the older source-to-Gold walkthroughs in each language',()=>{
- const videos={'demo.html':'H6LXGxex3rM','fr/demo.html':'hNpSGNkZmY8','ar/demo.html':'E14D_pqResg'};
+ const videos={'demo.html':'H6LXGxex3rM','fr/demo.html':'hNpSGNkZmY8','ar/demo.html':'V0IWXk0CCpc'};
  for(const [file,id] of Object.entries(videos)){
   const demo=read(file);
   assert.match(demo,new RegExp('id="full-journey"[\\s\\S]*?youtube-nocookie\\.com/embed/'+id),file+' journey video');
