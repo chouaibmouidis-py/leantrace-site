@@ -212,8 +212,23 @@ test('security links reach the security recording and old walkthroughs identify 
  const demo=read('demo.html');
  assert.match(demo, /id="security-walkthrough"[\s\S]*?youtube-nocookie\.com\/embed\/ou8KEH0dpXg/);
  assert.equal((demo.match(/For CRM collection/g)||[]).length,1);
- assert.match(demo,/This recording shows an earlier interface/);
  assert.match(read('getting-started.html'),/earlier workspace layout/);
+});
+
+test('full journey video replaces the older source-to-Gold walkthroughs in each language',()=>{
+ const videos={'demo.html':'H6LXGxex3rM','fr/demo.html':'hNpSGNkZmY8','ar/demo.html':'E14D_pqResg'};
+ for(const [file,id] of Object.entries(videos)){
+  const demo=read(file);
+  assert.match(demo,new RegExp('id="full-journey"[\\s\\S]*?youtube-nocookie\\.com/embed/'+id),file+' journey video');
+  for(const old of ['MURyA4HrJh8','TbRIWUgPMa0'])assert.ok(!demo.includes(old),file+' still embeds '+old);
+  for(const other of Object.values(videos).filter(v=>v!==id))assert.ok(!demo.includes(other),file+' embeds another language');
+  assert.ok(demo.includes('youtube-nocookie.com/embed/ou8KEH0dpXg'),file+' keeps the security video');
+ }
+ for(const file of ['user-guide.html','fr/user-guide.html','ar/user-guide.html']){
+  const guide=read(file);
+  for(const id of ['source-to-bi-example','sign-in','extract-to-raw','connect-storage','display-in-bi','going-further'])assert.ok(guide.includes('id="'+id+'"'),file+' '+id);
+  assert.doesNotMatch(guide,/current-orders-|orders_by_region/,file+' old orders exercise');
+ }
 });
 
 test('machine-readable service scope follows the current public FAQ',()=>{
