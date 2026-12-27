@@ -67,7 +67,7 @@
 <p>New to your workspace? <a href="getting-started.html">Start with the narrated first-steps walkthrough →</a></p>
 <nav class="guide-start" aria-label="Choose your starting point"><a href="#source-to-bi-example"><strong>Follow the full journey</strong><span>One public source, from connection to a Tableau chart.</span></a><a href="#access-raw-and-silver"><strong>Use authorized data</strong><span>Browse authorized layers or query published Gold tables.</span></a><a href="#manage-accounts"><strong>Manage your workspace</strong><span>Invite people and manage account access.</span></a></nav>
 <details class="guide-contents" id="find-your-task"><summary>Browse the guide by task</summary><nav aria-label="User guide contents">
-<ol><li><a href="#navigate-the-platform">Navigate the platform</a></li><li><a href="#source-to-bi-example">The full journey: one source from connection to BI</a></li><li><a href="#sign-in">Sign in</a></li><li><a href="#connect-a-source">Connect a source</a></li><li><a href="#extract-to-raw">Extract to Raw</a></li><li><a href="#schedule-collection-and-silver-processing">Schedule collection and Silver processing</a></li><li><a href="#prepare-formats-and-cleaning">Prepare formats and cleaning</a></li><li><a href="#set-silver-column-types">Set Silver column types</a></li><li><a href="#define-keys-and-relationships">Define keys and relationships</a></li><li><a href="#create-and-activate-business-rules">Create and activate business rules</a></li><li><a href="#run-silver-and-review-results">Run Silver and review the results</a></li><li><a href="#build-a-business-model">Build facts and dimensions</a></li><li><a href="#publish-gold">Publish Gold</a></li><li><a href="#sql-projection">Write a quick projection</a></li><li><a href="#query-gold">Query Gold</a></li><li><a href="#connect-a-destination-and-bi">Connect a destination and BI</a></li><li><a href="#configure-notifications-and-email">Configure notifications and email</a></li><li><a href="#connect-storage">Connect your storage</a></li><li><a href="#inspect-workspace-activity">Follow usage and activity</a></li><li><a href="#manage-accounts">Manage accounts</a></li><li><a href="#join-your-workspace">Join your workspace</a></li><li><a href="#access-raw-and-silver">Access Raw and Silver</a></li><li><a href="#query-gold-as-a-consumer">Query Gold as a consumer</a></li><li><a href="#display-in-bi">Display and trace the result in BI</a></li><li><a href="#going-further">Going further</a></li><li><a href="#more-source-settings">More source settings</a></li><li><a href="#enterprise-business-model">Model a complete business</a></li><li><a href="#enterprise-bi">Read an enterprise model in BI</a></li><li><a href="#inspect-a-gold-fingerprint-in-bi">Inspect a Gold fingerprint directly in BI</a></li><li><a href="#follow-a-result-back-to-its-inputs">Follow a result back to its inputs</a></li><li><a href="#read-run-manifests">Read run manifests as an administrator</a></li><li><a href="#resolve-common-situations">Resolve common situations</a></li><li><a href="#daily-operating-checklist">Daily operating checklist</a></li><li><a href="#explore-the-platform">Explore the platform</a></li></ol>
+<ol><li><a href="#navigate-the-platform">Navigate the platform</a></li><li><a href="#source-to-bi-example">The full journey: one source from connection to BI</a></li><li><a href="#sign-in">Sign in</a></li><li><a href="#connect-a-source">Connect a source</a></li><li><a href="#extract-to-raw">Extract to Raw</a></li><li><a href="#schedule-collection-and-silver-processing">Schedule collection and Silver processing</a></li><li><a href="#prepare-formats-and-cleaning">Prepare formats and cleaning</a></li><li><a href="#set-silver-column-types">Set Silver column types</a></li><li><a href="#define-keys-and-relationships">Define keys and relationships</a></li><li><a href="#create-and-activate-business-rules">Create and activate business rules</a></li><li><a href="#run-silver-and-review-results">Run Silver and review the results</a></li><li><a href="#build-a-business-model">Build facts and dimensions</a></li><li><a href="#publish-gold">Publish Gold</a></li><li><a href="#sql-projection">Write a quick projection</a></li><li><a href="#query-gold">Query Gold</a></li><li><a href="#connect-a-destination-and-bi">Connect a destination and BI</a></li><li><a href="#configure-notifications-and-email">Configure notifications and email</a></li><li><a href="#connect-storage">Connect your storage</a></li><li><a href="#inspect-workspace-activity">Follow usage and activity</a></li><li><a href="#manage-accounts">Manage accounts</a></li><li><a href="#join-your-workspace">Join your workspace</a></li><li><a href="#access-raw-and-silver">Access Raw and Silver</a></li><li><a href="#query-gold-as-a-consumer">Query Gold as a consumer</a></li><li><a href="#display-in-bi">Display and trace the result in BI</a></li><li><a href="#going-further">Going further</a></li><li><a href="#more-source-settings">More source settings</a></li><li><a href="#enterprise-business-model">Model a complete business</a></li><li><a href="#enterprise-bi">Read an enterprise model in BI</a></li><li><a href="#inspect-a-gold-fingerprint-in-bi">Inspect a Gold fingerprint directly in BI</a></li><li><a href="#follow-a-result-back-to-its-inputs">Follow a result back to its inputs</a></li><li><a href="#read-run-manifests">Read run manifests as an administrator</a></li><li><a href="#contract-decision-trail">Who defined, activated and applied the contract?</a></li><li><a href="#resolve-common-situations">Resolve common situations</a></li><li><a href="#daily-operating-checklist">Daily operating checklist</a></li><li><a href="#explore-the-platform">Explore the platform</a></li></ol>
 </nav></details>
 <section class="guide-basics" aria-labelledby="before-you-start"><h2 id="before-you-start">Before you start</h2><p>You need your workspace invitation. An administrator also needs the source location and the columns to read. To complete the BI walkthrough, have access to a destination database. The example below creates its Gold table through the model editor.</p><dl class="guide-glossary"><div><dt>Raw</dt><dd>The original data received from your source.</dd></div><div><dt>Silver</dt><dd>Records accepted after formats, keys and business rules are checked.</dd></div><div><dt>Gold</dt><dd>A published dataset ready for SQL, reporting and BI.</dd></div><div><dt>Quarantine</dt><dd>Rejected records preserved separately with their reasons.</dd></div></dl><p class="guide-hint">The journey screenshots come from the real workspace in December 2026, in the language of this guide. Personal details are blurred. The source is the public USGS earthquake feed, so row counts change from one run to the next. The screenshots in Going further show the recorded CRM and enterprise examples named in their captions. Screenshots open at full size when selected. On a phone, swipe a wide table sideways to read its remaining columns.</p></section>
 <h2 id="navigate-the-platform">Navigate the platform</h2>
@@ -349,6 +349,83 @@ ORD-DEMO-01,125.00
 </code></pre><pre dir="ltr" translate="no"><code>Silver — accepted record (JSON illustration)
 {"order_id":"ORD-DEMO-01","total":125}
 </code></pre></details></figure>
+<h3 id="contract-decision-trail">Who defined, activated and applied the contract?</h3><p>The decision trail is part of the data provenance. Identify the rule version, its author, the activation decision and the execution that used it, alongside the file fingerprints.</p><figure class="manifest-example" aria-labelledby="contract-trail-caption"><figcaption id="contract-trail-caption"><strong>Fictional decision trail — contract version 2</strong></figcaption><ol class="manifest-chain"><li><h4>1. Contract created</h4><pre dir="ltr" translate="no"><code>created_by: contract-author-demo
+created_at: 2026-01-01T08:00:00+00:00
+contract.version: 2</code></pre><p>An administrator saves the contract version. created_by and created_at identify this action; contract and sha256 identify its contents.</p></li><li><h4>2. Contract activated</h4><pre dir="ltr" translate="no"><code>activated_by: contract-approver-demo
+activated_at: 2026-01-01T08:30:00+00:00
+activation_id: 7</code></pre><p>activated_by, activated_at and activation_id identify the activation selected for processing. The creator and activator can be different people. Saving a draft is not activation.</p></li><li><h4>3. Applied in Silver, carried into Gold</h4><pre dir="ltr" translate="no"><code>Silver run: silver-demo-01
+provenance.business_contract
+    ↓
+Gold run: gold-demo-01
+business_contract</code></pre><p>Silver records the applied snapshot under provenance.business_contract. Gold carries that same snapshot under business_contract. Its publication_actor identifies who published Gold, not who wrote or activated the contract.</p></li></ol><details><summary>Inspect the recorded decision fields</summary><p>The following are manifest excerpts with fictional accounts and dates. The contract fingerprint is computed from the exact compact contract JSON shown below. These excerpts illustrate the recorded fields; they are not live customer manifests.</p><h4>Silver manifest excerpt</h4><pre id="silver-contract-audit" dir="ltr" translate="no"><code>{
+  "provenance": {
+    "business_contract": {
+      "contract": {
+        "schema_version": 1,
+        "contract_id": "orders-demo",
+        "version": 2,
+        "dataset_id": "orders-demo",
+        "rules": [
+          {
+            "rule_id": "positive_total",
+            "scope": "row",
+            "columns": [
+              "total"
+            ],
+            "expression": "total &gt; 0",
+            "message": "Positive total"
+          }
+        ]
+      },
+      "sha256": "134d4b30badf6d0752aa0cb4c442e95ed8fb2de53a7857866bb6e3a4ed8ca924",
+      "created_by": "contract-author-demo",
+      "created_at": "2026-01-01T08:00:00+00:00",
+      "activated_by": "contract-approver-demo",
+      "activated_at": "2026-01-01T08:30:00+00:00",
+      "activation_id": 7
+    },
+    "standardization": {
+      "revision": 3,
+      "configured_by": "cleaning-admin-demo",
+      "configured_at": "2026-01-01T08:15:00+00:00"
+    }
+  }
+}</code></pre><h4>Gold manifest excerpt</h4><pre id="gold-contract-audit" dir="ltr" translate="no"><code>{
+  "business_contract": {
+    "contract": {
+      "schema_version": 1,
+      "contract_id": "orders-demo",
+      "version": 2,
+      "dataset_id": "orders-demo",
+      "rules": [
+        {
+          "rule_id": "positive_total",
+          "scope": "row",
+          "columns": [
+            "total"
+          ],
+          "expression": "total &gt; 0",
+          "message": "Positive total"
+        }
+      ]
+    },
+    "sha256": "134d4b30badf6d0752aa0cb4c442e95ed8fb2de53a7857866bb6e3a4ed8ca924",
+    "created_by": "contract-author-demo",
+    "created_at": "2026-01-01T08:00:00+00:00",
+    "activated_by": "contract-approver-demo",
+    "activated_at": "2026-01-01T08:30:00+00:00",
+    "activation_id": 7
+  },
+  "standardization": {
+    "revision": 3,
+    "configured_by": "cleaning-admin-demo",
+    "configured_at": "2026-01-01T08:15:00+00:00"
+  },
+  "publication_actor": {
+    "type": "service",
+    "id": "gold_publisher"
+  }
+}</code></pre><h4>Exact compact contract JSON used for this example’s fingerprint</h4><pre dir="ltr" translate="no"><code>{"schema_version":1,"contract_id":"orders-demo","version":2,"dataset_id":"orders-demo","rules":[{"rule_id":"positive_total","scope":"row","columns":["total"],"expression":"total &gt; 0","message":"Positive total"}]}</code></pre></details></figure><h4>Cleaning has its own author</h4><p>The standardization snapshot records configured_by and configured_at, together with revision, plan and sha256. These identify the cleaning configuration applied to that run. Gold carries the recorded standardization snapshot too. Do not confuse its revision with the business contract version.</p><p>The applied snapshot is evidence for this run; it is not the entire contract editing history. Keep the run’s recorded author and activation, rather than replacing them with today’s settings. For a rejection, connect failed_rule_ids to the rules in that same recorded contract version.</p><p>Keep the contract author, creation date, activator, activation date, activation identifier, contract version and fingerprint with the run’s evidence. Include the cleaning author and revision when applied.</p>
 <h3>Where to find the evidence</h3><ol><li>Record the table name and Gold run consumed by your report. For a synchronized destination, use its publication record; do not substitute the newest run for the historical run you are investigating.</li><li>In the configured client storage, open the Gold run’s manifest.json. The current.json pointer identifies the current run and its manifest fingerprint; use the requested historical run when investigating an older result.</li><li>Follow source_run_id to the Silver run, then provenance.raw to Raw. File-based inputs may instead list several files: inspect each referenced file.</li></ol><p>These are administrator evidence files in the configured storage, not extra buttons promised in the workspace. Raw and Silver consumer downloads contain data files, not the full administrative evidence bundle.</p>
 <h3>What to compare</h3><div class="guide-table-wrap" role="region" tabindex="0" aria-label="What to compare"><table><thead><tr><th scope="col">Reference</th><th scope="col">Check</th></tr></thead><tbody><tr><td><code dir="ltr">source_manifest_sha256</code></td><td>Compare the exact Silver manifest bytes with this Gold reference. Reformatting JSON changes its fingerprint.</td></tr><tr><td><code dir="ltr">source_data_sha256 ↔ accepted.sha256</code></td><td>Compare the accepted Silver file with both recorded fingerprints (A).</td></tr><tr><td><code dir="ltr">provenance.raw.sha256 ↔ sha256</code></td><td>Compare the original Raw file with its recorded metadata and the Silver reference when a Raw fingerprint is recorded (B).</td></tr><tr><td><code dir="ltr">query · business_contract · standardization · publication_actor · dimensional_model.inputs</code></td><td>Read the SQL and, when recorded, the rule snapshots, publishing actor and additional dimension inputs for this publication. Follow each dimension’s own source run.</td></tr></tbody></table></div>
 <h3>Example: an order is missing</h3><p>In Monitoring, identify the affected run. In its Silver manifest, read accepted.rows and rejected.rows. If rejection_reasons is present, inspect its file and failed_rule_ids against that run’s recorded rules. source_row_base = 0 means the report uses zero-based source indexes.</p><p>If no Silver run was published, start with the incident diagnostic. If Silver accepted the order but Gold omits it, inspect the Gold SQL filters, joins and aggregations. Keep the report query and business key with your findings.</p><h3>Keep the decision and its evidence</h3><p>Record the dataset/table, Gold/Silver/Raw run IDs, compared fingerprints, applicable rules and administrator decision. Preserve the original files. A file fingerprint identifies bytes; tracing an individual record also requires business keys and the recorded transformations.</p><p>Review manifest contents before sharing: they can include source configuration, SQL and actor identifiers. Keep evidence within the client’s authorized scope.</p>
