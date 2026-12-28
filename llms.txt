@@ -20,6 +20,12 @@ LeanTrace connects a published business result to its received files, applied ru
 - Run and file references connect Gold to Silver and Raw. File fingerprints can be compared against the exact referenced files.
 - Administrator walkthrough in English, French and Arabic: https://leantrace.org/user-guide.html#contract-decision-trail
 
+## Current Silver rejection policy
+
+Missing primary keys and later copies of an accepted key are retained as rejections while accepted rows continue; no missing-key retry is required. Unmatched foreign keys and structurally invalid inputs stop the affected processing. Silver handles cleaning, standardization, normalization, output types and versioned rules. Routine successful runs do not send notification emails; quarantined records and pipeline incidents use the configured notification channel. Incident status and email delivery are separate.
+
+Current operating evidence: https://leantrace.org/verified-behavior.html#current-operating-evidence
+
 ## What LeanTrace does
 
 - Hosts, operates and maintains the processing platform, including maintenance and updates.

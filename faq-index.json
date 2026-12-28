@@ -123,7 +123,7 @@
     {
       "id": "faq-can-a-customer-manage-their-own-rules",
       "question": "Can a customer manage their own rules?",
-      "answer": "Yes. The current administrator workspace supports format conversion previews, column-level business rules and SQL validation conditions. Administrators save and activate contract versions, inspect rejection reasons and configure Gold publication queries and schedules. Consumers have a separate Gold SQL workspace.",
+      "answer": "Yes. Administrators configure Silver cleaning, standardization, normalization, output types, keys and versioned business contracts. They preview changes, save and activate rule versions, inspect rejections and configure Gold models and schedules. Consumers can read each data layer their administrator grants; Gold also provides a read-only SQL workspace.",
       "source": "faq.html#faq-can-a-customer-manage-their-own-rules",
       "tags": [
         "rules",
@@ -133,9 +133,21 @@
         "cleaning",
         "qualite",
         "contrats",
-        "contrats",
         "versions",
-        "validation"
+        "validation",
+        "trim",
+        "uppercase",
+        "lowercase",
+        "normalization",
+        "standardization",
+        "normalisation",
+        "standardisation",
+        "nettoyer",
+        "majuscule",
+        "minuscule",
+        "تنظيف",
+        "تطبيع",
+        "توحيد"
       ]
     },
     {
@@ -160,7 +172,7 @@
     {
       "id": "faq-what-happens-when-records-fail-validation",
       "question": "What happens when records fail validation?",
-      "answer": "With an active business contract, records that fail its rules are quarantined with rejection reasons while accepted records continue. Format conversion failures also retain their original records and reasons. Missing primary keys without an active contract require an explicit retry; the first accepted occurrence of a primary key is kept and later copies go to quarantine.",
+      "answer": "Records that fail an active contract, type conversions or primary-key checks are retained in quarantine while accepted records continue. The first accepted occurrence of a primary key is kept; later copies and missing-key rows are rejected. Unmatched foreign keys or structurally invalid input stop the affected processing and require investigation.",
       "source": "faq.html#faq-what-happens-when-records-fail-validation",
       "tags": [
         "rejection",
@@ -178,7 +190,7 @@
     {
       "id": "faq-how-do-notifications-and-email-work",
       "question": "How do notifications and email work?",
-      "answer": "Administrators can configure a sender and separate administrator and consumer recipients. SMTP must be connected before sending a test email. Application notifications remain available independently of email delivery.",
+      "answer": "Administrators configure SMTP, a sender and separate administrator and consumer recipients, then send a test email. Routine successful runs do not trigger emails; quarantined records and pipeline incidents trigger the configured notifications. Monitoring records the incident, diagnostic and email-delivery status independently.",
       "source": "faq.html#faq-how-do-notifications-and-email-work",
       "tags": [
         "notification",

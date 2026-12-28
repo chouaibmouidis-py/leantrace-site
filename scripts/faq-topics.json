@@ -84,9 +84,21 @@
     "cleaning",
     "qualite",
     "contrats",
-    "contrats",
     "versions",
-    "validation"
+    "validation",
+    "trim",
+    "uppercase",
+    "lowercase",
+    "normalization",
+    "standardization",
+    "normalisation",
+    "standardisation",
+    "nettoyer",
+    "majuscule",
+    "minuscule",
+    "تنظيف",
+    "تطبيع",
+    "توحيد"
   ],
   "Can Gold updates run automatically?": [
     "automatic",

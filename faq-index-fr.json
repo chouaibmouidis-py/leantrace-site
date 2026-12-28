@@ -123,7 +123,7 @@
     {
       "id": "faq-can-a-customer-manage-their-own-rules",
       "question": "Un client peut-il gérer ses propres règles ?",
-      "answer": "Oui. L’espace d’administration actuel permet de prévisualiser les conversions de format, de définir des règles métier par colonne et des conditions de validation SQL. Les administrateurs enregistrent et activent des versions de contrat, examinent les motifs de rejet et configurent les requêtes et les planifications de publication Gold. Les utilisateurs ont un espace SQL Gold séparé.",
+      "answer": "Oui. Les administrateurs configurent le nettoyage, la standardisation, la normalisation, les types de sortie, les clés et les contrats métier versionnés dans Silver. Ils prévisualisent les changements, enregistrent et activent les règles, examinent les rejets et configurent les modèles et planifications Gold. Les consumers lisent les couches accordées par leur administrateur ; Gold propose aussi un espace SQL en lecture seule.",
       "source": "fr/faq.html#faq-can-a-customer-manage-their-own-rules",
       "tags": [
         "rules",
@@ -133,9 +133,21 @@
         "cleaning",
         "qualite",
         "contrats",
-        "contrats",
         "versions",
-        "validation"
+        "validation",
+        "trim",
+        "uppercase",
+        "lowercase",
+        "normalization",
+        "standardization",
+        "normalisation",
+        "standardisation",
+        "nettoyer",
+        "majuscule",
+        "minuscule",
+        "تنظيف",
+        "تطبيع",
+        "توحيد"
       ]
     },
     {
@@ -160,7 +172,7 @@
     {
       "id": "faq-what-happens-when-records-fail-validation",
       "question": "Que se passe-t-il quand des enregistrements échouent à la validation ?",
-      "answer": "Avec un contrat métier actif, les enregistrements qui ne respectent pas ses règles vont en quarantaine avec leurs motifs de rejet, et les enregistrements acceptés continuent. Les échecs de conversion de format gardent aussi leurs enregistrements d’origine et leurs motifs. Sans contrat actif, une clé primaire manquante demande une nouvelle tentative explicite ; la première occurrence acceptée d’une clé primaire est gardée et les copies suivantes vont en quarantaine.",
+      "answer": "Les enregistrements qui échouent au contrat actif, aux conversions de types ou aux contrôles de clé primaire sont conservés en quarantaine tandis que les lignes acceptées continuent. La première occurrence acceptée d’une clé primaire est gardée ; les copies ultérieures et les lignes sans clé sont rejetées. Une clé étrangère sans correspondance ou une entrée structurellement invalide arrête le traitement concerné et doit être examinée.",
       "source": "fr/faq.html#faq-what-happens-when-records-fail-validation",
       "tags": [
         "rejection",
@@ -178,7 +190,7 @@
     {
       "id": "faq-how-do-notifications-and-email-work",
       "question": "Comment fonctionnent les notifications et les e-mails ?",
-      "answer": "Les administrateurs peuvent configurer un expéditeur et des destinataires séparés pour les administrateurs et les utilisateurs. Le SMTP doit être connecté avant d’envoyer un e-mail de test. Les notifications de l’application restent disponibles, que l’e-mail parte ou non.",
+      "answer": "Les administrateurs configurent SMTP, un expéditeur et des destinataires administrateurs et consumers séparés, puis envoient un test. Les runs réussis ordinaires ne déclenchent pas d’e-mail ; les rejets en quarantaine et les incidents du pipeline déclenchent les notifications configurées. Monitoring conserve séparément l’incident, le diagnostic et l’état de livraison de l’e-mail.",
       "source": "fr/faq.html#faq-how-do-notifications-and-email-work",
       "tags": [
         "notification",
