@@ -255,3 +255,13 @@ test('new access video preserves its widescreen aspect ratio',()=>{
  assert.ok(frame);
  assert.match(frame,/aspect-ratio:16\/9/);
 });
+
+test('storage and groups video and guide appear in each language',()=>{
+ const videos={'':'N58bWP6kSrU','fr/':'64ZCaEcuUl0','ar/':'ArOPuIj-sk4'};
+ for(const [prefix,id] of Object.entries(videos)){
+  assert.match(read(prefix+'demo.html'),new RegExp('id="storage-and-groups"[\\s\\S]*?youtube-nocookie\\.com/embed/'+id+'[\\s\\S]*?youtu\\.be/'+id),prefix+'demo video');
+  const guide=read(prefix+'user-guide.html');
+  assert.match(guide,/href="#share-data-with-groups"/,prefix+'guide navigation');
+  assert.match(guide,/id="share-data-with-groups"[\s\S]*?id="send-a-group-view-to-bi"/,prefix+'groups and BI steps');
+ }
+});

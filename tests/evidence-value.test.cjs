@@ -1,6 +1,6 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),test=require('node:test');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
-for(const [lang,prefix,title] of [['en','','Account for your data.'],['fr','fr/','Rendre compte de sa donnée.'],['ar','ar/','بيّن ما حدث لبياناتك.']])test(`${lang}: value proposition connects file evidence, decisions and investigation`,()=>{
+for(const [lang,prefix,title] of [['en','','Clean data for your reports.'],['fr','fr/','Des données fiables pour vos rapports.'],['ar','ar/','بيانات نظيفة وموثوقة لتقاريرك.']])test(`${lang}: value proposition connects file evidence, decisions and investigation`,()=>{
  const home=read(prefix+'index.html');assert.ok(home.match(/<h1>[\s\S]*?<\/h1>/)[0].includes(title));
  for(const file of ['index.html','solution.html']){
   const html=read(prefix+file),section=html.match(/<section class="evidence" id="account-for-your-data">([\s\S]*?)<\/section>/)?.[1];assert.ok(section,file);
