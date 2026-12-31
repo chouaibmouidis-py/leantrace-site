@@ -265,3 +265,16 @@ test('storage and groups video and guide appear in each language',()=>{
   assert.match(guide,/id="share-data-with-groups"[\s\S]*?id="send-a-group-view-to-bi"/,prefix+'groups and BI steps');
  }
 });
+
+test('streaming video, stress test and EC2 date appear in each language, with no test counts',()=>{
+ const videos={'':'AS-YqKcbY4g','fr/':'oGOsXxGvLhQ','ar/':'9tzXEpNN9Nc'};
+ for(const [prefix,id] of Object.entries(videos)){
+  assert.match(read(prefix+'demo.html'),new RegExp('id="streaming"[\\s\\S]*?youtube-nocookie\\.com/embed/'+id+'[\\s\\S]*?youtu\\.be/'+id),prefix+'demo video');
+  assert.match(read(prefix+'index.html'),/id="home-streaming"[\s\S]*?href="demo\.html#streaming"/,prefix+'home streaming');
+  assert.match(read(prefix+'verified-behavior.html'),/id="streaming-qualification"[\s\S]*?332[, ]767/,prefix+'stress evidence');
+  const paper=read(prefix+'engineering.html');
+  assert.match(paper,/href="#streaming-stress"[\s\S]*?id="streaming-stress"[\s\S]*?127[, ]403/,prefix+'paper section');
+  for(const page of ['index.html','verified-behavior.html','engineering.html'])assert.match(read(prefix+page),/EC2/,prefix+page+' EC2');
+  assert.doesNotMatch(paper,/1[, ]135|automated tests|tests automatisés|اختبارًا آليًا/,prefix+'no test counts');
+ }
+});

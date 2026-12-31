@@ -44,7 +44,7 @@ LeanTrace runs its own source, Silver and Gold schedules and publishes to a conf
 
 ## Sources and destinations
 
-- Sources: supported files, feeds, databases, object storage, message streams and CRM APIs. The exact connector, authentication and data format are confirmed during scoping.
+- Sources: supported files, feeds, databases, object storage, message streams and CRM APIs. Real-time change streams read PostgreSQL, MySQL, SQL Server and Kafka, down to one second. The exact connector, authentication and data format are confirmed during scoping.
 - Destinations: published Gold datasets are synchronized to the destination configured during scoping. Gold datasets are published to the configured cloud destination or local Linux server, using the connection agreed for your workflow.
 - Customer administrators save reusable access in Sources → Connections and select it in New source; supported-source setup does not require scripts, server files or environment variables. JSON reading paths can be edited for existing sources. Silver conversions and output types have separate tabs. See https://leantrace.org/user-guide.html
 - Source and destination requirements are scoped as connections; the platform is not defined around one cloud provider.
