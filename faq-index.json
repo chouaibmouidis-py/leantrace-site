@@ -308,7 +308,7 @@
     {
       "id": "faq-what-has-been-verified",
       "question": "What has been verified?",
-      "answer": "A 66-hour cloud ingestion trial verified collection from three public APIs alongside a simulated message flow. The December 14 report documents a separate approximately 36-hour end-to-end qualification that covered 15 configured public sources and 22 published Gold tables, with 41,533 files verified and zero integrity errors. The application automatically recovered after two memory stops. Read the engineering paper for the full scope .",
+      "answer": "A 66-hour cloud ingestion trial verified collection from three public APIs alongside a simulated message flow. The December 14 report documents a separate approximately 36-hour end-to-end qualification that covered 15 configured public sources and 22 published Gold tables, with 41,533 files verified and zero integrity errors. The application automatically recovered after two memory stops. A separate real-time streaming stress test sent 332,767 changes from a MySQL table at up to 1,000 per second; after each step, Silver matched MySQL. Read the engineering paper for the full scope .",
       "source": "faq.html#faq-what-has-been-verified",
       "tags": [
         "verified",
@@ -1280,7 +1280,7 @@
     {
       "id": "faq-how-should-the-measured-results-be-cited",
       "question": "How should the measured results be cited?",
-      "answer": "Cite two separate trials. The 66-hour ingestion trial covered three public APIs and simulated message deliveries; process RSS rose from 34.8 MiB at start to 43.8 MiB within the first hour and stayed between 43.8 and 45.3 MiB until 65 h 57 min. The separate approximately 36-hour end-to-end qualification configured 15 public sources, published 22 Gold tables, verified 41,533 files with zero integrity errors and recovered from two memory stops in 12 and 13 seconds. Read the engineering paper for each scope.",
+      "answer": "Cite three separate trials. The 66-hour ingestion trial covered three public APIs and simulated message deliveries; process RSS rose from 34.8 MiB at start to 43.8 MiB within the first hour and stayed between 43.8 and 45.3 MiB until 65 h 57 min. The separate approximately 36-hour end-to-end qualification configured 15 public sources, published 22 Gold tables, verified 41,533 files with zero integrity errors and recovered from two memory stops in 12 and 13 seconds. A separate real-time streaming stress test sent 332,767 changes from a MySQL table at up to 1,000 per second; after each step, Silver matched MySQL. Read the engineering paper for each scope.",
       "source": "faq.html#faq-how-should-the-measured-results-be-cited",
       "tags": [
         "cite",

@@ -85,10 +85,11 @@ Subscriptions are billed annually in one payment. Monthly figures are the monthl
 - Commission is paid in one payment within 30 days after the first annual subscription is received in full and the partner's invoice is received. No commission is due on renewals, later additions or options outside the published plan. If the first annual subscription is refunded or cancelled, the commission is adjusted or repaid on the same basis.
 - Partners have no authority to negotiate, quote, sign or commit on behalf of LeanTrace. The service agreement is between LeanTrace and the customer. These published terms apply to each registered introduction.
 
-## Evidence (two separate trials; cite separately)
+## Evidence (three separate trials; cite separately)
 
 1. **66-hour ingestion trial**: three public APIs plus simulated message deliveries, single process. Process RSS rose from 34.8 MiB at start to 43.8 MiB within the first hour, then stayed between 43.8 and 45.3 MiB until 65 h 57 min.
 2. **Approximately 36-hour end-to-end qualification**: 15 configured public sources, 22 published Gold tables, Raw -> Silver -> Gold -> Destination. 41,533 files verified, zero integrity errors, two memory stops, automatic recovery in 12 and 13 seconds, more than 3.3 million accepted NYC Taxi records. Source-event window: 35 h 12 min 36 s.
+3. **Real-time streaming stress test** (December 30-31, 2026, AWS EC2, 2 vCPU, 4 GB): a MySQL table at 10, 100 then 1,000 changes per second, five minutes each, 332,767 changes. After each step, the row count and three column sums in Silver matched MySQL. Gold and Tableau Live then showed 127,403 rows, the same count as MySQL.
 
 - The recorded enterprise workflow exercises facts, dimensions and relationships: 9 dimensions, 4 facts and 23 relationships; Tableau results over more than 700,000 business records; the trace view links 24,822 observed order lines to a Gold publication and complete SHA-256 fingerprint.
 - The public sandbox reproduces selected header, rejection and empty-result checks on machine measurements. It does not exercise network connectors, message streams or the admin workspace.
